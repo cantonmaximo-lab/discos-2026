@@ -1,101 +1,414 @@
-# País de artistas latinoamericanos (código ISO). Por ahora solo Brasil (prueba piloto).
-# Criterio: aparecen solo en listas brasileñas, o se verificó a mano. Dudosos al final con '?BR'.
-ARPAK e Vici || BR
-Adame DJ || BR
+# País de cada artista latinoamericano (ISO). 'probable' = asignado sin confirmar; '?' = sin dato (solo aparece en Iberoamérica/Latinoamérica).
+Jorge Drexler || UY
+Inundaremos || CL || probable
+AKRIILA || CL || probable
+Karol G || CO
+Antropoceno || BR
+Fred again.. & LATIN MAFIA || MX
+Diles Que No Me Maten || MX
+Chuwi || PR
+Rawayana || VE
+Hesse Kassel || CL || probable
+Julieta Venegas || MX
+Álvaro Díaz || PR
+Mon Laferte || CL
+Teodioteodio || CL || probable
+Roce de Mente || CL || probable
+Little Boogie & Stereo || CL || probable
+$lum & xorevenge || CL || probable
+Promo x Cierre || ?
+Francisca Valenzuela || CL
+Juliana Linhares || BR
+La Estrategia del Caracol & Cámara Chilena de la Destrucción || CL
+RaiNao || PR
+Bia Soull || BR
+Rincon Sapiência || BR
+Sly Hop || CL || probable
+Ana Milagros || ?
+Anitta || BR
+Kiko Dinucci || BR
+Nsqk || ?
+Lido Pimienta || CO
+DJ Ramon Sucesso || BR
+Ed Maverick || MX
+Girl Ultra || MX
+Magallanes || CO || probable
+Estoy Bien || CL || probable
+Papangu || BR
+Akapellah || VE
+Os Garotin || BR
+Asia Menor || CL || probable
+Buhr || BR
+Carín León || MX
+Ludovic || BR
+Tangolo Mangos || BR
+Tokischa || DO
+Kany García || PR
+Arca || VE
+CESRV, Febem, Fleezus || BR
+Cidadão Instigado || BR
+Clau Aniz || BR
+Como Asesinar a Felipes || CL || probable
+Crise || BR
+Edgar & Os Fita || BR
+Helado Tropical || ?
+Iza Tkm || CL || probable
+Juçara Marçal & Thais Nicodemo || BR
+Maglore || BR
+OGermano || BR
+Ottopapi || BR
+Pupillo || BR
+QuedaLivre || BR
+Varanda || BR
+Eladio Carrión || PR
+Johnny Doc & Allan Parrish || ?
+La Brígida Orquesta || ?
+Melissa Aldana || CL
+nigeria futebol clube || BR
+Rxnde Akozta & Delle Digga || CO
+Víctimas de Vértigo || CO || probable
+Juliana Quédate Otro Día || CO || probable
+Kiera Quispe || PE || probable
+Perra Brava || ?
+Cain Culto || ?
+Criolo, Dino D'Santiago e Amaro Freitas || BR
+Empress Of || HN
+Fabiano do Nascimento || BR
+Las Áñez || CO
+Phuyu y la Fantasma || CL || probable
+Sa!koro || ?
+Solok.Os || ?
+Zábaz || CO || probable
+Carlos Vives || CO
+Cidade Dormitório || BR
+DEAFKIDS || BR
+Draco Rosa || PR
+Exclusive Os Cabides || BR
+fasciolo || ?
+FBC e BAKA || BR
+FLVCKKA || ?
+Gepe || CL
+Ítallo || BR
+IZA || BR
+Kidd Voodoo || CL
+luci le || CO || probable
+Luiz Barata || BR
+Nação Zumbi || BR
+Natanael Cano || MX
+Nirosta Steel || ?
+Oblomov || BR
+Omar Courtz || PR
+Pedro Lanches || BR
+Ryan Castro y J Balvin || CO
+Ryan Fidelis || BR
+Seu Jorge || BR
+Siempre No || ?
+The Warning || MX
+Tomasito || ?
+Vera Fischer Era Clubber || BR
+Villano Antillano || PR
+Vitor Araújo || BR
+Xavi || MX
+Yendry || DO
 Afrodite BXD || BR
+Alcolirykoz || CO
+Araña || CO || probable
+Audio Solenoide || PE || probable
+Bemti || BR
+Black Pantera || BR
+Castellanos || ?
+Congelador || CL || probable
+Cósmica Pop || PE || probable
+Encarta 98 || CO || probable
+Kaatayra || BR
+Lila Ragun || MX
+Lokesea mariano || ?
+Los Esteroides || ?
+Marcelinho MeteBala || BR
+María y Los Templos || CL || probable
+Maximiliano Calvo || ?
+Metal || ?
+Mexican Institute of Sound & Meridian Brothers || MX
+Original Juan || ?
+Razones para el Olvido || PE || probable
+Rubio || CL
+Siete9 || ?
+Supertarde || PE || probable
+Columpios al Suelo || CL || probable
+Orquesta Akokán || CU || probable
+Pielroja & Alka Produce || ?
+Adelaida || CL || probable
+Adiós Cometa || ?
+Aisles || CL || probable
+Ana Tijoux & DJ Dacel || CL
+Austin TV || MX
+Benjamín Walker || CL || probable
+Catalina y las Bordonas de Oro || CL || probable
+Chercán || CL || probable
+Daddy Yankee || PR
+Derrumbando Defensas || CL || probable
+El Fruto del Ruido || CL || probable
+Enjambre || MX
+F600 y Leonino || CL || probable
+Fonseca || CO
+Griffonik || ?
+Índio da Cuíca || BR
+Junior H & Gael Valenzuela || MX
+Los Tres || CL
+Manuela Ocampo || CO || probable
+MIG-21 || CL || probable
+Navaja || CL || probable
+Overtoun || CL || probable
+Pink Pablo || ?
+PNO & AL || CO
+Slowkiss || CL || probable
+Vic Deal || ?
+Without The Sun || CL || probable
+Wyz Montecristo || ?
+Yambo || CL || probable
+28lexxx || CL || probable
+Abelocain || CL || probable
+Abhir || CL || probable
+Adame DJ || BR
+Afrodisíaco || CO || probable
+Aïtawa || CO
 Alaíde Costa || BR
+Alani || CL || probable
 Alice Caymmi || BR
+Allegro || CL || probable
+Alleh || VE || probable
 Alles Club || BR
+Andrea Bejar || ?
 Anelis Assumpção || BR
+Ángel Fernández || ?
+Ania Ivania || CL || probable
+Aq & Otta || ?
+Arcángel || PR
+ARPAK e Vici || BR
+Atilio || ?
 Aya Ibeji || BR
 Babidi || BR
+Bac || CL || probable
+Balta || UY
+BATOPILAS || MX || probable
+Battle of the Drums || HN || probable
 Bebé || BR
-Bemti || BR
-Bia Soull || BR
-Black Pantera || BR
-Buhr || BR
-CESRV, Febem, Fleezus || BR
+Belén Natalí || ?
+Bic || CL || probable
+Bill Orcutt, Mabe Fratti || GT
+Caibo || VE
+Camilo || CO
+Canales Nacionales || CO || probable
+Capricho || CL || probable
+Carlos Cabezas || CL || probable
+Carlos Méndez || ?
+Carlos Rizzi || CO || probable
+Cero || CL || probable
 Chococorn And The Sugarcanes || BR
-Cidade Dormitório || BR
-Cidadão Instigado || BR
-Criolo, Dino D'Santiago e Amaro Freitas || BR
-Crise || BR
-DEAFKIDS || BR
-DJ Ramon Sucesso || BR
-Edgar & Os Fita || BR
-Exclusive Os Cabides || BR
-FBC e BAKA || BR
+Chu Chi Cha || ?
+Chúpame el Dedo || CO || probable
+Ciarán || CL || probable
+Ciegossordomudos || CO || probable
+Clarent || ?
+Clúster || CL || probable
+Conejo Esquizoide || CL || probable
+Congreso || CL || probable
+Dagmar Zuniga || ?
+Dalvin La Melodía || DO
+Daniela Andrade || HN || probable
+Danny Ocean || VE
+De Mar & Río || CO || probable
+Deprisa || CL || probable
+Diego Jaar || ?
+DJ URUTAU || ?
+Doctor Nativo || GT
+Donny Graff || CL || probable
+Duratierra || ?
+Eazy Nolan || CL || probable
+Eddy Marcano y Jesús “Pingüino” González || VE
+El Arkeólogo || ?
+El Búho || ?
+El daño ya está hecho || CL || probable
+El David Aguilar || MX
+El Maquinista || CO || probable
+Elaiyah || CL || probable
+EMJAY || ?
+Enjoy Canoa & Lost Twin || ?
+Enzocerobulto || CL || probable
+Espirl || CO || probable
+Estela Ríos || CL || probable
+Expektral || ?
+f18 || CL || probable
+Feid || CO
+Felix Mul Yac FAMY || GT
 Fossilization || BR
+Fother Muckers || CL || probable
 Fresno || BR
+Fro! || CL || probable
+Froid || BR
+Fundación Sonar y OSN || ?
+Gabriella Olivo || ?
+Gallo Armado || ?
+Gato 'e Monte || CO || probable
 Getúlio Abelha || BR
-Guilherme Arantes || BR
-Infinito Latente || BR
-Isma || BR
-Jovem Dionisio || BR
-João Gomes || BR
-Juliana Linhares || BR
-Juçara Marçal & Thais Nicodemo || BR
-Kaatayra || BR
-Lello Bezerra || BR
-Lourenço Rebetez || BR
-Ludovic || BR
-Luiz Barata || BR
-Lô Borges || BR
-Maglore || BR
-Mari Herzer || BR
-Marina Mole || BR
-Maui || BR
-Maurício Pereira || BR
-Melly || BR
-Naimaculada || BR
-Nação Zumbi || BR
-Oblomov || BR
-Os Amantes || BR
-Ottopapi || BR
-Papangu || BR
-Pedro Lanches || BR
-Possanti || BR
-Pupillo || BR
-Puterrier || BR
-QMAR || BR
-QuedaLivre || BR
-Racionais MC's || BR
-Rancore || BR
-Raquel Dimantas || BR
-Rincon Sapiência || BR
-Romulo Fróes || BR
-Ryan Fidelis || BR
-Sant || BR
-Seu Jorge || BR
-Soprü || BR
-Tangolo Mangos || BR
-Terminal Guadalupe || BR
-Thiago Elniño || BR
-Tietê || BR
-Varanda || BR
-Vera Fischer Era Clubber || BR
-Violins || BR
-Vita || BR
-Vitor Araújo || BR
+Ghetto Kumbé || CO
+Gianluz y Wen || ?
+Greeicy || CO
 guandu || BR
 gueersh || BR
-nigeria futebol clube || BR
-sorosoro || BR
-Índio da Cuíca || BR
-Ítallo || BR
-Anitta || BR
-Clau Aniz || BR
-Fabiano do Nascimento || BR
-Froid || BR
-IZA || BR
-Kiko Dinucci || BR
+Guilherme Arantes || BR
+Hanna Hasen & NetoPro 2-11 || ?
+Hashi Duo || CR
+Hermanos Gutiérrez || EC
+Hide Tyson || ?
+Holanda, Pipo Pardellas || ?
+Incluso Si Es Un Susurro Soviético || UY
+Infinito Latente || BR
+Inflorescencia || ?
+Insika || CL || probable
+Isla Dorada || ?
+Isma || BR
+Jaime Guevara || EC
+Jara Bta || ?
+Javier Jara || ?
+Jerdin Lucas || HN || probable
+João Gomes || BR
+Joaquina || VE
+Jovem Dionisio || BR
+Juanes || CO
+Juicynise || CL || probable
+Kane || CL || probable
+Kei Linch || ?
+Kenia Os || MX
+La Ciudá nel Mar || ?
+Lello Bezerra || BR
 Leo Middea || BR
+Lô Borges || BR
+Los Nenez del Mixxxeo || CL || probable
+Los Setas || CO || probable
+Los Skeepers || ?
+Losa Radiante || ?
+Lourenço Rebetez || BR
+Macha y el Bloque Depresivo || CL || probable
+M.A.D Fellaz || ?
+Maffliora || CO || probable
+Maluma || CO
+Marcelo Criminal || ?
+Mari Herzer || BR
+Marina Mole || BR
+Matias Aguayo || CL
+Mau y Ricky || VE
+Maui || BR
+Maurício Pereira || BR
+MC Ari & Mctemático || ?
+Melanie Santiler || ?
+Melly || BR
+Meridian Brothers, IMS || CO
+Metrika || CL || probable
 MINTTT do Grelão || BR
-Marcelinho MeteBala || BR
+Modesto Cepeda || PR
+mono guitarra || ?
+Monsieur Periné || CO
+Motherflowers || ?
+Naimaculada || BR
+Naldo Ferrán || ?
+Nando García || ?
+Nat Mendoza || ?
+Ñawpa Ñan || ?
+Negro Rudhy, Beli Remour y Makalister || ?
+Neva Pray || CL || probable
 Nilza Costa || BR
-OGermano || BR
-Os Garotin || BR
-Samba de Coco Raízes de Arcoverde || BR
-Taliska || BR
-Antropoceno || BR
+Niños del Cerro || CL || probable
+Noelia Llorens “Titana” || ?
+Nuevos Ríos || ?
+Oblivion's Mighty Trash, Mañas Ru-fino || CO || probable
+Ocaso || CL || probable
+Ofilio Picón || VE
+Onemillonkisses y Freddy Moreno || ?
+OP3RADOR || VE
+Os Amantes || BR
+Pachu || CL || probable
+Paloma Morphy || ?
+Paul Beaubrun || HT
+Pedro Capó || PR
 Pedro Mizutani || BR
+Pipe Bueno || CO
+Possanti || BR
+Princesa Alba || CL || probable
+Puterrier || BR
+QMAR || BR
+Racionais MC's || BR
+Ralph Beaubrun || HT
+Rancore || BR
+Raquel Dimantas || BR
+Rebe || CL || probable
+Rey Bichito || ?
+Ritorito || CL || probable
+ritorito, STEVIE LAFLAMA || CL || probable
+ROBI || PR || probable
+Rod Roche || ?
+Romulo Fróes || BR
+Rubén Blades || PA
+RØZ || ?
+Safety Trance || VE || probable
+Salas Flaco || CL || probable
+Samba de Coco Raízes de Arcoverde || BR
+samuelpochi || ?
+Sarah Negra || ?
+Sari Carri || ?
+Scott y Los Pelmazos || CL || probable
+segundos auxilios || ?
+Selene & Afromak || ?
+Shogun || CL || probable
+Siddhartha || MX
+Silvia Katz || ?
+Simoncito || CL || probable
+Son Rompe Pera || MX
+Soprü || BR
+sorosoro || BR
+Sotomayor || MX
+Stampida || CL || probable
+Supermambo || ?
+Susana Baca || PE
+Taliska || BR
+Teo6s || CL || probable
+Teolucadamo || CL || probable
+Terminal Guadalupe || BR
+Tietê || BR
+Tipa Tipo || ?
+Tito Double P || MX
+Tori Inu || CL || probable
+torrente, Juan One || CO || probable
+Trip Tease || ?
+Troubless & DJ Secio || ?
+Ubu Reynold || CO || probable
+Unidos X La Cumbia || CL || probable
+Vadik Barrón || ?
+Violeta Castillo || ?
+Violins || BR
+Vita || BR
+Weed 420 || CL || probable
+Wow Popy || ?
+Xartinreligion || CL || probable
+Xeno Fernández || CL || probable
+Zara Colombo || ?
+22Ruzz || CL
+Atomic Aggressor || CL || probable
+Auka || CL || probable
+Critical Defiance || CL || probable
+Cuando el Problema No Existe || CL || probable
+Deadkings || CL || probable
+Deathwards || CL || probable
+Delatores || CL || probable
+Geassassin, Solo Cadáver & Drama Theme || ?
+Hateclash || CL || probable
+Hermanos Espinoza || ?
+Los Peores de Chile || CL || probable
+Matamune || CL || probable
+Racal Tresvecestres || ?
+Rotten Tomb || CL || probable
+Sant || BR
+Shinigami || CL || probable
+Superbronca || CL || probable
+Thiago Elniño || BR
+Voikot || CL || probable

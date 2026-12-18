@@ -76,6 +76,9 @@ section{padding-block:56px 0}
 .lbl{font:700 13px/1.2 var(--disp);color:var(--dim);letter-spacing:-.005em}
 .seg{display:flex;flex-wrap:wrap;gap:8px}
 .seg button{min-height:40px;padding:0 14px;border:2px solid var(--deep);background:transparent;color:var(--deep);font:600 14px/1 var(--disp);border-radius:0}
+.seg select{min-height:40px;padding:0 34px 0 14px;border:2px solid var(--deep);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23164a2c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--deep);font:600 14px/1 var(--disp);border-radius:0;appearance:none;-webkit-appearance:none;cursor:pointer}
+.seg select.on{background-color:var(--violet);border-color:var(--violet);color:#fff;box-shadow:3px 3px 0 0 var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E")}
+.seg select option{color:#111;background:#fff}
 .seg button[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:3px 3px 0 0 var(--ink)}
 .find{flex:1 1 260px;display:grid;gap:8px}
 .find .box{display:flex;align-items:center;background:var(--card);border:2px solid var(--ink);box-shadow:var(--sh)}
@@ -165,7 +168,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     </div>
     <div class="tools">
       <div class="fg"><span class="lbl" id="fl1">Origen del disco</span>
-        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button><button type="button" data-v="br" aria-pressed="false">Brasil</button><button type="button" data-v="es" aria-pressed="false">España</button></div></div>
+        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button><select id="pais" aria-label="Elegir un país"><option value="">Otro país…</option></select></div></div>
       <div class="fg"><span class="lbl" id="fl2">Listas que cuentan</span>
         <div class="seg" data-k="listas" role="group" aria-labelledby="fl2"><button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button></div></div>
       <div class="find"><label class="lbl" for="q">Buscar</label>
@@ -230,9 +233,16 @@ footer .mark{color:#fff;justify-content:flex-start}
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
     const P = new URLSearchParams(location.search);
     const pick = (v, ok, d) => ok.includes(v) ? v : d;
-    const state = { disco: pick(P.get("disco"), ["todos", "la", "ar", "br", "es"], "todos"), listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
+    const PAISES = {AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
+    const cuenta = {}; D.forEach(d => { if (d.pais) cuenta[d.pais] = (cuenta[d.pais] || 0) + 1; });
+    const sel = document.getElementById("pais");
+    Object.keys(cuenta).filter(c => c !== "AR" && PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${cuenta[c]})`; sel.appendChild(o); });
+    const dv = (P.get("disco") || "").toLowerCase();
+    const state = { disco: ["todos", "la", "ar"].includes(dv) || (dv.length === 2 && cuenta[dv.toUpperCase()]) ? dv : "todos", listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
     q.value = (P.get("q") || "").slice(0, 100);
     document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === state[g.dataset.k]))));
+    const syncSel = () => { const v = state.disco.length === 2 && state.disco !== "la" && state.disco !== "ar" ? state.disco : ""; sel.value = v; sel.classList.toggle("on", !!v); };
+    syncSel();
     let urlT;
     const syncUrl = () => { clearTimeout(urlT); urlT = setTimeout(() => {
       const u = new URLSearchParams();
@@ -247,7 +257,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     function view() {
       const rows = [];
       for (const d of D) {
-        if (state.disco === "br" ? d.pais !== "BR" : state.disco === "es" ? d.origen !== "ES" : !inScope(d.origen, state.disco)) continue;
+        if (state.disco === "todos" || state.disco === "la" ? !inScope(d.origen, state.disco) : d.pais !== state.disco.toUpperCase()) continue;
         const f = d.fuentes.filter(s => inScope(L[s.lista].origen, state.listas));
         if (!f.length) continue;
         rows.push({ ...d, fuentes: f, puntos: f.reduce((t, s) => t + s.pts, 0), listas: f.length, primeros: f.filter(s => s.pos === 1).length });
@@ -287,8 +297,14 @@ footer .mark{color:#fff;justify-content:flex-start}
     document.querySelectorAll(".seg").forEach(g => g.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-      state[g.dataset.k] = b.dataset.v; draw(); syncUrl();
+      state[g.dataset.k] = b.dataset.v; if (g.dataset.k === "disco") syncSel(); draw(); syncUrl();
     }));
+    sel.addEventListener("change", () => {
+      if (!sel.value) return;
+      state.disco = sel.value; syncSel();
+      document.querySelectorAll('.seg[data-k="disco"] button').forEach(x => x.setAttribute("aria-pressed", "false"));
+      draw(); syncUrl();
+    });
     draw();
 
     document.getElementById("srcs").innerHTML = data.listas.slice()

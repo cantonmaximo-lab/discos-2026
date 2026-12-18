@@ -144,14 +144,15 @@ def main():
     if pf_pais.exists():
         for line in pf_pais.read_text(encoding="utf-8").splitlines():
             if "||" in line and not line.startswith("#"):
-                a, _, c = line.partition("||"); pais[norm(a.strip())] = c.strip()
+                a, _, c = line.partition("||"); c = c.split("||")[0].strip()
+                if re.fullmatch(r"[A-Z]{2}", c): pais[norm(a.strip())] = c
     sin_origen = []
     for k, d in discos.items():
         d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
         d["origen"] = origen.get(norm(d["artista"]), "")
         if not d["origen"]: sin_origen.append(d["artista"]); d["origen"] = "?"
         p = pais.get(norm(d["artista"]), "")
-        d["pais"] = p if p == "BR" else (d["origen"] if d["origen"] in ("AR", "ES", "PT") else "")
+        d["pais"] = d["origen"] if d["origen"] in ("AR", "ES", "PT") else p
         if k in gfuente: d["genero"] = gfuente[k]
         if k in meta:
             d["genero"] = meta[k]["genero"] or d["genero"]
