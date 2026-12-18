@@ -1,97 +1,124 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Los discos de 2026 según la crítica</title>
-<meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, género, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con una portada nocturna de luces sobre el horizonte.">
+<meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, género, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con el título como prueba de imprenta sobre una grilla de puntos.">
 <meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <style>
-/* Hallmark · theme: Ribbon (dawn) · genre: editorial list · hero: one lit point per list on a low horizon, drawn on canvas · body: rows as a list of levels */
+/* Hallmark · theme: Studio · genre: editorial list · hero: the title as a proof on a dot grid, with orange guides at its real metrics · body: an index under an ink rule */
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
-body{margin:0;background:var(--color-paper);color:var(--color-muted);font:400 17px/1.6 var(--font-body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--font-display);font-weight:400;font-synthesis:none;letter-spacing:var(--tracking-display);line-height:1.04;color:var(--color-ink);margin:0;text-wrap:balance}
+body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font:400 16px/1.55 var(--font-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);font-weight:var(--display-weight);font-synthesis:none;font-optical-sizing:auto;letter-spacing:var(--tracking-display);line-height:1.02;color:var(--color-ink);margin:0;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
 a{color:inherit;text-decoration-color:var(--color-rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--color-accent)}
 :focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gutter)}
 .sm{font-size:var(--text-sm)}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lbl{font:500 var(--text-xs)/1.3 var(--font-body);color:var(--color-muted);font-variant-numeric:tabular-nums}
 
-/* the hero: night over the horizon, one light per list */
-.hero{position:relative;background:var(--color-band);color:var(--color-band-ink);overflow:hidden;isolation:isolate}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.hero .wrap{padding-block:clamp(56px,9vw,128px) clamp(96px,14vw,184px)}
-.hero h1{color:var(--color-band-ink);font-size:clamp(2.75rem,5.5vw + 1rem,5.5rem);max-width:14ch;margin-bottom:var(--space-md)}
-.hero .lead{font-size:clamp(1.0625rem,.4vw + 1rem,1.3125rem);max-width:46ch;color:oklch(86% 0.015 85)}
-.hero .kick{font:500 var(--text-sm)/1.3 var(--font-body);color:oklch(80% 0.03 190);margin-bottom:var(--space-md)}
-.figs{display:flex;flex-wrap:wrap;gap:var(--space-lg) var(--space-2xl);margin-top:var(--space-xl)}
-.figs b{display:block;font:400 clamp(2.25rem,3vw + 1rem,3.25rem)/1 var(--font-display);letter-spacing:-.03em;color:var(--color-band-ink);font-variant-numeric:tabular-nums lining-nums}
-.figs span{font:500 var(--text-sm)/1.3 var(--font-body);color:oklch(78% 0.02 85)}
+/* crop marks: eight ticks off the corners */
+.crop{position:relative;--l:8px;--o:12px}
+.crop::before{content:"";position:absolute;inset:calc(-1 * var(--o));pointer-events:none;
+  --m:linear-gradient(var(--color-mark),var(--color-mark));
+  background:
+    var(--m) 0 var(--o)/var(--l) 1px no-repeat, var(--m) var(--o) 0/1px var(--l) no-repeat,
+    var(--m) 100% var(--o)/var(--l) 1px no-repeat, var(--m) calc(100% - var(--o)) 0/1px var(--l) no-repeat,
+    var(--m) 0 calc(100% - var(--o))/var(--l) 1px no-repeat, var(--m) var(--o) 100%/1px var(--l) no-repeat,
+    var(--m) 100% calc(100% - var(--o))/var(--l) 1px no-repeat, var(--m) calc(100% - var(--o)) 100%/1px var(--l) no-repeat}
+
+/* the hero: a proof sheet on a dot grid */
+.hero{position:relative;background-image:radial-gradient(circle at 1px 1px,var(--color-dot) 1px,transparent 1.4px);background-size:24px 24px;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.hero .wrap{padding-block:var(--space-xl) var(--space-3xl)}
+.bar{display:flex;justify-content:space-between;gap:var(--space-md);padding-bottom:var(--space-sm);border-bottom:var(--rule-hair) solid var(--color-ink);margin-bottom:clamp(48px,7vw,96px)}
+.proof{position:relative;padding-right:min(9rem,18%)}
+.hero h1{font-size:clamp(2.75rem,6.2vw + 1rem,6.75rem);line-height:1;max-width:13ch;position:relative;z-index:1}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guide{position:absolute;left:0;right:0;height:1px;background:var(--color-accent);transform-origin:left;transform:scaleX(0);transition:transform var(--dur-long) var(--ease-out)}
+.guides.on .guide{transform:scaleX(1)}
+.guide span{position:absolute;right:0;bottom:3px;font:500 var(--text-xs)/1 var(--font-body);color:var(--color-muted);font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--color-paper);padding-left:6px}
+.figs{display:flex;flex-wrap:wrap;gap:var(--space-xl) var(--space-2xl);margin-top:clamp(48px,6vw,80px)}
+.figs > div{padding:var(--space-md) var(--space-lg);background:var(--color-paper-hi);box-shadow:var(--shadow-sheet);border-radius:var(--radius-card)}
+.figs b{display:block;font:400 clamp(2.25rem,3vw + 1rem,3.25rem)/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--color-ink);font-variant-numeric:tabular-nums lining-nums}
+.figs span{font:500 var(--text-xs)/1.3 var(--font-body);color:var(--color-muted)}
 
 /* the list */
-main{padding-block:var(--space-2xl)}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-xs) var(--space-lg);padding-bottom:var(--space-md);border-bottom:var(--rule-hair) solid var(--color-rule)}
+main{padding-block:var(--space-xl) var(--space-2xl)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-xs) var(--space-lg);padding-bottom:var(--space-md);border-bottom:var(--rule-hair) solid var(--color-ink)}
 .head h2{font-size:clamp(1.75rem,2vw + 1rem,2.5rem)}
+.find{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-xs) var(--space-md);padding:var(--space-lg) 0 var(--space-md)}
+.find input{flex:1 1 280px;max-width:30rem;min-height:44px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:var(--radius-card);background:var(--color-paper-hi);color:var(--color-ink);font:400 var(--text-md)/1 var(--font-body)}
+.find input::placeholder{color:var(--color-muted)}
+.find input:focus{outline:none;border-color:var(--color-ink);box-shadow:0 0 0 1px var(--color-ink)}
+.row.off{display:none}
+.empty{padding:var(--space-lg) 0;color:var(--color-muted)}
 ol.rank{list-style:none;margin:0;padding:0}
 .row{display:grid;grid-template-columns:3rem minmax(0,1fr) minmax(0,13rem) 7rem auto;gap:var(--space-xs) var(--space-lg);align-items:center;padding:var(--space-md) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
-.rk{font:400 1.25rem/1 var(--font-display);color:var(--color-muted);font-variant-numeric:tabular-nums}
-.t .album{display:block;font:400 clamp(1.1875rem,.6vw + 1rem,1.5rem)/1.15 var(--font-display);letter-spacing:-.02em;color:var(--color-ink)}
+.rk{font:400 1.375rem/1 var(--font-display);color:var(--color-muted);font-variant-numeric:tabular-nums}
+.t .album{display:block;font:400 clamp(1.25rem,.7vw + 1rem,1.5625rem)/1.12 var(--font-display);letter-spacing:-.005em;color:var(--color-ink)}
 .t .artist{display:block;color:var(--color-ink-2);font-weight:500;margin-top:2px}
-.info{font-size:var(--text-sm);line-height:1.4}
+.info{font-size:var(--text-sm);line-height:1.4;color:var(--color-muted)}
 .info span{display:block}
 .info .lab{color:var(--color-ink-2)}
 .lvl{display:grid;gap:6px}
-.lvl b{font:400 1.75rem/1 var(--font-display);letter-spacing:-.03em;color:var(--color-ink);font-variant-numeric:tabular-nums lining-nums;text-align:right}
+.lvl b{font:400 1.875rem/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--color-ink);font-variant-numeric:tabular-nums lining-nums;text-align:right}
 .lvl small{font:500 var(--text-xs)/1 var(--font-body);text-align:right;color:var(--color-muted)}
-.slot{height:6px;border-radius:var(--radius-pill);background:var(--color-paper-3);box-shadow:inset 0 1px 2px oklch(20% 0.01 80 / 0.2);overflow:hidden}
-.slot i{display:block;height:100%;width:calc(var(--l) * 100%);border-radius:inherit;background:var(--color-accent);box-shadow:0 0 8px oklch(60% 0.09 190 / 0.6)}
-.row.first .lvl b{color:var(--color-accent)}
-.tog{min-height:44px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-pill);background:linear-gradient(var(--color-paper),var(--color-paper-3));box-shadow:var(--edge-light),var(--shadow-part);color:var(--color-ink);font:500 var(--text-sm)/1 var(--font-body);cursor:pointer;white-space:nowrap;transition:transform var(--dur-micro)}
-.tog:active{transform:translateY(1px)}
-.tog[aria-expanded=true]{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-accent-ink);box-shadow:inset 0 1px 0 oklch(100% 0 0 / .25),var(--shadow-part)}
-.det{grid-column:2 / -1;margin-top:var(--space-xs)}
+.slot{position:relative;height:7px}
+.slot::before{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:var(--color-rule)}
+.slot i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--l) * 100%);border-left:1px solid var(--color-accent);border-right:1px solid var(--color-accent)}
+.slot i::after{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:var(--color-accent)}
+.tog{position:relative;min-height:40px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-ink);border-radius:2px;background:var(--color-paper-hi);color:var(--color-ink);font:500 var(--text-sm)/1 var(--font-body);cursor:pointer;white-space:nowrap}
+.tog::after{content:"";position:absolute;inset:2px;border:var(--rule-hair) solid var(--color-rule);pointer-events:none}
+.tog:hover::after{border-color:var(--color-mark)}
+.tog[aria-expanded=true]{background:var(--color-accent);color:var(--color-accent-ink)}
+.tog[aria-expanded=true]::after{border-color:color-mix(in oklab,var(--color-ink) 45%,transparent)}
+.det{grid-column:2 / -1;margin:var(--space-sm) 12px var(--space-xs)}
 .det[hidden]{display:none}
-.det ul{list-style:none;margin:0;padding:var(--space-2xs) var(--space-md);border-radius:var(--radius-part);background:var(--color-paper-2)}
+.det ul{list-style:none;margin:0;padding:var(--space-2xs) var(--space-md);border-radius:var(--radius-card);background:var(--color-paper-hi);box-shadow:var(--shadow-sheet)}
 .det li{display:grid;grid-template-columns:5.5rem minmax(0,1fr) 3rem;gap:var(--space-sm);padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-sm);align-items:baseline}
 .det li:first-child{border-top:0}
 .det .pos{font:400 1rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
 .det .medio{color:var(--color-ink);font-weight:500}
-.det .pts{text-align:right;color:var(--color-accent);font-weight:500;font-variant-numeric:tabular-nums}
+.det .pts{text-align:right;color:var(--color-ink);font-weight:500;font-variant-numeric:tabular-nums}
 
 /* method */
 .method{background:var(--color-paper-2);padding-block:var(--space-2xl)}
 .method h2{font-size:clamp(1.75rem,2vw + 1rem,2.5rem);margin-bottom:var(--space-lg)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-xl) var(--gap-columns)}
-.cols h3{font:500 1.0625rem/1.2 var(--font-display);letter-spacing:-.01em;margin-bottom:var(--space-sm)}
-.scale{list-style:none;margin:0;padding:0}
-.scale li{display:flex;justify-content:space-between;gap:var(--space-md);padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule)}
-.scale b{font:400 1.25rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
+.cols h3{font-size:1.375rem;letter-spacing:-.005em;margin-bottom:var(--space-sm)}
+.scale{list-style:none;margin:0;padding:0;border-top:var(--rule-hair) solid var(--color-ink)}
+.scale li{display:flex;justify-content:space-between;gap:var(--space-md);padding:var(--space-xs) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
+.scale b{font:400 1.375rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
 .ex{margin-top:var(--space-2xl);max-width:42rem}
-.ex h3,.srch{font:500 1.0625rem/1.2 var(--font-display);letter-spacing:-.01em;margin-bottom:var(--space-sm)}
+.ex h3,.srch{font-size:1.375rem;letter-spacing:-.005em;margin-bottom:var(--space-sm)}
 .ex .sm{margin-bottom:var(--space-sm)}
-.ex .scale li.tot{border-top:var(--rule-thin,1px) solid var(--color-ink);font-weight:500}
+.ex .scale li.tot{border-top:var(--rule-hair) solid var(--color-ink);font-weight:500;color:var(--color-ink)}
 .srch{margin-top:var(--space-2xl)}
 .srcs{list-style:none;margin:var(--space-sm) 0 0;padding:0;columns:2 300px;column-gap:var(--gap-columns)}
 .srcs li{break-inside:avoid;padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-sm)}
 .srcs a{color:var(--color-ink);font-weight:500}
-footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(--space-xl);font-size:var(--text-sm)}
+footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(--space-xl);font-size:var(--text-sm)}
 
 @media(max-width:820px){
   .row{grid-template-columns:2.25rem minmax(0,1fr) 5.5rem;grid-template-areas:"r t l" "r i b"}
   .rk{grid-area:r;align-self:start;padding-top:4px}.t{grid-area:t}.info{grid-area:i}.lvl{grid-area:l}.tog{grid-area:b;justify-self:end}
   .det{grid-column:1 / -1}
   .det li{grid-template-columns:4rem minmax(0,1fr) 2.5rem}
+  .proof{padding-right:0}.guide span{display:none}
+  .figs{gap:var(--space-md)}.figs > div{padding:var(--space-sm) var(--space-md)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 
 <header class="hero">
-  <canvas id="night" aria-hidden="true"></canvas>
   <div class="wrap">
-    <p class="kick">Listas de fin de año · 2026</p>
-    <h1>Los discos de 2026 según la crítica</h1>
+    <div class="bar lbl"><span>Listas de fin de año</span><span>2026</span></div>
+    <div class="proof">
+      <div class="guides" id="guides" aria-hidden="true"></div>
+      <h1 id="title">Los discos de 2026 según la crítica</h1>
+    </div>
     <div class="figs" id="figs"></div>
   </div>
 </header>
@@ -101,6 +128,11 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
     <div class="head">
       <h2>El ranking</h2>
       <p class="sm">Empates: más listas, después más primeros puestos. <a href="#metodo">Cómo se suman los puntos</a></p>
+    </div>
+    <div class="find">
+      <label for="q" class="lbl">Buscar</label>
+      <input id="q" type="search" placeholder="Disco, artista, género, sello o medio" autocomplete="off">
+      <span class="lbl" id="qn" aria-live="polite"></span>
     </div>
     <ol class="rank" id="rank"><li class="row"><span></span><span>Cargando…</span></li></ol>
   </div>
@@ -155,59 +187,38 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
 <script>
 {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
   const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (s.mencion ? "mención" : (l.tipo === "unranked" ? "sin orden" : "mención"));
-  let nLists = 6;
 
-  /* the night: a sky over a low horizon, one lit point per list, breathing slowly */
-  const cv = document.getElementById("night"), g = cv.getContext("2d");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-  let pts = [], W = 0, H = 0, raf = 0, visible = true;
-  const seed = n => { let s = n * 9301 + 49297; return () => (s = (s * 9301 + 49297) % 233280) / 233280; };
-  function layout() {
-    const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
-    W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const rnd = seed(nLists);
-    pts = Array.from({length: nLists}, (_, i) => ({
-      x: W * (0.06 + 0.88 * (i + 0.5) / nLists) + (rnd() - 0.5) * W * 0.04,
-      y: H * 0.86 + (rnd() - 0.5) * 6,
-      r: 1.4 + rnd() * 1.6, ph: rnd() * Math.PI * 2, sp: 0.25 + rnd() * 0.35
-    }));
+  /* the guides: orange rules at the title's real metrics, measured from the loaded face */
+  function drawGuides() {
+    const h = document.getElementById("title"), box = document.getElementById("guides");
+    const cs = getComputedStyle(h), size = parseFloat(cs.fontSize), lh = parseFloat(cs.lineHeight) || size;
+    const c = document.createElement("canvas").getContext("2d");
+    c.font = `400 ${size}px ${cs.fontFamily}`;
+    const m = c.measureText("H"), x = c.measureText("x"), d = c.measureText("p");
+    const asc = m.fontBoundingBoxAscent, desc = m.fontBoundingBoxDescent;
+    if (!asc) return;
+    const r = document.createRange(); r.selectNodeContents(h);
+    const first = r.getClientRects()[0], top = first.top - box.getBoundingClientRect().top;
+    const base = top + (first.height - (asc + desc)) / 2 + asc;
+    const upm = v => Math.round(v / size * 1000);
+    const rows = [
+      ["Altura de mayúsculas", base - m.actualBoundingBoxAscent, upm(m.actualBoundingBoxAscent)],
+      ["Altura de x", base - x.actualBoundingBoxAscent, upm(x.actualBoundingBoxAscent)],
+      ["Línea de base", base, 0],
+      ["Descendente", base + d.actualBoundingBoxDescent, -upm(d.actualBoundingBoxDescent)]
+    ];
+    box.innerHTML = rows.map(([n, y, v]) => `<div class="guide" style="top:${Math.round(y)}px"><span>${n} ${v}</span></div>`).join("");
+    requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add("on")));
   }
-  function draw(t) {
-    const sky = g.createLinearGradient(0, 0, 0, H);
-    sky.addColorStop(0, "oklch(22% 0.04 200)"); sky.addColorStop(0.7, "oklch(30% 0.05 195)"); sky.addColorStop(0.86, "oklch(42% 0.05 150)");
-    sky.addColorStop(0.861, "oklch(19% 0.035 200)"); sky.addColorStop(1, "oklch(15% 0.03 200)");
-    g.fillStyle = sky; g.fillRect(0, 0, W, H);
-    // long soft lines of wind above the horizon
-    g.lineWidth = 1;
-    for (let k = 0; k < 7; k++) {
-      const y = H * (0.55 + k * 0.042), a = 0.05 + 0.03 * Math.sin(t * 0.00012 + k);
-      g.strokeStyle = `oklch(90% 0.03 190 / ${a})`;
-      g.beginPath(); g.moveTo(0, y);
-      for (let x = 0; x <= W; x += 40) g.lineTo(x, y + Math.sin(x * 0.004 + t * 0.00018 + k) * 3);
-      g.stroke();
-    }
-    for (const p of pts) {
-      const b = 0.65 + 0.35 * Math.sin(t * 0.001 * p.sp + p.ph);
-      const halo = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, 26 * b + 8);
-      halo.addColorStop(0, `oklch(88% 0.09 75 / ${0.5 * b})`); halo.addColorStop(1, "oklch(88% 0.09 75 / 0)");
-      g.fillStyle = halo; g.beginPath(); g.arc(p.x, p.y, 26 * b + 8, 0, 7); g.fill();
-      g.fillStyle = `oklch(95% 0.06 80 / ${0.75 + 0.25 * b})`; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.fill();
-      // reflection on the land
-      g.fillStyle = `oklch(85% 0.08 75 / ${0.12 * b})`; g.fillRect(p.x - 0.5, p.y + 6, 1, 18 * b);
-    }
-  }
-  function loop(t) { draw(t); raf = visible && !reduce.matches ? requestAnimationFrame(loop) : 0; }
-  function start() { cancelAnimationFrame(raf); layout(); if (reduce.matches) draw(0); else raf = requestAnimationFrame(loop); }
-  const ro = new ResizeObserver(start); ro.observe(cv);
-  const io = new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible && !raf && !reduce.matches) raf = requestAnimationFrame(loop); });
-  io.observe(cv);
+  document.fonts.ready.then(drawGuides);
+  new ResizeObserver(() => document.fonts.ready.then(drawGuides)).observe(document.getElementById("title"));
 
   function render(data) {
     const L = Object.fromEntries(data.listas.map(l => [l.id, l]));
     const D = data.discos, top = D[0], max = top ? top.puntos : 1;
-    nLists = data.listas.length; start();
     document.getElementById("figs").innerHTML = [
       [data.listas.length, "listas sumadas"],
       [D.length, "discos mencionados"],
@@ -220,7 +231,8 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
         const l = L[s.lista];
         return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a class="medio" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="pts">+${esc(s.pts)}</span></li>`;
       }).join("");
-      return `<li class="row${d.rank === 1 ? " first" : ""}">
+      const hay = norm([d.disco, d.artista, d.genero, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
+      return `<li class="row${d.rank === 1 ? " first" : ""}" data-q="${esc(hay)}">
         <span class="rk">${esc(d.rank)}</span>
         <span class="t"><span class="album">${esc(d.disco)}</span><span class="artist">${esc(d.artista)}</span></span>
         <span class="info">${d.genero ? `<span>${esc(d.genero)}</span>` : ""}${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
@@ -229,6 +241,18 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
         <div class="det" id="${id}" hidden><ul>${src}</ul></div>
       </li>`;
     }).join("");
+
+    const rows = [...document.querySelectorAll("#rank > .row")], q = document.getElementById("q"), qn = document.getElementById("qn");
+    let empty = document.createElement("li"); empty.className = "empty"; empty.textContent = "Ningún disco coincide con la búsqueda."; empty.hidden = true;
+    document.getElementById("rank").append(empty);
+    const filter = () => {
+      const terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const r of rows) { const ok = terms.every(t => r.dataset.q.includes(t)); r.classList.toggle("off", !ok); if (ok) n++; }
+      empty.hidden = n > 0;
+      qn.textContent = terms.length ? `${n} de ${rows.length} discos` : "";
+    };
+    q.addEventListener("input", filter);
 
     document.getElementById("srcs").innerHTML = data.listas
       .slice().sort((a, b) => a.region.localeCompare(b.region) || a.medio.localeCompare(b.medio))
