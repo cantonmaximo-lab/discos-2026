@@ -113,7 +113,10 @@ def main():
             if k in alias:
                 artist, album = alias[k]; k = key(artist, album)
             # en una lista sin orden, un disco con número explícito (p. ej. el destacado como 1°) suma como puesto
-            pts = puntos_ranked(pos) if (tipo == "ranked" or pos) else puntos_unranked(len(items))
+            # en una lista con orden, un disco sin número (mención de honor) suma como "cualquier otra cosa": 1 punto
+            if pos: pts = puntos_ranked(pos)
+            elif tipo == "ranked": pts = 1
+            else: pts = puntos_unranked(len(items))
             if any(f["lista"] == lista["id"] for f in discos.get(k, {}).get("fuentes", [])):
                 continue  # el mismo disco repetido dentro de una lista cuenta una vez
             d = discos.setdefault(k, {"artista": artist, "disco": album, "sello": "", "genero": "", "fuentes": []})

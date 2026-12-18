@@ -68,7 +68,12 @@ ol.rank{list-style:none;margin:0;padding:0}
 .scale{list-style:none;margin:0;padding:0}
 .scale li{display:flex;justify-content:space-between;gap:var(--space-md);padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule)}
 .scale b{font:400 1.25rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
-.srcs{list-style:none;margin:var(--space-2xl) 0 0;padding:0;columns:2 300px;column-gap:var(--gap-columns)}
+.ex{margin-top:var(--space-2xl);max-width:42rem}
+.ex h3,.srch{font:500 1.0625rem/1.2 var(--font-display);letter-spacing:-.01em;margin-bottom:var(--space-sm)}
+.ex .sm{margin-bottom:var(--space-sm)}
+.ex .scale li.tot{border-top:var(--rule-thin,1px) solid var(--color-ink);font-weight:500}
+.srch{margin-top:var(--space-2xl)}
+.srcs{list-style:none;margin:var(--space-sm) 0 0;padding:0;columns:2 300px;column-gap:var(--gap-columns)}
 .srcs li{break-inside:avoid;padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-sm)}
 .srcs a{color:var(--color-ink);font-weight:500}
 footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(--space-xl);font-size:var(--text-sm)}
@@ -96,7 +101,7 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
   <div class="wrap">
     <div class="head">
       <h2>El ranking</h2>
-      <p class="sm">Empates: más listas, después más primeros puestos.</p>
+      <p class="sm">Empates: más listas, después más primeros puestos. <a href="#metodo">Cómo se suman los puntos</a></p>
     </div>
     <ol class="rank" id="rank"><li class="row"><span></span><span>Cargando…</span></li></ol>
   </div>
@@ -112,7 +117,7 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
           <li><span>Primer puesto</span><b>10</b></li>
           <li><span>Puestos 2 a 5</span><b>5</b></li>
           <li><span>Puestos 6 a 10</span><b>2</b></li>
-          <li><span>Del 11 en adelante</span><b>1</b></li>
+          <li><span>Del 11 en adelante, y menciones</span><b>1</b></li>
         </ul>
       </div>
       <div>
@@ -123,11 +128,21 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
         </ul>
       </div>
       <div>
+        <h3>Desempates</h3>
+        <p class="sm">Los puntos de cada lista se suman. Si dos discos empatan en puntos, va primero el que aparece en más listas; si siguen empatados, el que tiene más primeros puestos. Si todo es igual, comparten el puesto.</p>
+      </div>
+      <div>
         <h3>Criterios</h3>
         <p class="sm">Todos los medios valen lo mismo. Entra todo lo que aparece en las listas: discos, EPs y reediciones; no entran canciones sueltas. Si un disco aparece escrito distinto en dos listas se cuenta una sola vez. Cuando una lista ordena solo sus primeros puestos y el resto va sin orden, los primeros suman por puesto y el resto como lista sin orden.</p>
         <p class="sm" style="margin-top:var(--space-sm)">El sello sale de las listas que lo informan. El género sale de las listas que lo informan o se asignó a mano a partir de las reseñas; está en revisión.</p>
       </div>
     </div>
+    <div class="ex" id="ejemplo" hidden>
+      <h3>Un ejemplo: el primero del ranking</h3>
+      <p class="sm" id="ex-intro"></p>
+      <ul class="scale" id="ex-list"></ul>
+    </div>
+    <h3 class="srch">Las listas sumadas</h3>
     <ul class="srcs" id="srcs"></ul>
   </div>
 </section>
@@ -142,7 +157,7 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
 {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
-  const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (l.tipo === "unranked" ? "sin orden" : "");
+  const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (l.tipo === "unranked" ? "sin orden" : "mención");
   let nLists = 6;
 
   /* the night: a sky over a low horizon, one lit point per list, breathing slowly */
@@ -221,6 +236,15 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
     document.getElementById("srcs").innerHTML = data.listas
       .slice().sort((a, b) => a.region.localeCompare(b.region) || a.medio.localeCompare(b.medio))
       .map(l => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)} · ${esc(l.region)} · ${esc(l.n)} discos${l.tipo === "unranked" ? ", sin orden" : ""}</li>`).join("");
+    if (top) {
+      document.getElementById("ex-intro").textContent =
+        `${top.disco}, de ${top.artista}, aparece en ${top.listas} listas. Así se llega a sus ${top.puntos} puntos:`;
+      document.getElementById("ex-list").innerHTML = top.fuentes.map(s => {
+        const l = L[s.lista];
+        return `<li><span>${esc(l.medio)} · ${esc(posTxt(s, l))}${l.tipo === "unranked" && !s.pos ? ` (${esc(l.n)} discos)` : ""}</span><b>+${esc(s.pts)}</b></li>`;
+      }).join("") + `<li class="tot"><span>Total</span><b>${esc(top.puntos)}</b></li>`;
+      document.getElementById("ejemplo").hidden = false;
+    }
     if (data.actualizado) document.getElementById("upd").textContent = "Actualizado el " + data.actualizado + ".";
 
     addEventListener("claude:export", e => e.detail.setRows("#rank", D.map(d => ({
