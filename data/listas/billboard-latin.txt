@@ -1,0 +1,31 @@
+# medio: Billboard
+# titulo: Los mejores álbumes latinos de 2026 (tomada de BioBioChile, que reproduce la lista completa)
+# region: Latinoamérica
+# url: https://www.billboard.com/lists/mejores-albumes-musica-latina-2026-clasificados/
+# tipo: ranked
+1. Rawayana - ¿Dónde es el after?
+2. CA7RIEL & Paco Amoroso - Free Spirits
+3. Quevedo - El Baifo
+4. Karol G - No Me Arrepiento de Sentir Tanto
+5. Trueno - TURR4ZO
+6. Fred again.. & LATIN MAFIA - 9 months & 50 hours
+7. Carín León - MUDA
+8. Fonseca - Antes que el tiempo se vaya
+9. Junior H & Gael Valenzuela - DEPR
+10. Kany García - PUERTA ABIERTA
+11. Natanael Cano - Natanael Cano, Vol. 1
+12. Greeicy - CANDELA
+13. Julieta Venegas - Norteña
+14. Mon Laferte - Femme Fatale Vol. 2
+15. Pipe Bueno - Aquí estoy yo
+16. Anitta - EQUILIBRIVM II
+17. Jorge Drexler - Taracá
+18. Xavi - DOSIS
+19. Helado Tropical - Helado Tropical
+20. Francisca Valenzuela - Maldita
+21. Akapellah - La Cruz
+22. Camilo - Para cuando sean mayores
+23. Tokischa - AMOR & DROGA
+24. Wow Popy - Mundial
+25. Eladio Carrión - CORSA
+26. Girl Ultra - RRRomeo
