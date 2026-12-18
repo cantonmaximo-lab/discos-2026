@@ -447,7 +447,6 @@
    "artista": "Faenna",
    "disco": "Hasta mañanita si Dios quiere",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -500,7 +499,6 @@
    "artista": "Dillom",
    "disco": "La nueva violencia",
    "sello": "Bohemian Groove",
-   "genero": "rap, rock",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -568,7 +566,6 @@
    "artista": "Jorge Drexler",
    "disco": "Taracá",
    "sello": "",
-   "genero": "cantautor, candombe",
    "fuentes": [
     {
      "lista": "toomuchdata-general",
@@ -631,7 +628,6 @@
    "artista": "Feli Colina",
    "disco": "La otra mejilla",
    "sello": "Independiente",
-   "genero": "indie, pop",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -689,7 +685,6 @@
    "artista": "Inundaremos",
    "disco": "Tanquemante",
    "sello": "",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "citylab",
@@ -747,7 +742,6 @@
    "artista": "CA7RIEL & Paco Amoroso",
    "disco": "Free Spirits",
    "sello": "",
-   "genero": "pop, funk",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -805,7 +799,6 @@
    "artista": "AKRIILA",
    "disco": "lucy miró al mundo y notó que está girando",
    "sello": "",
-   "genero": "pop experimental",
    "fuentes": [
     {
      "lista": "citylab",
@@ -858,7 +851,6 @@
    "artista": "AgusFortnite2008 & Stiffy",
    "disco": "Perdiendo rasgos adolescentes",
    "sello": "Dale Play Records",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -922,7 +914,6 @@
    "artista": "Karol G",
    "disco": "No Me Arrepiento de Sentir Tanto",
    "sello": "",
-   "genero": "reggaetón",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -970,7 +961,6 @@
    "artista": "Broke Carrey",
    "disco": "Hijo del país",
    "sello": "Bohemian Groove",
-   "genero": "rap, música tradicional argentina",
    "fuentes": [
     {
      "lista": "posdata",
@@ -1028,7 +1018,6 @@
    "artista": "sueter7",
    "disco": "Todo salió bien en la sencilla Villa Quién",
    "sello": "1/4 Compañía Discográfica",
-   "genero": "indie, lo-fi",
    "fuentes": [
     {
      "lista": "interzine",
@@ -1081,7 +1070,6 @@
    "artista": "Guerrita & Manu Beats",
    "disco": "Le salon des refusés",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -1119,7 +1107,6 @@
    "artista": "Marina Herlop",
    "disco": "Dja Dja",
    "sello": "Autoeditado",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -1157,7 +1144,6 @@
    "artista": "Trueno",
    "disco": "Turr4zo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -1211,7 +1197,6 @@
    "artista": "Antropoceno",
    "disco": "No ritmo da Terra",
    "sello": "Longinus",
-   "genero": "post rock, metal, afoxé",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -1259,7 +1244,6 @@
    "artista": "Fred again.. & LATIN MAFIA",
    "disco": "9 months & 50 hours",
    "sello": "",
-   "genero": "electrónica",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -1307,7 +1291,6 @@
    "artista": "Diles Que No Me Maten",
    "disco": "Escrito en agua",
    "sello": "Moonlight Activities",
-   "genero": "",
    "fuentes": [
     {
      "lista": "latimes",
@@ -1350,7 +1333,6 @@
    "artista": "Chuwi",
    "disco": "Libertad",
    "sello": "",
-   "genero": "pop, electrónica, música tradicional puertorriqueña",
    "fuentes": [
     {
      "lista": "posdata",
@@ -1389,7 +1371,6 @@
    "artista": "Triángulo de Amor Bizarro",
    "disco": "Mi catedral",
    "sello": "Sonido Muchacho",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -1427,7 +1408,6 @@
    "artista": "Buenos Vampiros",
    "disco": "El último disparo",
    "sello": "Casa del Puente Discos",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -1470,7 +1450,6 @@
    "artista": "Rawayana",
    "disco": "¿Dónde es el after?",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -1508,7 +1487,6 @@
    "artista": "Six Sex",
    "disco": "Ultra",
    "sello": "Dale Play Records",
-   "genero": "electropop",
    "fuentes": [
     {
      "lista": "latimes",
@@ -1556,7 +1534,6 @@
    "artista": "Hesse Kassel",
    "disco": "Morir saltando",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -1599,7 +1576,6 @@
    "artista": "Bestia Bebé",
    "disco": "Yendo rápido a ningún lugar",
    "sello": "Primavera Labels / Laptra",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -1642,7 +1618,6 @@
    "artista": "Camionero",
    "disco": "Pruebas de Contacto",
    "sello": "El Patio / Tradición Records",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -1685,7 +1660,6 @@
    "artista": "Maria Arnal",
    "disco": "Ama",
    "sello": "Atlantic Records",
-   "genero": "pop, electrónica",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -1723,7 +1697,6 @@
    "artista": "Quevedo",
    "disco": "El Baifo",
    "sello": "",
-   "genero": "pop urbano",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -1761,7 +1734,6 @@
    "artista": "Julieta Venegas",
    "disco": "Norteña",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "latimes",
@@ -1804,7 +1776,6 @@
    "artista": "Álvaro Díaz",
    "disco": "OMAKASE",
    "sello": "",
-   "genero": "reggaetón, rap",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -1837,7 +1808,6 @@
    "artista": "Mon Laferte",
    "disco": "Femme Fatale Vol. 2",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "citylab",
@@ -1875,7 +1845,6 @@
    "artista": "Usted Señalemelo",
    "disco": "Términos & condiciones",
    "sello": "5020 Records / Sony Music Entertainment",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -1913,7 +1882,6 @@
    "artista": "Teodioteodio",
    "disco": "Echaremos el cielo abajo a patadas",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -1946,7 +1914,6 @@
    "artista": "Viva Belgrado",
    "disco": "Mientras el Guadalquivir fluye y fluye y fluye",
    "sello": "Fueled by Salmorejo",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -1979,7 +1946,6 @@
    "artista": "El Príncipe Idiota",
    "disco": "Carisma Secreto",
    "sello": "Geiser Discos",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2012,7 +1978,6 @@
    "artista": "Roce de Mente",
    "disco": "Vertientes, caminos, serpientes",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -2045,7 +2010,6 @@
    "artista": "Alcalá Norte",
    "disco": "Dejémoslo como estaba",
    "sello": "Balaunka",
-   "genero": "post-punk, rock",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -2083,7 +2047,6 @@
    "artista": "Erik Urano",
    "disco": "Stalker",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -2111,7 +2074,6 @@
    "artista": "Little Boogie & Stereo",
    "disco": "El que compró perdió",
    "sello": "Gil",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "posdata",
@@ -2149,7 +2111,6 @@
    "artista": "$lum & xorevenge",
    "disco": "RELATOS",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "lucuma",
@@ -2182,7 +2143,6 @@
    "artista": "Promo x Cierre",
    "disco": "Cómo conseguir wachas",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -2215,7 +2175,6 @@
    "artista": "Zé Pequeña",
    "disco": "A todo ritmo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -2248,7 +2207,6 @@
    "artista": "Isla Mujeres",
    "disco": "Viaje inaugural",
    "sello": "Toto Records",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2286,7 +2244,6 @@
    "artista": "Mujer Cebra",
    "disco": "Inhibidor",
    "sello": "Sony Music Entertainment Argentina",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2324,7 +2281,6 @@
    "artista": "Francisca Valenzuela",
    "disco": "Maldita",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "citylab",
@@ -2357,7 +2313,6 @@
    "artista": "Guazuncho",
    "disco": "Forraje",
    "sello": "Fuego Amigo Discos",
-   "genero": "folk, pop psicodélico",
    "fuentes": [
     {
      "lista": "posdata",
@@ -2390,7 +2345,6 @@
    "artista": "Nacho Vegas",
    "disco": "Vidas semipreciosas",
    "sello": "Oso Polita",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-nacional",
@@ -2418,7 +2372,6 @@
    "artista": "Juliana Linhares",
    "disco": "Até Cansar o Cansaço",
    "sello": "Independente",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -2446,7 +2399,6 @@
    "artista": "La Estrategia del Caracol & Cámara Chilena de la Destrucción",
    "disco": "El hambre y las ganas de comer",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -2479,7 +2431,6 @@
    "artista": "RaiNao",
    "disco": "Marcriá",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -2512,7 +2463,6 @@
    "artista": "Bia Soull",
    "disco": "Pornografia Auditiva",
    "sello": "Warner",
-   "genero": "funk, rap",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -2540,7 +2490,6 @@
    "artista": "Rincon Sapiência",
    "disco": "Um Corpo Preto",
    "sello": "MGoma",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-brasil",
@@ -2568,7 +2517,6 @@
    "artista": "Sly Hop",
    "disco": "Sweg Hop",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "lucuma",
@@ -2591,7 +2539,6 @@
    "artista": "Aiko el grupo",
    "disco": "Señales Brutales",
    "sello": "Primavera Labels",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -2624,7 +2571,6 @@
    "artista": "Ana Milagros",
    "disco": "INSIDE DESIGN",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -2657,7 +2603,6 @@
    "artista": "Anitta",
    "disco": "EQUILIBRIVM (I and II)",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "consequence-latin",
@@ -2690,7 +2635,6 @@
    "artista": "Kiko Dinucci",
    "disco": "Medusa",
    "sello": "Risco",
-   "genero": "rock alternativo",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -2723,7 +2667,6 @@
    "artista": "La Vida Secular",
    "disco": "Un plato en la mesa",
    "sello": "Senda Discos",
-   "genero": "folk, rock psicodélico",
    "fuentes": [
     {
      "lista": "interzine",
@@ -2756,7 +2699,6 @@
    "artista": "Nsqk",
    "disco": "Mosca",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -2784,7 +2726,6 @@
    "artista": "BB Asul",
    "disco": "Miss Universo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2817,7 +2758,6 @@
    "artista": "BOM (Miranda!, Lali)",
    "disco": "Bailar o morir",
    "sello": "Sony Music Entertainment Argentina",
-   "genero": "pop, electrónica",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2850,7 +2790,6 @@
    "artista": "Lido Pimienta",
    "disco": "Caribenya",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -2884,7 +2823,6 @@
    "artista": "Mugre",
    "disco": "Mugre",
    "sello": "",
-   "genero": "post-punk",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -2917,7 +2855,6 @@
    "artista": "Ok Pirámides",
    "disco": "Te Llamamos",
    "sello": "Indie Folks",
-   "genero": "indie, psicodelia",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -2950,7 +2887,6 @@
    "artista": "DJ Ramon Sucesso",
    "disco": "Sexta dos Crias 2.0",
    "sello": "Lugar Alto",
-   "genero": "funk, electrónica",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -2978,7 +2914,6 @@
    "artista": "Ed Maverick",
    "disco": "Sin agua es ruta yerma, Vol. I & II",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "latimes",
@@ -3006,7 +2941,6 @@
    "artista": "Girl Ultra",
    "disco": "RRRomeo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "latimes",
@@ -3034,7 +2968,6 @@
    "artista": "Joystick",
    "disco": "Diarios de Humo",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "interzine",
@@ -3062,7 +2995,6 @@
    "artista": "Magallanes",
    "disco": "El Árbol de los Esfuerzos",
    "sello": "",
-   "genero": "electrónica, música popular colombiana",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -3090,7 +3022,6 @@
    "artista": "SD Kong & C. Spaulding",
    "disco": "Savoir Faire 3",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -3119,7 +3050,6 @@
    "artista": "Erick Hervé",
    "disco": "Un poco de odio",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -3148,7 +3078,6 @@
    "artista": "Estoy Bien",
    "disco": "A la distancia",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -3176,7 +3105,6 @@
    "artista": "Papangu",
    "disco": "Celestial",
    "sello": "DeckDisc",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3204,7 +3132,6 @@
    "artista": "Akapellah",
    "disco": "La Cruz",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -3227,7 +3154,6 @@
    "artista": "Os Garotin",
    "disco": "Força da Juventude",
    "sello": "",
-   "genero": "R&B",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3250,7 +3176,6 @@
    "artista": "Anni B Sweet",
    "disco": "Alegría",
    "sello": "Subterfuge Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -3278,7 +3203,6 @@
    "artista": "Asia Menor",
    "disco": "Vaho",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -3306,7 +3230,6 @@
    "artista": "Buhr",
    "disco": "Feixe de Fogo",
    "sello": "Sound Department",
-   "genero": "alternativo",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -3334,7 +3257,6 @@
    "artista": "Caliope Family",
    "disco": "Emblema",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -3362,7 +3284,6 @@
    "artista": "Carín León",
    "disco": "Muda",
    "sello": "",
-   "genero": "regional mexicano",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -3390,7 +3311,6 @@
    "artista": "Chechi de Marcos",
    "disco": "Ey, no molestes",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -3418,7 +3338,6 @@
    "artista": "Dante Spinetta",
    "disco": "Día 3",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "toomuchdata-general",
@@ -3446,7 +3365,6 @@
    "artista": "EL DOSCIENTOSIETE",
    "disco": "HABLO SOLO",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -3474,7 +3392,6 @@
    "artista": "Electrochongo",
    "disco": "Generoso",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -3502,7 +3419,6 @@
    "artista": "Ludovic",
    "disco": "Ludovic",
    "sello": "Balaclava Records",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3530,7 +3446,6 @@
    "artista": "Tangolo Mangos",
    "disco": "Pedagios Y Caronas",
    "sello": "DeckDisc",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3558,7 +3473,6 @@
    "artista": "Tokischa",
    "disco": "AMOR & DROGA",
    "sello": "",
-   "genero": "dembow",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -3586,7 +3500,6 @@
    "artista": "Toundra",
    "disco": "Siete",
    "sello": "Autoeditado",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -3614,7 +3527,6 @@
    "artista": "EZEZEZ",
    "disco": "Burubero",
    "sello": "LUME! / Altafonte",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -3637,7 +3549,6 @@
    "artista": "Hidrogenesse",
    "disco": "Variaciones Pombo",
    "sello": "Austrohúngaro",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -3660,7 +3571,6 @@
    "artista": "Jaloner y Dabe",
    "disco": "El camino del alfajor",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -3683,7 +3593,6 @@
    "artista": "Kany García",
    "disco": "Puerta Abierta",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -3706,7 +3615,6 @@
    "artista": "Arca",
    "disco": "XXXXX",
    "sello": "",
-   "genero": "electrónica experimental",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -3734,7 +3642,6 @@
    "artista": "Bad Gyal",
    "disco": "Más cara",
    "sello": "",
-   "genero": "reggaetón, dancehall",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -3762,7 +3669,6 @@
    "artista": "CESRV, Febem, Fleezus",
    "disco": "BRIME!!!",
    "sello": "Beatwise Recordings / Empire",
-   "genero": "rap, funk",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3790,7 +3696,6 @@
    "artista": "Cidadão Instigado",
    "disco": "Cidadão Instigado",
    "sello": "Risco / Nublu Records",
-   "genero": "rock alternativo",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3818,7 +3723,6 @@
    "artista": "Clau Aniz",
    "disco": "Mácula",
    "sello": "Mercúrio Música",
-   "genero": "MPB alternativa",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -3846,7 +3750,6 @@
    "artista": "Como Asesinar a Felipes",
    "disco": "Umbral",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "citylab",
@@ -3874,7 +3777,6 @@
    "artista": "Crise",
    "disco": "Por favor, me perdoe. As más notícias finalmente chegaram",
    "sello": "Lastro Musical",
-   "genero": "rock alternativo",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3902,7 +3804,6 @@
    "artista": "crybaby!!",
    "disco": "nadie que escuche crybaby!! merece respeto",
    "sello": "",
-   "genero": "punk",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -3930,7 +3831,6 @@
    "artista": "Edgar & Os Fita",
    "disco": "Faz Frio Mas É Verão",
    "sello": "Outra Música",
-   "genero": "rap, electrónica",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -3958,7 +3858,6 @@
    "artista": "Helado Tropical",
    "disco": "Helado Tropical",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -3986,7 +3885,6 @@
    "artista": "Isla de Caras",
    "disco": "Cosquilla",
    "sello": "Rock City",
-   "genero": "indie pop",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -4014,7 +3912,6 @@
    "artista": "Iza Tkm",
    "disco": "i music listen",
    "sello": "",
-   "genero": "pop, electrónica",
    "fuentes": [
     {
      "lista": "posdata",
@@ -4042,7 +3939,6 @@
    "artista": "Juçara Marçal & Thais Nicodemo",
    "disco": "Dessemelhantes",
    "sello": "YB Music",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4070,7 +3966,6 @@
    "artista": "Maglore",
    "disco": "Fluxo Natural",
    "sello": "Loco Records",
-   "genero": "rock, MPB",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4098,7 +3993,6 @@
    "artista": "Marina Fages",
    "disco": "Atalaya avalancha",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -4126,7 +4020,6 @@
    "artista": "Mora Navarro",
    "disco": "Revolución humana",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -4155,7 +4048,6 @@
    "artista": "OGermano",
    "disco": "VIRADA DE CHAVE",
    "sello": "Ogef",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4183,7 +4075,6 @@
    "artista": "Ottopapi",
    "disco": "Bala de Banana",
    "sello": "Seloki Records",
-   "genero": "alternativo",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4211,7 +4102,6 @@
    "artista": "Pizza",
    "disco": "Así es como se hace",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -4239,7 +4129,6 @@
    "artista": "Pupillo",
    "disco": "Pupillo",
    "sello": "Amor In Sound",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -4267,7 +4156,6 @@
    "artista": "QuedaLivre",
    "disco": "Seres Urbanos",
    "sello": "DeckDisc",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4295,7 +4183,6 @@
    "artista": "Saramalacara",
    "disco": "Mataderos",
    "sello": "Interscope",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -4323,7 +4210,6 @@
    "artista": "Superí",
    "disco": "Las Noches Largas",
    "sello": "",
-   "genero": "indie, pop",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -4351,7 +4237,6 @@
    "artista": "Varanda",
    "disco": "às vezes um sonho…",
    "sello": "Selo Sesc Minas Musical",
-   "genero": "rock, MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -4379,7 +4264,6 @@
    "artista": "Winona Riders",
    "disco": "0%",
    "sello": "Indie Folks",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -4407,7 +4291,6 @@
    "artista": "Wrrn",
    "disco": "Degradarse",
    "sello": "Inerme Discos",
-   "genero": "emo",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -4435,7 +4318,6 @@
    "artista": "Bernal",
    "disco": "Vida y Milagros",
    "sello": "Discos 17 Dolores",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -4458,7 +4340,6 @@
    "artista": "El Diablo de Shanghai",
    "disco": "Testamento",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -4481,7 +4362,6 @@
    "artista": "Eladio Carrión",
    "disco": "Corsa",
    "sello": "",
-   "genero": "trap",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -4504,7 +4384,6 @@
    "artista": "Flavio Rodríguez",
    "disco": "Tornado",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -4527,7 +4406,6 @@
    "artista": "From",
    "disco": "Furar Hondo",
    "sello": "Humo Internacional",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -4550,7 +4428,6 @@
    "artista": "Johnny Doc & Allan Parrish",
    "disco": "Otro cliente satisfecho",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -4573,7 +4450,6 @@
    "artista": "La Brígida Orquesta",
    "disco": "Ciudad de piedra",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -4596,7 +4472,6 @@
    "artista": "Marchitorial",
    "disco": "Loosh!",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -4619,7 +4494,6 @@
    "artista": "Maxikiosco, Pagano",
    "disco": "VENDEHUMO",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "ejez",
@@ -4642,7 +4516,6 @@
    "artista": "Melissa Aldana",
    "disco": "Filin",
    "sello": "",
-   "genero": "jazz",
    "fuentes": [
     {
      "lista": "citylab",
@@ -4665,7 +4538,6 @@
    "artista": "nigeria futebol clube",
    "disco": "Ambiente Jazz",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -4688,7 +4560,6 @@
    "artista": "Rxnde Akozta & Delle Digga",
    "disco": "CREAMINAL",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -4711,7 +4582,6 @@
    "artista": "Víctimas de Vértigo",
    "disco": "Sueño eterno",
    "sello": "G Music",
-   "genero": "rock alternativo, electrónica",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -4734,7 +4604,6 @@
    "artista": "Zé Pequeña",
    "disco": "La Favorita de Dios",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -4757,7 +4626,6 @@
    "artista": "Adiós Adiós",
    "disco": "La cuchara caliente, la sopa fría",
    "sello": "Cimatorio Fuexo Recordings",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -4780,7 +4648,6 @@
    "artista": "Luis7Lunes & Kid Sánchez",
    "disco": "V Sabor",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -4804,7 +4671,6 @@
    "artista": "Ana Lua Caiano",
    "disco": "Devagar Que A Vida É Corta",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -4822,7 +4688,6 @@
    "artista": "Juliana Quédate Otro Día",
    "disco": "El Último Festivo I",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -4840,7 +4705,6 @@
    "artista": "Kiera Quispe",
    "disco": "Pura Vanidad",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "nuevovoltaje",
@@ -4858,7 +4722,6 @@
    "artista": "Mayte Martín",
    "disco": "In illo tempore",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -4876,7 +4739,6 @@
    "artista": "Perra Brava",
    "disco": "¡Tenga pa' que se entretenga!",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -4894,7 +4756,6 @@
    "artista": "Cain Culto",
    "disco": "CULTO",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "consequence-latin",
@@ -4917,7 +4778,6 @@
    "artista": "Comevidrio",
    "disco": "Lobotomía Gratis",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -4940,7 +4800,6 @@
    "artista": "Criolo, Dino D'Santiago e Amaro Freitas",
    "disco": "CRIOLO, AMARO E DINO",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -4963,7 +4822,6 @@
    "artista": "Daga Voladora",
    "disco": "La luna sobre el desierto",
    "sello": "Lovemonk",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -4986,7 +4844,6 @@
    "artista": "Empress Of",
    "disco": "Dream House",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "latimes",
@@ -5009,7 +4866,6 @@
    "artista": "Fabiano do Nascimento",
    "disco": "Vila",
    "sello": "",
-   "genero": "clásica, jazz",
    "fuentes": [
     {
      "lista": "posdata",
@@ -5032,7 +4888,6 @@
    "artista": "Fito Páez",
    "disco": "Shine",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -5055,7 +4910,6 @@
    "artista": "For Your Information",
    "disco": "Y todo este futuro",
    "sello": "Coequipier",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -5078,7 +4932,6 @@
    "artista": "Jeke Mamoneos & Esse Delgado",
    "disco": "El Precio del Hachís en Estocolmo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -5101,7 +4954,6 @@
    "artista": "Las Áñez",
    "disco": "Dualismo Mágico",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -5124,7 +4976,6 @@
    "artista": "Mala Gestión",
    "disco": "Hacemos lo que podemos",
    "sello": "Acqustic",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -5147,7 +4998,6 @@
    "artista": "Phuyu y la Fantasma",
    "disco": "Anticuecas subterráneas (Reconstruidas)",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -5170,7 +5020,6 @@
    "artista": "Rodrigo Cuevas",
    "disco": "Manual de belleza",
    "sello": "Sony Music",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -5193,7 +5042,6 @@
    "artista": "Sa!koro",
    "disco": "una carta de amor",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -5216,7 +5064,6 @@
    "artista": "Solok.Os",
    "disco": "Rabbit Hole",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -5239,7 +5086,6 @@
    "artista": "Zábaz",
    "disco": "Flaneur",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -5262,7 +5108,6 @@
    "artista": "ÁMBAR",
    "disco": "Mariposa",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5285,7 +5130,6 @@
    "artista": "Apartamentos Acapulco",
    "disco": "Todos quieren ser los campeones",
    "sello": "El Ejército Rojo",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -5308,7 +5152,6 @@
    "artista": "Baja Killa",
    "disco": "Rompecabezas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5331,7 +5174,6 @@
    "artista": "Bastro",
    "disco": "Anónima Sociedad",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5354,7 +5196,6 @@
    "artista": "Cariño",
    "disco": "Pop! Magic! Tragedy!",
    "sello": "Sonido Muchacho",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -5377,7 +5218,6 @@
    "artista": "Carlos Vives",
    "disco": "El último disco Vol. 1",
    "sello": "",
-   "genero": "vallenato, pop",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -5400,7 +5240,6 @@
    "artista": "Cidade Dormitório",
    "disco": "Cinema Bélico?",
    "sello": "Matraca Records / YB Music",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -5423,7 +5262,6 @@
    "artista": "Clamor",
    "disco": "Colisiones",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5446,7 +5284,6 @@
    "artista": "DEAFKIDS",
    "disco": "CICATRIZES DO FUTURO",
    "sello": "Neurot Recordings",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -5469,7 +5306,6 @@
    "artista": "doppel gangs",
    "disco": "ZZZimón",
    "sello": "",
-   "genero": "electrónica",
    "fuentes": [
     {
      "lista": "input",
@@ -5492,7 +5328,6 @@
    "artista": "Draco Rosa",
    "disco": "Olas de Luz",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -5515,7 +5350,6 @@
    "artista": "Elena",
    "disco": "Nuevos Años Locos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5538,7 +5372,6 @@
    "artista": "Esterea",
    "disco": "Cuando Amanezca",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5561,7 +5394,6 @@
    "artista": "Exclusive Os Cabides",
    "disco": "Feliz e Triste ao Mesmo Tempo",
    "sello": "Independente",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -5584,7 +5416,6 @@
    "artista": "fasciolo",
    "disco": "fasciolofía",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -5607,7 +5438,6 @@
    "artista": "FBC e BAKA",
    "disco": "TAMBORES, CAFEZAIS, FUZIS, GUARANAS E OUTRAS BRASILIDADES",
    "sello": "",
-   "genero": "rap, rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -5630,7 +5460,6 @@
    "artista": "FLVCKKA",
    "disco": "Hypercorridos Vol. 1",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -5653,7 +5482,6 @@
    "artista": "Fonso y las Paritarias",
    "disco": "América del Futuro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5676,7 +5504,6 @@
    "artista": "Fortuna",
    "disco": "Corre La Luna",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5699,7 +5526,6 @@
    "artista": "Gepe",
    "disco": "Oro",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "citylab",
@@ -5722,7 +5548,6 @@
    "artista": "Ítallo",
    "disco": "Catatau",
    "sello": "Esfera / Loco Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -5745,7 +5570,6 @@
    "artista": "IZA",
    "disco": "ZAZA",
    "sello": "",
-   "genero": "pop, reggae",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -5768,7 +5592,6 @@
    "artista": "Juane Pellegrin",
    "disco": "Elige Vida",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5791,7 +5614,6 @@
    "artista": "Julieta Laso",
    "disco": "Fabriquera",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -5814,7 +5636,6 @@
    "artista": "KAMARADA",
    "disco": "DEFRENTEMAL",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5837,7 +5658,6 @@
    "artista": "Kidd Voodoo",
    "disco": "Euforia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -5860,7 +5680,6 @@
    "artista": "Kironimia",
    "disco": "Cuando Las Manos Cantan",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5883,7 +5702,6 @@
    "artista": "La Prima & Canter Beat",
    "disco": "Victoria Boicot",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -5906,7 +5724,6 @@
    "artista": "La Real Academia",
    "disco": "Odio Absoluto",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5929,7 +5746,6 @@
    "artista": "Lichi",
    "disco": "Escuchen Los Sonidos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5952,7 +5768,6 @@
    "artista": "Lisa María",
    "disco": "Lisa María",
    "sello": "Hora Cero Records",
-   "genero": "pop, electrónica",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -5975,7 +5790,6 @@
    "artista": "Los Magos",
    "disco": "1",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -5998,7 +5812,6 @@
    "artista": "Los Punsetes",
    "disco": "Un río de angustia desbocada",
    "sello": "Sonido Muchacho",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -6021,7 +5834,6 @@
    "artista": "Los Subtítulos",
    "disco": "El Festival de Argumento",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6044,7 +5856,6 @@
    "artista": "Lu Glass",
    "disco": "En la ribera de la noche plutónica",
    "sello": "Puddle Label",
-   "genero": "dream pop",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -6067,7 +5878,6 @@
    "artista": "luci le",
    "disco": "Niña Flor",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -6090,7 +5900,6 @@
    "artista": "Luiz Barata",
    "disco": "Eterno Menino Levado",
    "sello": "Torcicolo",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -6113,7 +5922,6 @@
    "artista": "Madee",
    "disco": "Bury Me in the Craters of the Moon",
    "sello": "Bcore Disc",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -6136,7 +5944,6 @@
    "artista": "Milo J",
    "disco": "La jangada",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -6159,7 +5966,6 @@
    "artista": "Mucho",
    "disco": "¿puede Martí bajar a jugar?",
    "sello": "G.O.Z.Z. Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -6182,7 +5988,6 @@
    "artista": "Mujeres",
    "disco": "Es un dolor inexplicable",
    "sello": "Sonido Muchacho",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -6205,7 +6010,6 @@
    "artista": "Nação Zumbi",
    "disco": "Outro Carnaval",
    "sello": "Babel",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -6228,7 +6032,6 @@
    "artista": "Natanael Cano",
    "disco": "Natanael Cano, Vol. 1",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -6251,7 +6054,6 @@
    "artista": "Neokira",
    "disco": "Bien, gracias ¿Y usted?",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6274,7 +6076,6 @@
    "artista": "Nirosta Steel",
    "disco": "My Skyscraper",
    "sello": "Ulyssa",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -6297,7 +6098,6 @@
    "artista": "Oblomov",
    "disco": "Questão de Fogo",
    "sello": "Honey Bomb Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -6320,7 +6120,6 @@
    "artista": "Omar Courtz",
    "disco": "Por si mañana no estoy",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -6343,7 +6142,6 @@
    "artista": "Pablo y Los Ciervos Dorados",
    "disco": "Vino",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -6366,7 +6164,6 @@
    "artista": "paco te quiero",
    "disco": "Hay un pez naranja en el suelo del metro",
    "sello": "Helsinkipro",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -6389,7 +6186,6 @@
    "artista": "Pedro Lanches",
    "disco": "PEPO",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -6412,7 +6208,6 @@
    "artista": "Pipiolas",
    "disco": "Pipiolas",
    "sello": "Elefant Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -6435,7 +6230,6 @@
    "artista": "Piraña",
    "disco": "Una ventana para respirar",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -6458,7 +6252,6 @@
    "artista": "Planes para una fuga",
    "disco": "Elegía",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6481,7 +6274,6 @@
    "artista": "Portland",
    "disco": "Arte Trágico",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6504,7 +6296,6 @@
    "artista": "Pretoria",
    "disco": "Tristeza Criolla",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6527,7 +6318,6 @@
    "artista": "Proyecto Deep Theo",
    "disco": "Sesenta metros bajo tierra",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6550,7 +6340,6 @@
    "artista": "Que Mal Te Sale Vivir",
    "disco": "Que Mal Te Sale Vivir",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6573,7 +6362,6 @@
    "artista": "Ramper",
    "disco": "Dos criaturas",
    "sello": "Humo Internacional",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -6596,7 +6384,6 @@
    "artista": "Renaldo & Clara",
    "disco": "L'Encant",
    "sello": "Primavera Labels",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -6619,7 +6406,6 @@
    "artista": "Ryan",
    "disco": "Zafarrancho",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6642,7 +6428,6 @@
    "artista": "Ryan Castro y J Balvin",
    "disco": "OMERTA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -6665,7 +6450,6 @@
    "artista": "Ryan Fidelis",
    "disco": "Tons de Marrom",
    "sello": "Cuervo Musica",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -6688,7 +6472,6 @@
    "artista": "Sara Hebe",
    "disco": "Negocionismo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "input",
@@ -6711,7 +6494,6 @@
    "artista": "Seu Jorge",
    "disco": "The Other Side",
    "sello": "Amor in Sound / Black Service",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -6734,7 +6516,6 @@
    "artista": "Siempre No",
    "disco": "El campamento de futbol y actuación del rey pelé",
    "sello": "",
-   "genero": "indie rock",
    "fuentes": [
     {
      "lista": "posdata",
@@ -6757,7 +6538,6 @@
    "artista": "The Warning",
    "disco": "Everything's Falling",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -6780,7 +6560,6 @@
    "artista": "Tomasito",
    "disco": "Los Laureles",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -6803,7 +6582,6 @@
    "artista": "Tomates en Verano",
    "disco": "El Color del Mar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6826,7 +6604,6 @@
    "artista": "Vera Fischer Era Clubber",
    "disco": "VERAS II",
    "sello": "",
-   "genero": "electrónica",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -6849,7 +6626,6 @@
    "artista": "Vicente Colombo",
    "disco": "Cómo Encontrar Hogar en Casa Ajena",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -6872,7 +6648,6 @@
    "artista": "Villano Antillano",
    "disco": "Ante el umbral del peligro no siento temor",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -6895,7 +6670,6 @@
    "artista": "Vitor Araújo",
    "disco": "Toró",
    "sello": "Risco",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -6918,7 +6692,6 @@
    "artista": "Viuda Federal",
    "disco": "Gloria Morir",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "florviva",
@@ -6941,7 +6714,6 @@
    "artista": "Xavi",
    "disco": "Dosis",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -6964,7 +6736,6 @@
    "artista": "Yendry",
    "disco": "Como agua",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -6987,7 +6758,6 @@
    "artista": "Afrodite BXD",
    "disco": "O Começo de Algo Novo",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -7005,7 +6775,6 @@
    "artista": "Alcolirykoz",
    "disco": "Inmensa minoría",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -7023,7 +6792,6 @@
    "artista": "Alicia Morales",
    "disco": "Honores a Antonio Pozo 'El Mochuelo'",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -7041,7 +6809,6 @@
    "artista": "Andrés Barrios",
    "disco": "Marea viva",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -7059,7 +6826,6 @@
    "artista": "Araña",
    "disco": "Araña",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -7077,7 +6843,6 @@
    "artista": "Audio Solenoide",
    "disco": "Luz y Estrellas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "nuevovoltaje",
@@ -7095,7 +6860,6 @@
    "artista": "Bemti",
    "disco": "Adeus Atlântico",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -7113,7 +6877,6 @@
    "artista": "Black Pantera",
    "disco": "Continental",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -7131,7 +6894,6 @@
    "artista": "Califato 3/4",
    "disco": "Compañera del alma",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -7149,7 +6911,6 @@
    "artista": "Castellanos",
    "disco": "Indios",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -7167,7 +6928,6 @@
    "artista": "Chico Pérez & Sergio de Lope",
    "disco": "Ibérica",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -7185,7 +6945,6 @@
    "artista": "Congelador",
    "disco": "Distancia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "lucuma",
@@ -7203,7 +6962,6 @@
    "artista": "Cósmica Pop",
    "disco": "Cielo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "nuevovoltaje",
@@ -7221,7 +6979,6 @@
    "artista": "Davus",
    "disco": "Salud, dinero y amor",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -7239,7 +6996,6 @@
    "artista": "Encarta 98",
    "disco": "lucero",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -7257,7 +7013,6 @@
    "artista": "Kaatayra",
    "disco": "Caminhos de Água",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -7275,7 +7030,6 @@
    "artista": "La Tremendita",
    "disco": "Menos es más",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -7293,7 +7047,6 @@
    "artista": "Lila Ragun",
    "disco": "Vitauva Mixtape",
    "sello": "",
-   "genero": "sierreño, rap",
    "fuentes": [
     {
      "lista": "posdata",
@@ -7311,7 +7064,6 @@
    "artista": "Lokesea mariano",
    "disco": "L'último Cavalere Fratello",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -7329,7 +7081,6 @@
    "artista": "Los Esteroides",
    "disco": "Ciudad elefante",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -7347,7 +7098,6 @@
    "artista": "Marcelinho MeteBala",
    "disco": "Quebradeira Pura, Computaria Soundsystem",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -7365,7 +7115,6 @@
    "artista": "María y Los Templos",
    "disco": "Fiebre",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -7383,7 +7132,6 @@
    "artista": "Maximiliano Calvo",
    "disco": "Terapia de grupo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -7401,7 +7149,6 @@
    "artista": "Metal",
    "disco": "Metal presenta: Los Latin Grimey",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -7419,7 +7166,6 @@
    "artista": "Mexican Institute of Sound & Meridian Brothers",
    "disco": "Ruido Tovar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-generos",
@@ -7437,7 +7183,6 @@
    "artista": "Niña Polaca",
    "disco": "¿Dónde está la ONU cuando más la necesitas?",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-nacional",
@@ -7455,7 +7200,6 @@
    "artista": "Original Juan",
    "disco": "Reflejos",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -7473,7 +7217,6 @@
    "artista": "Promo x Cierre",
    "disco": "Promo x Cierre",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "ejez",
@@ -7491,7 +7234,6 @@
    "artista": "Razones para el Olvido",
    "disco": "Razones para el Olvido",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "nuevovoltaje",
@@ -7509,7 +7251,6 @@
    "artista": "Rebrote",
    "disco": "Rebrote",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elpais-nacional",
@@ -7527,7 +7268,6 @@
    "artista": "Rubio",
    "disco": "Espero podamos ver un ovni juntos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -7545,7 +7285,6 @@
    "artista": "Siete9",
    "disco": "El tiempo no se detiene",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -7563,7 +7302,6 @@
    "artista": "Supertarde",
    "disco": "Supertarde",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "nuevovoltaje",
@@ -7581,7 +7319,6 @@
    "artista": "Columpios al Suelo",
    "disco": "Desarme en el aire",
    "sello": "Sello Fisura",
-   "genero": "shoegaze, noise",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -7605,7 +7342,6 @@
    "artista": "Orquesta Akokán",
    "disco": "América!",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -7629,7 +7365,6 @@
    "artista": "Pielroja & Alka Produce",
    "disco": "Brujería",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -7653,7 +7388,6 @@
    "artista": "Adelaida",
    "disco": "Superclub",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7671,7 +7405,6 @@
    "artista": "Adiós Cometa",
    "disco": "Un destello de luz",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -7689,7 +7422,6 @@
    "artista": "Aisles",
    "disco": "Irrationally",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7707,7 +7439,6 @@
    "artista": "Ana Tijoux & DJ Dacel",
    "disco": "97 (EP)",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "citylab",
@@ -7725,7 +7456,6 @@
    "artista": "Austin TV",
    "disco": "MA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -7743,7 +7473,6 @@
    "artista": "Benjamín Walker",
    "disco": "Presente (en Vivo)",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -7761,7 +7490,6 @@
    "artista": "bobo.malamore & Ciclo",
    "disco": "¥£ V¥AGG¥O",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -7779,7 +7507,6 @@
    "artista": "Bruno Pernadas",
    "disco": "Unlikely, maybe",
    "sello": "",
-   "genero": "jazz, pop psicodélico",
    "fuentes": [
     {
      "lista": "posdata",
@@ -7797,7 +7524,6 @@
    "artista": "Catalina y las Bordonas de Oro",
    "disco": "La alegría de los que lloran",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -7815,7 +7541,6 @@
    "artista": "Chercán",
    "disco": "Canto de silicio",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7833,7 +7558,6 @@
    "artista": "Cordera & La Caravana",
    "disco": "La fuente",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -7851,7 +7575,6 @@
    "artista": "Cruzando el Charco",
    "disco": "Desactivar el Drama",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -7869,7 +7592,6 @@
    "artista": "Daddy Yankee",
    "disco": "La Postal",
    "sello": "",
-   "genero": "reggaetón",
    "fuentes": [
     {
      "lista": "consequence-latin",
@@ -7887,7 +7609,6 @@
    "artista": "Dandara",
    "disco": "Ciudad del sol",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "toomuchdata-general",
@@ -7905,7 +7626,6 @@
    "artista": "Dano, Mir Nicolás, H de Perra & Cerounno",
    "disco": "Tierras raras",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -7923,7 +7643,6 @@
    "artista": "Derrumbando Defensas",
    "disco": "Condenados a la destrucción",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7941,7 +7660,6 @@
    "artista": "El Fruto del Ruido",
    "disco": "Calíboro",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7959,7 +7677,6 @@
    "artista": "Enjambre",
    "disco": "Daños luz",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -7977,7 +7694,6 @@
    "artista": "Error Vanessa",
    "disco": "Indomable",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -7995,7 +7711,6 @@
    "artista": "F600 y Leonino",
    "disco": "Cobijo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -8013,7 +7728,6 @@
    "artista": "Fonseca",
    "disco": "Antes que el tiempo se vaya",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -8031,7 +7745,6 @@
    "artista": "Griffonik",
    "disco": "Vacaciones en tus ojos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "toomuchdata-general",
@@ -8049,7 +7762,6 @@
    "artista": "Índio da Cuíca",
    "disco": "Zing Zing",
    "sello": "QTV",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -8067,7 +7779,6 @@
    "artista": "Junior H & Gael Valenzuela",
    "disco": "DEPR",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -8085,7 +7796,6 @@
    "artista": "Kase.O",
    "disco": "Camisa de Fuerza",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -8103,7 +7813,6 @@
    "artista": "Kinix Ahau",
    "disco": "La Confección del Manto",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -8121,7 +7830,6 @@
    "artista": "La Reina Mora & Kas Rules",
    "disco": "LA MATADORA",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -8139,7 +7847,6 @@
    "artista": "Las Pelotas",
    "disco": "Sin la piel",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -8157,7 +7864,6 @@
    "artista": "Los Caligaris",
    "disco": "Caligaris Sí",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -8175,7 +7881,6 @@
    "artista": "Los Pérez García",
    "disco": "Ikigai",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -8193,7 +7898,6 @@
    "artista": "Los Pericos",
    "disco": "Inmortal",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "estacionk2",
@@ -8211,7 +7915,6 @@
    "artista": "Los Tres",
    "disco": "XCLNT",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "citylab",
@@ -8229,7 +7932,6 @@
    "artista": "Lucas Pulcro",
    "disco": "Esprit de Finesse",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -8247,7 +7949,6 @@
    "artista": "Manuela Ocampo",
    "disco": "Ocasos y Albas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -8265,7 +7966,6 @@
    "artista": "MIG-21",
    "disco": "A tu estado",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8283,7 +7983,6 @@
    "artista": "Navaja",
    "disco": "Primer corte",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8301,7 +8000,6 @@
    "artista": "Orion XL",
    "disco": "Ictus",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -8319,7 +8017,6 @@
    "artista": "Overtoun",
    "disco": "Death Drive Anthropology",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8337,7 +8034,6 @@
    "artista": "Pink Pablo",
    "disco": "PINK LEMONADE",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -8355,7 +8051,6 @@
    "artista": "PNO & AL",
    "disco": "First Gen Linx",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -8373,7 +8068,6 @@
    "artista": "Priteo & Ochoa",
    "disco": "Sol Bajo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -8391,7 +8085,6 @@
    "artista": "Raül Refree",
    "disco": "La bola negra: Deluxe Edition",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elmundo",
@@ -8409,7 +8102,6 @@
    "artista": "Sa!koro",
    "disco": "Malabarista",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -8427,7 +8119,6 @@
    "artista": "Sho-Hai",
    "disco": "Silencio",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "toomuchdata-espanol",
@@ -8445,7 +8136,6 @@
    "artista": "Slowkiss",
    "disco": "Fresh",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8463,7 +8153,6 @@
    "artista": "SP1WN, Magg7 & Jay Trama",
    "disco": "ONIGAWARA",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "gadc333",
@@ -8481,7 +8170,6 @@
    "artista": "Vic Deal",
    "disco": "La senda de Hakim, vol. 1",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -8499,7 +8187,6 @@
    "artista": "Without The Sun",
    "disco": "III",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8517,7 +8204,6 @@
    "artista": "Wyz Montecristo",
    "disco": "Tiempo de Dios",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "docjota",
@@ -8535,7 +8221,6 @@
    "artista": "Yambo",
    "disco": "¡Avísale!",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -8553,7 +8238,6 @@
    "artista": "091",
    "disco": "Espejismo nº 9",
    "sello": "Universal",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -8571,7 +8255,6 @@
    "artista": "28lexxx",
    "disco": "28€",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -8589,7 +8272,6 @@
    "artista": "Abelocain",
    "disco": "Santiago no espera",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -8607,7 +8289,6 @@
    "artista": "Abhir",
    "disco": "Ultraswan",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -8625,7 +8306,6 @@
    "artista": "Adam Tully",
    "disco": "Cuartetos guitarreros II",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -8643,7 +8323,6 @@
    "artista": "Adame DJ",
    "disco": "Músicas Para Ouvir No After",
    "sello": "Ones and Zeros",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -8661,7 +8340,6 @@
    "artista": "Adrián Berra",
    "disco": "Antes de saltar",
    "sello": "",
-   "genero": "cantautor",
    "fuentes": [
     {
      "lista": "input",
@@ -8679,7 +8357,6 @@
    "artista": "Afrodisíaco",
    "disco": "Palenque afrodisíaco",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -8697,7 +8374,6 @@
    "artista": "Airbag",
    "disco": "Una extraña fuerza",
    "sello": "Sonido Muchacho",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -8715,7 +8391,6 @@
    "artista": "Aïtawa",
    "disco": "Pasaje",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -8733,7 +8408,6 @@
    "artista": "Alaíde Costa",
    "disco": "Meu Vício na Dor de Amar Demais",
    "sello": "Samba Rock",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -8751,7 +8425,6 @@
    "artista": "Alani",
    "disco": "Brazylife",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -8769,7 +8442,6 @@
    "artista": "Alejandro Bordas",
    "disco": "Mudanza",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -8787,7 +8459,6 @@
    "artista": "Alejandro Guyot",
    "disco": "Gualicho de tango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -8805,7 +8476,6 @@
    "artista": "Alice Caymmi",
    "disco": "Caymmi",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -8823,7 +8493,6 @@
    "artista": "Allegro",
    "disco": "Unidades de medida",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -8841,7 +8510,6 @@
    "artista": "Alleh",
    "disco": "Cuando sea grande",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -8859,7 +8527,6 @@
    "artista": "Alles Club",
    "disco": "O Disco do Luto (The Grief Album)",
    "sello": "",
-   "genero": "rock instrumental",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -8877,7 +8544,6 @@
    "artista": "Altertango",
    "disco": "La saga de los márgenes",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -8895,7 +8561,6 @@
    "artista": "Andrea Bejar",
    "disco": "In bloom",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -8913,7 +8578,6 @@
    "artista": "Anelis Assumpção",
    "disco": "Anelis e o Favo Favorito",
    "sello": "Taurina",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -8931,7 +8595,6 @@
    "artista": "Ángel Fernández",
    "disco": "La misma canción, vol. I",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -8949,7 +8612,6 @@
    "artista": "Ania Ivania",
    "disco": "Nubada",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -8967,7 +8629,6 @@
    "artista": "Aníbal Berraute",
    "disco": "Neopía",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -8985,7 +8646,6 @@
    "artista": "anti",
    "disco": "vendedor ambulante de estrellas va por la avenida de espuma de mar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9003,7 +8663,6 @@
    "artista": "Aq & Otta",
    "disco": "Cocina por peso$",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -9021,7 +8680,6 @@
    "artista": "Arcángel",
    "disco": "La 8va Maravilla",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -9039,7 +8697,6 @@
    "artista": "Arde Bogotá",
    "disco": "Manufacturas del Club de la Gente Sola",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -9057,7 +8714,6 @@
    "artista": "ARPAK e Vici",
    "disco": "TODO DURO VS HOLYFIELD",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -9075,7 +8731,6 @@
    "artista": "Atilio",
    "disco": "Tránsito",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9093,7 +8748,6 @@
    "artista": "Aya Ibeji",
    "disco": "Ativação Travesty",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -9111,7 +8765,6 @@
    "artista": "Babidi",
    "disco": "Tape do Azulão",
    "sello": "Sujoground",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -9129,7 +8782,6 @@
    "artista": "Bac",
    "disco": "Blondie",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9147,7 +8799,6 @@
    "artista": "Balta",
    "disco": "Ayer dijiste mañana",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9165,7 +8816,6 @@
    "artista": "BATOPILAS",
    "disco": "CREMA DE SUEÑOS",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -9183,7 +8833,6 @@
    "artista": "Battle of the Drums",
    "disco": "Hamalali Wanigu",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9201,7 +8850,6 @@
    "artista": "Bebé",
    "disco": "Dissolução",
    "sello": "Loco Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -9219,7 +8867,6 @@
    "artista": "Belén Natalí",
    "disco": "RÏO",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -9237,7 +8884,6 @@
    "artista": "Bianca y los cortados",
    "disco": "También es tango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -9255,7 +8901,6 @@
    "artista": "Bic",
    "disco": "Liminal",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9273,7 +8918,6 @@
    "artista": "Bill Orcutt, Mabe Fratti",
    "disco": "Almost waking",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9291,7 +8935,6 @@
    "artista": "Bob Crous",
    "disco": "BRUTO",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -9309,7 +8952,6 @@
    "artista": "Brunio Who",
    "disco": "La Frecuencia S02",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "input",
@@ -9327,7 +8969,6 @@
    "artista": "Bunbury",
    "disco": "De un siglo anterior",
    "sello": "Warner",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9345,7 +8986,6 @@
    "artista": "Caibo",
    "disco": "La del sol amada",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9363,7 +9003,6 @@
    "artista": "Calle Cortada",
    "disco": "Otro Espejismo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -9381,7 +9020,6 @@
    "artista": "Camilo",
    "disco": "Para cuando sean mayores",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -9399,7 +9037,6 @@
    "artista": "Canales Nacionales",
    "disco": "Ruidos Modernos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -9417,7 +9054,6 @@
    "artista": "Capricho",
    "disco": "Losnene",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9435,7 +9071,6 @@
    "artista": "Carlangas",
    "disco": "Universo paralelo",
    "sello": "Caries Records / Virgin",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9453,7 +9088,6 @@
    "artista": "Carlos Cabezas",
    "disco": "Mil Cabezas (en vivo)",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -9471,7 +9105,6 @@
    "artista": "Carlos Méndez",
    "disco": "Parafernalia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9489,7 +9122,6 @@
    "artista": "Carlos Rizzi",
    "disco": "Todo objeto es ruina",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -9507,7 +9139,6 @@
    "artista": "Carmen Aciar",
    "disco": "De amores y miedos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9525,7 +9156,6 @@
    "artista": "Carolina Minella",
    "disco": "Besaré la memoria",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -9543,7 +9173,6 @@
    "artista": "Carolina Otero & The Someone Elses",
    "disco": "Lilith lo sabe",
    "sello": "Hurrah! Música",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9561,7 +9190,6 @@
    "artista": "Catalina Ammaturo",
    "disco": "I Just Wanna Make My Daddy Proud",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -9579,7 +9207,6 @@
    "artista": "Cecilia Gauna",
    "disco": "Ofrenda",
    "sello": "",
-   "genero": "folklore",
    "fuentes": [
     {
      "lista": "input",
@@ -9597,7 +9224,6 @@
    "artista": "Cero",
    "disco": "Yo Pray",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9615,7 +9241,6 @@
    "artista": "César Angeleri, Nicolás Peyrat & Diego Aubía",
    "disco": "París: Punto de partida",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -9633,7 +9258,6 @@
    "artista": "Chiva Flor",
    "disco": "Queremos decir tanto",
    "sello": "Autoeditado",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9651,7 +9275,6 @@
    "artista": "Chococorn And The Sugarcanes",
    "disco": "Todos Os Cães Merecem o Céu",
    "sello": "+Um Hits",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -9669,7 +9292,6 @@
    "artista": "Chu Chi Cha",
    "disco": "Baila libre!",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9687,7 +9309,6 @@
    "artista": "Chúpame el Dedo",
    "disco": "Nos Vemos el Próximo Año",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -9705,7 +9326,6 @@
    "artista": "Ciarán",
    "disco": "Róisín",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9723,7 +9343,6 @@
    "artista": "Ciegossordomudos",
    "disco": "PILOTOAUTOMÁTICO",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -9741,7 +9360,6 @@
    "artista": "Clarent",
    "disco": "No pasa nada hombre",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -9759,7 +9377,6 @@
    "artista": "Cloe Abigail",
    "disco": "Oscuro Corazón",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -9777,7 +9394,6 @@
    "artista": "Clúster",
    "disco": "Entre el progreso y el caboverdiano",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -9795,7 +9411,6 @@
    "artista": "Coghlan",
    "disco": "Hiper Coghlan",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -9813,7 +9428,6 @@
    "artista": "Comic Sans",
    "disco": "Todas las cosas que nos salieron mal",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -9831,7 +9445,6 @@
    "artista": "Conejo Esquizoide",
    "disco": "Herbario (EP)",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -9849,7 +9462,6 @@
    "artista": "Congreso",
    "disco": "Congreso Invita",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -9867,7 +9479,6 @@
    "artista": "Coper",
    "disco": "Este Incendio",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -9885,7 +9496,6 @@
    "artista": "Cyano",
    "disco": "reducción de daño",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "ejez",
@@ -9903,7 +9513,6 @@
    "artista": "Dagmar Zuniga",
    "disco": "In Filth Your Mystery Is Kingdom / Far Smile Peasant in Yellow Music",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -9921,7 +9530,6 @@
    "artista": "Dalvin La Melodía",
    "disco": "La bachata volvió",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -9939,7 +9547,6 @@
    "artista": "dani dicostas",
    "disco": "Amores pasajeros",
    "sello": "El Volcán",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -9957,7 +9564,6 @@
    "artista": "Daniela Andrade",
    "disco": "Oda",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -9975,7 +9581,6 @@
    "artista": "Danny Ocean",
    "disco": "babylona blue",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -9993,7 +9598,6 @@
    "artista": "Dayvan",
    "disco": "antiespasmódico",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10011,7 +9615,6 @@
    "artista": "De Mar & Río",
    "disco": "Cantaré",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -10029,7 +9632,6 @@
    "artista": "Deprisa",
    "disco": "De haber sabido",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10047,7 +9649,6 @@
    "artista": "Desalmar",
    "disco": "Desde la escollera",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -10065,7 +9666,6 @@
    "artista": "Diego Jaar",
    "disco": "Dominismo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10083,7 +9683,6 @@
    "artista": "DJ URUTAU",
    "disco": "Ornitofagia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -10101,7 +9700,6 @@
    "artista": "Doctor Nativo",
    "disco": "BarrioKandela",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10119,7 +9717,6 @@
    "artista": "Dolores Solá",
    "disco": "Corazón de perro",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -10137,7 +9734,6 @@
    "artista": "Donny Graff",
    "disco": "Muchas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10155,7 +9751,6 @@
    "artista": "Dúo Ranas y Chino Laborde",
    "disco": "Tangos redondos",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -10173,7 +9768,6 @@
    "artista": "Duratierra",
    "disco": "La Patria Viva: El folklórico vol. 2",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "florviva",
@@ -10191,7 +9785,6 @@
    "artista": "Easykid",
    "disco": "Soy un fatalista",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -10209,7 +9802,6 @@
    "artista": "Eazy Nolan",
    "disco": "Bluemoon",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10227,7 +9819,6 @@
    "artista": "Eclipse Sonar",
    "disco": "Antagonista",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10245,7 +9836,6 @@
    "artista": "Eddy Marcano y Jesús “Pingüino” González",
    "disco": "Laguneando",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10263,7 +9853,6 @@
    "artista": "El Altar del Holocausto",
    "disco": "Ecos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -10281,7 +9870,6 @@
    "artista": "El Arkeólogo",
    "disco": "Ventanas",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -10299,7 +9887,6 @@
    "artista": "El Audaz Golpe",
    "disco": "Piña Beso",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10317,7 +9904,6 @@
    "artista": "El Búho",
    "disco": "Hogar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10335,7 +9921,6 @@
    "artista": "El Chacal & Los Alpes Floreados",
    "disco": "Hater",
    "sello": "",
-   "genero": "experimental",
    "fuentes": [
     {
      "lista": "input",
@@ -10353,7 +9938,6 @@
    "artista": "El daño ya está hecho",
    "disco": "Solo una vez",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10371,7 +9955,6 @@
    "artista": "El David Aguilar",
    "disco": "VIGENTE",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -10389,7 +9972,6 @@
    "artista": "El Kuelgue",
    "disco": "Díscolo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -10407,7 +9989,6 @@
    "artista": "El Maquinista",
    "disco": "Florecer & Destruir",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -10425,7 +10006,6 @@
    "artista": "El Último Vecino",
    "disco": "La vida es un chiste demasiado largo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -10443,7 +10023,6 @@
    "artista": "Elaiyah",
    "disco": "Por otra punta",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10461,7 +10040,6 @@
    "artista": "Elif Sanchez, O Kwarteto",
    "disco": "Así pues…",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10479,7 +10057,6 @@
    "artista": "Emak Bakia",
    "disco": "A Thousand Loops of Samba Graffiti",
    "sello": "Foehn / Acuarela / Tremolo",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -10497,7 +10074,6 @@
    "artista": "EMJAY",
    "disco": "Pop pesado",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -10515,7 +10091,6 @@
    "artista": "Enjoy Canoa & Lost Twin",
    "disco": "Casi infinito",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -10533,7 +10108,6 @@
    "artista": "Enzocerobulto",
    "disco": "De vuelta solo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10551,7 +10125,6 @@
    "artista": "Espirl",
    "disco": "luz azul",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -10569,7 +10142,6 @@
    "artista": "Estela Ríos",
    "disco": "Estela Ríos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -10587,7 +10159,6 @@
    "artista": "Expektral",
    "disco": "ELECTROMANIáTIKA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -10605,7 +10176,6 @@
    "artista": "f18",
    "disco": "Quizás las horas suman meses",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10623,7 +10193,6 @@
    "artista": "Feid",
    "disco": "EL GREEN PRINT: la saga (DISC 1) – FEID VS FERXXO",
    "sello": "",
-   "genero": "reggaetón",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -10641,7 +10210,6 @@
    "artista": "Felix Mul Yac FAMY",
    "disco": "Sonidos y palabras del ayer",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10659,7 +10227,6 @@
    "artista": "Fermín",
    "disco": "El pacto con el diablo son las cosas que dejamos en el camino",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10677,7 +10244,6 @@
    "artista": "Fernando Otero",
    "disco": "Portal",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -10695,7 +10261,6 @@
    "artista": "Ferran Palau",
    "disco": "Aniversari feliç",
    "sello": "Hidden Track Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -10713,7 +10278,6 @@
    "artista": "Fillas de Cassandra",
    "disco": "Tertúlia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10731,7 +10295,6 @@
    "artista": "Fossilization",
    "disco": "Advent of Wounds",
    "sello": "Everlasting Spew",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -10749,7 +10312,6 @@
    "artista": "Fother Muckers",
    "disco": "Así se hace",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -10767,7 +10329,6 @@
    "artista": "Fotos Viejas",
    "disco": "speranza peak",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10785,7 +10346,6 @@
    "artista": "Fresno",
    "disco": "Carta de Adeus",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -10803,7 +10363,6 @@
    "artista": "Fro!",
    "disco": "#BIGSTEPPA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -10821,7 +10380,6 @@
    "artista": "Froid",
    "disco": "Humor Negro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "florviva",
@@ -10839,7 +10397,6 @@
    "artista": "Fundación Sonar y OSN",
    "disco": "Caribe sinfónico",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10857,7 +10414,6 @@
    "artista": "Gabriella Olivo",
    "disco": "Reflexiones",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10875,7 +10431,6 @@
    "artista": "Gallo Armado",
    "disco": "La ciudad es nuestra",
    "sello": "",
-   "genero": "sierreño",
    "fuentes": [
     {
      "lista": "posdata",
@@ -10893,7 +10448,6 @@
    "artista": "Garúa",
    "disco": "Bien pulenta",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -10911,7 +10465,6 @@
    "artista": "Gato 'e Monte",
    "disco": "Perder la Casa en la Bolirana",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -10929,7 +10482,6 @@
    "artista": "Gente Conversando",
    "disco": "Suerte con eso",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -10947,7 +10499,6 @@
    "artista": "Getúlio Abelha",
    "disco": "Autópsia+",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -10965,7 +10516,6 @@
    "artista": "Ghetto Kumbé",
    "disco": "Cardones",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -10983,7 +10533,6 @@
    "artista": "Gianluz y Wen",
    "disco": "Principios",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -11001,7 +10550,6 @@
    "artista": "Gisela Magri",
    "disco": "Viejo puente",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11019,7 +10567,6 @@
    "artista": "Greeicy",
    "disco": "CANDELA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -11037,7 +10584,6 @@
    "artista": "Greta y las Voces",
    "disco": "No Volver a Perder",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -11055,7 +10601,6 @@
    "artista": "guandu",
    "disco": "Turvo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -11073,7 +10618,6 @@
    "artista": "gueersh",
    "disco": "Macarrão de Guerrilha",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -11091,7 +10635,6 @@
    "artista": "Guilherme Arantes",
    "disco": "Interdimensional",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -11109,7 +10652,6 @@
    "artista": "Guille Galván",
    "disco": "Nadie con ese nombre vive aquí",
    "sello": "Esmerarte",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -11127,7 +10669,6 @@
    "artista": "Guttman Tango Quintet",
    "disco": "From another world",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11145,7 +10686,6 @@
    "artista": "H de Perra & Cerounno",
    "disco": "Superlativo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11163,7 +10703,6 @@
    "artista": "Hanna Hasen & NetoPro 2-11",
    "disco": "Coraza",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11181,7 +10720,6 @@
    "artista": "Hashi Duo",
    "disco": "International waters",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11199,7 +10737,6 @@
    "artista": "Hermanos Gutiérrez",
    "disco": "Los ojos del cóndor",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11217,7 +10754,6 @@
    "artista": "Hernán Possetti",
    "disco": "Presente",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11235,7 +10771,6 @@
    "artista": "Hernán Reinaudo",
    "disco": "Marechal: una cartografía de Villa Crespo",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "input",
@@ -11253,7 +10788,6 @@
    "artista": "Hide Tyson",
    "disco": "Presión charnega",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11271,7 +10805,6 @@
    "artista": "Hojas por el Barrio",
    "disco": "Aún Que Sea",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -11289,7 +10822,6 @@
    "artista": "Holanda, Pipo Pardellas",
    "disco": "Sol Joven",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "florviva",
@@ -11307,7 +10839,6 @@
    "artista": "Hostia Pedagógica",
    "disco": "Homo Lamentabilis",
    "sello": "Limbo Starr",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -11325,7 +10856,6 @@
    "artista": "III Puñales",
    "disco": "Caldo cabezas",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11343,7 +10873,6 @@
    "artista": "Incluso Si Es Un Susurro Soviético",
    "disco": "Uruguayan Sadness",
    "sello": "Little Butterfly Records",
-   "genero": "post-punk",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -11361,7 +10890,6 @@
    "artista": "Ine Güemes",
    "disco": "Guardar",
    "sello": "",
-   "genero": "cantautor",
    "fuentes": [
     {
      "lista": "input",
@@ -11379,7 +10907,6 @@
    "artista": "Infinito Latente",
    "disco": "Sem Início Nem Fim",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -11397,7 +10924,6 @@
    "artista": "Inflorescencia",
    "disco": "Inflorescencia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11415,7 +10941,6 @@
    "artista": "Insika",
    "disco": "Toxic",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -11433,7 +10958,6 @@
    "artista": "Isla Dorada",
    "disco": "Te veo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11451,7 +10975,6 @@
    "artista": "Isma",
    "disco": "Made In Cohab",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -11469,7 +10992,6 @@
    "artista": "Ismael Grossman",
    "disco": "Tercera persona",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11487,7 +11009,6 @@
    "artista": "Jaime Guevara",
    "disco": "Versos inéditos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11505,7 +11026,6 @@
    "artista": "Jara Bta",
    "disco": "Jazz Substance",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11523,7 +11043,6 @@
    "artista": "Javier \"Cardenal\" Domínguez y Hernán Reinaudo",
    "disco": "Engardelados",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11541,7 +11060,6 @@
    "artista": "Javier Jara",
    "disco": "Our rhythms, our voices",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11559,7 +11077,6 @@
    "artista": "Jerdin Lucas",
    "disco": "Mosu wagiribudu",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11577,7 +11094,6 @@
    "artista": "João Gomes",
    "disco": "Dominguinho Vol. 2",
    "sello": "",
-   "genero": "piseiro",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -11595,7 +11111,6 @@
    "artista": "Joaquina",
    "disco": "Al romper la burbuja 2",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -11613,7 +11128,6 @@
    "artista": "José Luis Aguirre",
    "disco": "Al sol",
    "sello": "",
-   "genero": "folklore",
    "fuentes": [
     {
      "lista": "input",
@@ -11631,7 +11145,6 @@
    "artista": "Jovem Dionisio",
    "disco": "Migalhas",
    "sello": "",
-   "genero": "pop, rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -11649,7 +11162,6 @@
    "artista": "Juan Falú",
    "disco": "Asuntos de la guitarra",
    "sello": "",
-   "genero": "folklore",
    "fuentes": [
     {
      "lista": "input",
@@ -11667,7 +11179,6 @@
    "artista": "Juan Pablo Jofre",
    "disco": "Tangofonus",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11685,7 +11196,6 @@
    "artista": "Juan Penas",
    "disco": "Festival de anécdotas",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11703,7 +11213,6 @@
    "artista": "Juan Sebastián Delgado",
    "disco": "Tangos imaginarios",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11721,7 +11230,6 @@
    "artista": "Juan Villareal y Emiliano Messiez",
    "disco": "Cruce",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -11739,7 +11247,6 @@
    "artista": "Juana Everett",
    "disco": "Past Lives in California",
    "sello": "Great Canyon",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -11757,7 +11264,6 @@
    "artista": "Juanes",
    "disco": "JuanesTeban",
    "sello": "",
-   "genero": "pop rock",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -11775,7 +11281,6 @@
    "artista": "Juicynise",
    "disco": "El trap no es música",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -11793,7 +11298,6 @@
    "artista": "Júlia",
    "disco": "Oscil·lobatent",
    "sello": "Hidden Track Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -11811,7 +11315,6 @@
    "artista": "Kane",
    "disco": "Mientras miro las nubes muchos me leen sus cuentos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -11829,7 +11332,6 @@
    "artista": "Kei Linch",
    "disco": "La nena tiene una estrella",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -11847,7 +11349,6 @@
    "artista": "Kenia Os",
    "disco": "K de Karma",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -11865,7 +11366,6 @@
    "artista": "Kiko Veneno",
    "disco": "Precisamente",
    "sello": "Subterfuge",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -11883,7 +11383,6 @@
    "artista": "La Ciudá nel Mar",
    "disco": "Les lluces primeres",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11901,7 +11400,6 @@
    "artista": "La Memoria de Funes",
    "disco": "Una Jugada",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -11919,7 +11417,6 @@
    "artista": "La Milagrosa",
    "disco": "NECESITO ESTÍMULOS",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -11937,7 +11434,6 @@
    "artista": "Las Nietas del Charli",
    "disco": "Un sol dentro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -11955,7 +11451,6 @@
    "artista": "Lello Bezerra",
    "disco": "Matéria e Memória",
    "sello": "Babel",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -11973,7 +11468,6 @@
    "artista": "Leo Genovese",
    "disco": "Tango criollo",
    "sello": "",
-   "genero": "jazz, tango",
    "fuentes": [
     {
      "lista": "input",
@@ -11991,7 +11485,6 @@
    "artista": "Leo Middea",
    "disco": "Notícias de Puglia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12009,7 +11502,6 @@
    "artista": "Lô Borges",
    "disco": "A Estrada",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -12027,7 +11519,6 @@
    "artista": "Lorena Bracamonte",
    "disco": "Pasaje",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12045,7 +11536,6 @@
    "artista": "Los Enemigos",
    "disco": "Canciones chulas",
    "sello": "Mushroom Pillow",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -12063,7 +11553,6 @@
    "artista": "Los Nenez del Mixxxeo",
    "disco": "Chuleria Mixxx",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -12081,7 +11570,6 @@
    "artista": "Los Setas",
    "disco": "ABAJO DE TODO",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -12099,7 +11587,6 @@
    "artista": "Los Skeepers",
    "disco": "Algo va a pasar",
    "sello": "",
-   "genero": "pop, electrónica",
    "fuentes": [
     {
      "lista": "posdata",
@@ -12117,7 +11604,6 @@
    "artista": "Losa Radiante",
    "disco": "Las piezas de mi dispositivo infinito",
    "sello": "Anomalía Ediciones",
-   "genero": "math rock",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -12135,7 +11621,6 @@
    "artista": "Lourenço Rebetez",
    "disco": "Língua Geral",
    "sello": "",
-   "genero": "jazz",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -12153,7 +11638,6 @@
    "artista": "Lumtz",
    "disco": "Tesoros",
    "sello": "We All Speak in Poems",
-   "genero": "electrónica, ambient",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -12171,7 +11655,6 @@
    "artista": "Luna Roja y las Guitarras Negras",
    "disco": "Creyente",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12189,7 +11672,6 @@
    "artista": "Løse",
    "disco": "Løse",
    "sello": "Warner",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -12207,7 +11689,6 @@
    "artista": "Macha y el Bloque Depresivo",
    "disco": "Bronceado de Cantina",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -12225,7 +11706,6 @@
    "artista": "M.A.D Fellaz",
    "disco": "Tabogo Zoo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -12243,7 +11723,6 @@
    "artista": "Maffliora",
    "disco": "NUESTRA SEÑORA DE LOS NARANJOS",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -12261,7 +11740,6 @@
    "artista": "Malena Rossi y Leo Chaura",
    "disco": "Los mejores tangos del mundo",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12279,7 +11757,6 @@
    "artista": "Maluma",
    "disco": "Loco x Volver",
    "sello": "",
-   "genero": "reggaetón",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -12297,7 +11774,6 @@
    "artista": "Maniobras",
    "disco": "Paraficciones",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -12315,7 +11791,6 @@
    "artista": "Manu Torres",
    "disco": "Instinto",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -12333,7 +11808,6 @@
    "artista": "MAQUINA.",
    "disco": "BODY TRANSMISSION",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "binaural",
@@ -12351,7 +11825,6 @@
    "artista": "Mar Pujol",
    "disco": "D’aquesta aigua no en beuré",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12369,7 +11842,6 @@
    "artista": "Marcelo Criminal",
    "disco": "Falto de Consuelo y Oro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -12387,7 +11859,6 @@
    "artista": "Mari Herzer",
    "disco": "Rainbow Flick",
    "sello": "Independente",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -12405,7 +11876,6 @@
    "artista": "Maria Codino",
    "disco": "Valor Agregado",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -12423,7 +11893,6 @@
    "artista": "María José Llergo",
    "disco": "El juego",
    "sello": "Sony Music",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -12441,7 +11910,6 @@
    "artista": "Marina Mole",
    "disco": "Azucrim",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -12459,7 +11927,6 @@
    "artista": "Martín Delgado y Adrián Abonizio",
    "disco": "Tangomorfosis",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12477,7 +11944,6 @@
    "artista": "Matias Aguayo",
    "disco": "Anenoa",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -12495,7 +11961,6 @@
    "artista": "Mau y Ricky",
    "disco": "Ricky y Mau",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -12513,7 +11978,6 @@
    "artista": "Maui",
    "disco": "Muito Romântico",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -12531,7 +11995,6 @@
    "artista": "Maurício Pereira",
    "disco": "O Dia da Girafa",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -12549,7 +12012,6 @@
    "artista": "Maze 2k",
    "disco": "Dicen que el patrón no volvió del ingenio",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "florviva",
@@ -12567,7 +12029,6 @@
    "artista": "MC Ari & Mctemático",
    "disco": "COMIDA PARA OVEJAS",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -12585,7 +12046,6 @@
    "artista": "Melanie Santiler",
    "disco": "Los cisnes",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12603,7 +12063,6 @@
    "artista": "Melly",
    "disco": "Mais Forte Que a Dúvida",
    "sello": "Slap",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -12621,7 +12080,6 @@
    "artista": "Meridian Brothers, IMS",
    "disco": "Ruido Tovar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -12639,7 +12097,6 @@
    "artista": "Metrika",
    "disco": "Jane Doe in the dream house",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -12657,7 +12114,6 @@
    "artista": "Mia Zeta",
    "disco": "Donde Salir a Buscar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -12675,7 +12131,6 @@
    "artista": "Milagros Amud",
    "disco": "Destino de tango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12693,7 +12148,6 @@
    "artista": "MINTTT do Grelão",
    "disco": "Mixtape de Prensa Hidráulica",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -12711,7 +12165,6 @@
    "artista": "Modesto Cepeda",
    "disco": "Cantos Kínder Bomba",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12729,7 +12182,6 @@
    "artista": "mono guitarra",
    "disco": "Canciones que no cuestan nada",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -12747,7 +12199,6 @@
    "artista": "Monsieur Periné",
    "disco": "Instrucciones para ser feliz",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -12765,7 +12216,6 @@
    "artista": "Monstruo Laberinto",
    "disco": "Negro Fosforito",
    "sello": "Autoeditado",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -12783,7 +12233,6 @@
    "artista": "Motherflowers",
    "disco": "Que vayan y lo cuenten",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -12801,7 +12250,6 @@
    "artista": "Mujeres 3",
    "disco": "A Buenos Aires",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12819,7 +12267,6 @@
    "artista": "Naimaculada",
    "disco": "Acromatopsia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -12837,7 +12284,6 @@
    "artista": "Naldo Ferrán",
    "disco": "Herencia sin papeles",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12855,7 +12301,6 @@
    "artista": "Nando García",
    "disco": "Lover Man",
    "sello": "",
-   "genero": "cantautor, indie folk",
    "fuentes": [
     {
      "lista": "posdata",
@@ -12873,7 +12318,6 @@
    "artista": "Nano Ferioli",
    "disco": "Insolencia Tanguera",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -12891,7 +12335,6 @@
    "artista": "Nat Mendoza",
    "disco": "Karakú",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12909,7 +12352,6 @@
    "artista": "Nathy Peluso",
    "disco": "CLUB GRASA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -12927,7 +12369,6 @@
    "artista": "Ñawpa Ñan",
    "disco": "Tupay",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12945,7 +12386,6 @@
    "artista": "Negro Rudhy, Beli Remour y Makalister",
    "disco": "No mesmo gueto que você me esqueceu",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12963,7 +12403,6 @@
    "artista": "Neva Pray",
    "disco": "Los peores éxitos de Neva Pray el wn más pixulon",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -12981,7 +12420,6 @@
    "artista": "Nilza Costa",
    "disco": "Cantigas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -12999,7 +12437,6 @@
    "artista": "Niños del Cerro",
    "disco": "Algunos apuntes sobre la sociedad pastoril (EP)",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -13017,7 +12454,6 @@
    "artista": "Noelia José",
    "disco": "Sin licencia",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13035,7 +12471,6 @@
    "artista": "Noelia Llorens “Titana”",
    "disco": "Llum",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13053,7 +12488,6 @@
    "artista": "Nuevos Ríos",
    "disco": "Nuevos Ríos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13071,7 +12505,6 @@
    "artista": "Oblivion's Mighty Trash, Mañas Ru-fino",
    "disco": "Mulatos & Mestizos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -13089,7 +12522,6 @@
    "artista": "Ocaso",
    "disco": "Cándido",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -13107,7 +12539,6 @@
    "artista": "Odisea Tango XXII",
    "disco": "Y nosotros lo hemos matado",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13125,7 +12556,6 @@
    "artista": "Ofilio Picón",
    "disco": "El pan y la sal de la poesía",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13143,7 +12573,6 @@
    "artista": "Onemillonkisses y Freddy Moreno",
    "disco": "Crónicas del Chugg",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "posdata",
@@ -13161,7 +12590,6 @@
    "artista": "OP3RADOR",
    "disco": "De Bermejo a Nueva Esperanza",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13179,7 +12607,6 @@
    "artista": "OR",
    "disco": "Music for empty stadiums",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -13197,7 +12624,6 @@
    "artista": "Orquesta Escuela Emilio Balcarce",
    "disco": "25 años",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13215,7 +12641,6 @@
    "artista": "Orquesta Invisible",
    "disco": "Huella",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13233,7 +12658,6 @@
    "artista": "Orquesta Típica Di Pasquale",
    "disco": "¿Qué pasa con la música popular, hoy?",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13251,7 +12675,6 @@
    "artista": "Os Amantes",
    "disco": "Amar, AMOR!",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -13269,7 +12692,6 @@
    "artista": "Oscar Fernández",
    "disco": "Libre soñador",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13287,7 +12709,6 @@
    "artista": "Pablo Dacal",
    "disco": "El otro lado",
    "sello": "",
-   "genero": "folklore",
    "fuentes": [
     {
      "lista": "input",
@@ -13305,7 +12726,6 @@
    "artista": "Pablo Gignoli",
    "disco": "Cosmopolitango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13323,7 +12743,6 @@
    "artista": "Pablo Jaurena",
    "disco": "Fueyerías",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13341,7 +12760,6 @@
    "artista": "Pachu",
    "disco": "Daniel",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -13359,7 +12777,6 @@
    "artista": "Paloma Morphy",
    "disco": "Morphys",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -13377,7 +12794,6 @@
    "artista": "Panchito Villa",
    "disco": "Amable",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -13395,7 +12811,6 @@
    "artista": "Parquesvr",
    "disco": "Mitos y Leyendas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -13413,7 +12828,6 @@
    "artista": "Paul Beaubrun",
    "disco": "Vertières",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13431,7 +12845,6 @@
    "artista": "Paula Maffia",
    "disco": "República afectiva",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "input",
@@ -13449,7 +12862,6 @@
    "artista": "Paula Prieto",
    "disco": "TEMPORAL, LP",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -13467,7 +12879,6 @@
    "artista": "Paulo Londra",
    "disco": "Entre cielos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "input",
@@ -13485,7 +12896,6 @@
    "artista": "Pedro Capó",
    "disco": "Fulanito",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -13503,7 +12913,6 @@
    "artista": "Pedro Mizutani",
    "disco": "Nova bossa: aquele abraço aos ratos vivos",
    "sello": "Nice Guys / Délicieuse Records",
-   "genero": "MPB, indie pop",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -13521,7 +12930,6 @@
    "artista": "Penyair",
    "disco": "Desde abajo",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -13539,7 +12947,6 @@
    "artista": "Pezcuis",
    "disco": "Todavía Puedo Salvar el Mundo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -13557,7 +12964,6 @@
    "artista": "Piba",
    "disco": "Sistemático",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -13575,7 +12981,6 @@
    "artista": "Pinpilinpussies",
    "disco": "Para ser dos chicas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -13593,7 +12998,6 @@
    "artista": "Pipe Bueno",
    "disco": "Aquí estoy yo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -13611,7 +13015,6 @@
    "artista": "Posdata",
    "disco": "Todo Lo Que Hicimos en el Piso de Abajo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -13629,7 +13032,6 @@
    "artista": "Posguerra",
    "disco": "Todos Extraños",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -13647,7 +13049,6 @@
    "artista": "Possanti",
    "disco": "PULGA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -13665,7 +13066,6 @@
    "artista": "Princesa Alba",
    "disco": "Malagradecida",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -13683,7 +13083,6 @@
    "artista": "Puterrier",
    "disco": "Putaria É Quase Amor",
    "sello": "MSTT Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -13701,7 +13100,6 @@
    "artista": "QMAR",
    "disco": "Orações Oferecidas a Estranhos",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -13719,7 +13117,6 @@
    "artista": "Quinteto Astor Piazzolla",
    "disco": "Le Grand Tango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13737,7 +13134,6 @@
    "artista": "Quinteto Revolucionario + Silvio Zalambani",
    "disco": "Piazzolla y más allá",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13755,7 +13151,6 @@
    "artista": "Racionais MC's",
    "disco": "terradeninguem.com",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -13773,7 +13168,6 @@
    "artista": "Ralph Beaubrun",
    "disco": "Identité(s)",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13791,7 +13185,6 @@
    "artista": "Ramiro Boero Orquesta",
    "disco": "La victoria del tango",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13809,7 +13202,6 @@
    "artista": "Rancore",
    "disco": "BRIO",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -13827,7 +13219,6 @@
    "artista": "Raquel Dimantas",
    "disco": "Cosmo Dorme",
    "sello": "Coala Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "musicainstantanea",
@@ -13845,7 +13236,6 @@
    "artista": "Rebe",
    "disco": "Tras el arcoíris",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -13863,7 +13253,6 @@
    "artista": "Rebelot",
    "disco": "El oficio de morir y renacer",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13881,7 +13270,6 @@
    "artista": "Rels B",
    "disco": "love love FLAKK",
    "sello": "",
-   "genero": "pop urbano",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -13899,7 +13287,6 @@
    "artista": "Rey Bichito",
    "disco": "Bichophrenia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "ejez",
@@ -13917,7 +13304,6 @@
    "artista": "Ricacosa",
    "disco": "Mediavida",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -13935,7 +13321,6 @@
    "artista": "Rita Payés y Lucía Fumero",
    "disco": "Rueda eterna",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -13953,7 +13338,6 @@
    "artista": "Ritorito",
    "disco": "Tekkandan bby",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -13971,7 +13355,6 @@
    "artista": "ritorito, STEVIE LAFLAMA",
    "disco": "TEkkADAN Bby",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -13989,7 +13372,6 @@
    "artista": "ROBI",
    "disco": "Lo siento, soy GRRRIS",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -14007,7 +13389,6 @@
    "artista": "Rod Roche",
    "disco": "Síndrome del impostor",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -14025,7 +13406,6 @@
    "artista": "Roman Roberts",
    "disco": "Vos no llorás, SOLO PENSÁS EN AUTOS",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -14043,7 +13423,6 @@
    "artista": "Romulo Fróes",
    "disco": "Boneca Russa",
    "sello": "",
-   "genero": "MPB",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -14061,7 +13440,6 @@
    "artista": "Rubén Blades",
    "disco": "País portátil",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14079,7 +13457,6 @@
    "artista": "RØZ",
    "disco": "SE ESTÁ HACIENDO TARDE",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -14097,7 +13474,6 @@
    "artista": "SACRALVNA",
    "disco": "Ritual/compulsión",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "binaural",
@@ -14115,7 +13491,6 @@
    "artista": "Safety Trance",
    "disco": "sacrificio",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -14133,7 +13508,6 @@
    "artista": "Salas Flaco",
    "disco": "El show debe continuar",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14151,7 +13525,6 @@
    "artista": "Samba de Coco Raízes de Arcoverde",
    "disco": "Toadas na serra da imaginação",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14169,7 +13542,6 @@
    "artista": "samuelpochi",
    "disco": "Apócrifo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -14187,7 +13559,6 @@
    "artista": "Sarah Negra",
    "disco": "Amor e magia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14205,7 +13576,6 @@
    "artista": "Sari Carri",
    "disco": "Peineta de oro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14223,7 +13593,6 @@
    "artista": "Scott y Los Pelmazos",
    "disco": "Nadie es una isla",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14241,7 +13610,6 @@
    "artista": "Se picó tango",
    "disco": "Vol. 2",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -14259,7 +13627,6 @@
    "artista": "segundos auxilios",
    "disco": "Magnetocolonizacioncerebraldechipserroneospormetodosubtextilconfinesdepublicidadautomotriz",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -14277,7 +13644,6 @@
    "artista": "Selene & Afromak",
    "disco": "Humor negro",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -14295,7 +13661,6 @@
    "artista": "Shogun",
    "disco": "Perro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "citylab",
@@ -14313,7 +13678,6 @@
    "artista": "Shoosh",
    "disco": "Gringa Gringa",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -14331,7 +13695,6 @@
    "artista": "Siddhartha",
    "disco": "Nostalgia radiofónica",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -14349,7 +13712,6 @@
    "artista": "Silvia Katz",
    "disco": "Viniendo voy",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14367,7 +13729,6 @@
    "artista": "Sílvia Pérez Cruz",
    "disco": "Oral_abisal",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14385,7 +13746,6 @@
    "artista": "Simoncito",
    "disco": "Tirar la casa por la ventana",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14403,7 +13763,6 @@
    "artista": "Soema Montenegro",
    "disco": "Adentro",
    "sello": "",
-   "genero": "folklore",
    "fuentes": [
     {
      "lista": "input",
@@ -14421,7 +13780,6 @@
    "artista": "Sofia Rei",
    "disco": "Antónima",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14439,7 +13797,6 @@
    "artista": "Son Rompe Pera",
    "disco": "Marimbazos de oro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14457,7 +13814,6 @@
    "artista": "Soprü",
    "disco": "Cidade do Suor",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -14475,7 +13831,6 @@
    "artista": "sorosoro",
    "disco": "Eu e Você ou Tudo o que Eu Não Quero que Você Saiba",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -14493,7 +13848,6 @@
    "artista": "SOTABOSC",
    "disco": "El batec dels Maquis",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "binaural",
@@ -14511,7 +13865,6 @@
    "artista": "Sotomayor",
    "disco": "WABI SABI",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -14529,7 +13882,6 @@
    "artista": "Soui Uno",
    "disco": "PUNTO DE QUIEBRE",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -14547,7 +13899,6 @@
    "artista": "Sr. Chinarro",
    "disco": "Las fuerzas y los cuerpos",
    "sello": "Eclipse Melodies",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -14565,7 +13916,6 @@
    "artista": "Stampida",
    "disco": "Te prohibo olvidarme",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14583,7 +13933,6 @@
    "artista": "Supermambo",
    "disco": "Supermambo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14601,7 +13950,6 @@
    "artista": "Susana Baca",
    "disco": "El viaje de la lengua",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14619,7 +13967,6 @@
    "artista": "Taliska",
    "disco": "Henkō",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14637,7 +13984,6 @@
    "artista": "Tangorra",
    "disco": "En trance",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -14655,7 +14001,6 @@
    "artista": "Tangorra Orquesta Atípica",
    "disco": "En trance",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "input",
@@ -14673,7 +14018,6 @@
    "artista": "Tayob J.",
    "disco": "A beleza do erro",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14691,7 +14035,6 @@
    "artista": "Teo6s",
    "disco": "@ME",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14709,7 +14052,6 @@
    "artista": "Teolucadamo",
    "disco": "London trip the mixtape",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14727,7 +14069,6 @@
    "artista": "Teresinha Landeiro",
    "disco": "Será que lhe descobres a poesia?",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14745,7 +14086,6 @@
    "artista": "Terminal Guadalupe",
    "disco": "Ensaio Sobre a Urgência",
    "sello": "",
-   "genero": "rock alternativo",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -14763,7 +14103,6 @@
    "artista": "The Camarada Tango Quartet",
    "disco": "Lifemakers",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -14781,7 +14120,6 @@
    "artista": "Tietê",
    "disco": "Tâmisa",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -14799,7 +14137,6 @@
    "artista": "Tipa Tipo",
    "disco": "Arquetipas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -14817,7 +14154,6 @@
    "artista": "Tito Double P",
    "disco": "Acomodo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "rollingstone-latin",
@@ -14835,7 +14171,6 @@
    "artista": "Toldos Verdes",
    "disco": "Hace tiempo que quiero estar así",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "dodmagazine",
@@ -14853,7 +14188,6 @@
    "artista": "Tori Inu",
    "disco": "Hay algo sobre el reflejo del cielo en el pavimento mojado que no me deja pensar en algo que no seas tú",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -14871,7 +14205,6 @@
    "artista": "torrente, Juan One",
    "disco": "Plutón",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -14889,7 +14222,6 @@
    "artista": "Tórtel",
    "disco": "Los espíritus",
    "sello": "Autoeditado",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -14907,7 +14239,6 @@
    "artista": "Trip Tease",
    "disco": "Durango",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "mehaceruido",
@@ -14925,7 +14256,6 @@
    "artista": "TRISOMÍA",
    "disco": "ANHEDONIA",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -14943,7 +14273,6 @@
    "artista": "Triste y Gorda",
    "disco": "Después de la oficina",
    "sello": "No Aloha Records",
-   "genero": "",
    "fuentes": [
     {
      "lista": "muzikalia",
@@ -14961,7 +14290,6 @@
    "artista": "Troubless & DJ Secio",
    "disco": "Sacrificio",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "rap-sin-cuenta",
@@ -14979,7 +14307,6 @@
    "artista": "Troylo Delay",
    "disco": "Tangos del conurbano",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -14997,7 +14324,6 @@
    "artista": "Tunder",
    "disco": "Piedritas",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -15015,7 +14341,6 @@
    "artista": "Ubu Reynold",
    "disco": "Mambo",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "elenemigo-colombia",
@@ -15033,7 +14358,6 @@
    "artista": "Un poroto",
    "disco": "Un poroto +",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -15051,7 +14375,6 @@
    "artista": "Unidos X La Cumbia",
    "disco": "Unidos X La Cumbia presenta: Adelantos y clásicos... Megamix de enganchados del ayer (y hoy) 2025-2026",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -15069,7 +14392,6 @@
    "artista": "Utópico Amanecer",
    "disco": "Onirícidio",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -15087,7 +14409,6 @@
    "artista": "Vadik Barrón",
    "disco": "Apocalipsis",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -15105,7 +14426,6 @@
    "artista": "Víbora",
    "disco": "Egin Ez Dugun Guztia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "binaural",
@@ -15123,7 +14443,6 @@
    "artista": "Violeta Castillo",
    "disco": "Que siga la música",
    "sello": "Sello Cazador",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "indiehoy",
@@ -15141,7 +14460,6 @@
    "artista": "Violins",
    "disco": "Aguacêro",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "pelacritica",
@@ -15159,7 +14477,6 @@
    "artista": "Visiones",
    "disco": "Visiones",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "interzine",
@@ -15177,7 +14494,6 @@
    "artista": "Vita",
    "disco": "Vita's House",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "minutoindie",
@@ -15195,7 +14511,6 @@
    "artista": "Vuelve el Tango",
    "disco": "En vivo (homenaje a Alorsa)",
    "sello": "",
-   "genero": "tango",
    "fuentes": [
     {
      "lista": "fracturaexpuesta",
@@ -15213,7 +14528,6 @@
    "artista": "Weed 420",
    "disco": "Olivia",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -15231,7 +14545,6 @@
    "artista": "Wow Popy",
    "disco": "Mundial",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -15249,7 +14562,6 @@
    "artista": "Xartinreligion",
    "disco": "El imperio de un bufón errante",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -15267,7 +14579,6 @@
    "artista": "Xeno Fernández",
    "disco": "Belladonna",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "synicalclub",
@@ -15285,7 +14596,6 @@
    "artista": "Yami Safdie",
    "disco": "Bienvenida de soltera",
    "sello": "",
-   "genero": "pop",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -15303,7 +14613,6 @@
    "artista": "Yerai Cortés",
    "disco": "Popular",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -15321,7 +14630,6 @@
    "artista": "YSY A",
    "disco": "El trap de tu país",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "input",
@@ -15339,7 +14647,6 @@
    "artista": "Zara Colombo",
    "disco": "Lengua madre",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "zambombazo",
@@ -15357,7 +14664,6 @@
    "artista": "22Ruzz",
    "disco": "Rap vida",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -15376,7 +14682,6 @@
    "artista": "Atomic Aggressor",
    "disco": "The Occult Forces",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15395,7 +14700,6 @@
    "artista": "Auka",
    "disco": "La última frontera",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15414,7 +14718,6 @@
    "artista": "Critical Defiance",
    "disco": "Rivers of Blood",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15433,7 +14736,6 @@
    "artista": "Cuando el Problema No Existe",
    "disco": "Morder",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15452,7 +14754,6 @@
    "artista": "Deadkings",
    "disco": "¿Qué será de nosotros?",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15471,7 +14772,6 @@
    "artista": "Deathwards",
    "disco": "Realms of Sin",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15490,7 +14790,6 @@
    "artista": "Delatores",
    "disco": "El curso de las fuerzas",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15509,7 +14808,6 @@
    "artista": "Elio Toffana",
    "disco": "GRAVITAS",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -15528,7 +14826,6 @@
    "artista": "Geassassin, Solo Cadáver & Drama Theme",
    "disco": "Visceral",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -15547,7 +14844,6 @@
    "artista": "Hateclash",
    "disco": "Dosis fuerte",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15566,7 +14862,6 @@
    "artista": "Hermanos Espinoza",
    "disco": "Linaje",
    "sello": "",
-   "genero": "",
    "fuentes": [
     {
      "lista": "latimes",
@@ -15585,7 +14880,6 @@
    "artista": "Los Peores de Chile",
    "disco": "De Chile lo peor",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15604,7 +14898,6 @@
    "artista": "Matamune",
    "disco": "Amor fati",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15623,7 +14916,6 @@
    "artista": "Racal Tresvecestres",
    "disco": "La búsqueda del perro",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -15642,7 +14934,6 @@
    "artista": "Rotten Tomb",
    "disco": "Vestiges of Tortured Souls",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15661,7 +14952,6 @@
    "artista": "Sant",
    "disco": "O Que Separa os Homens dos Meninos 2",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-brasil",
@@ -15680,7 +14970,6 @@
    "artista": "Shinigami",
    "disco": "11:11",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15699,7 +14988,6 @@
    "artista": "Superbronca",
    "disco": "Consume",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -15718,7 +15006,6 @@
    "artista": "Thiago Elniño",
    "disco": "Canjerê",
    "sello": "",
-   "genero": "rap",
    "fuentes": [
     {
      "lista": "jerga-sudaka-brasil",
@@ -15737,7 +15024,6 @@
    "artista": "Voikot",
    "disco": "Pisando el asfalto",
    "sello": "",
-   "genero": "rock",
    "fuentes": [
     {
      "lista": "nacionrock",

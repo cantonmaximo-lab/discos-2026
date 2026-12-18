@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Los discos de 2026 según la crítica</title>
-<meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, género, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con el título sobre una grilla de puntos.">
+<meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con el título sobre una grilla de puntos.">
 <meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://discos-2026.vercel.app/">
@@ -157,7 +157,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     </div>
     <div class="find">
       <label for="q" class="lbl">Buscar</label>
-      <input id="q" type="search" placeholder="Disco, artista, género, sello o medio" autocomplete="off">
+      <input id="q" type="search" placeholder="Disco, artista, sello o medio" autocomplete="off">
       <span class="lbl" id="qn" aria-live="polite"></span>
     </div>
     <noscript><p class="sm">El ranking necesita JavaScript activado para mostrarse.</p></noscript>
@@ -198,7 +198,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       <div>
         <h3>Criterios</h3>
         <p class="sm">Todos los medios valen lo mismo. Entra todo lo que aparece en las listas: discos, EPs y reediciones; no entran canciones sueltas. Si un disco aparece escrito distinto en dos listas se cuenta una sola vez. Cuando una lista ordena solo sus primeros puestos y el resto va sin orden, los primeros suman por puesto y el resto como lista sin orden.</p>
-        <p class="sm" style="margin-top:var(--space-sm)">El sello sale de las listas que lo informan. El género sale de las listas que lo informan o se asignó a mano a partir de las reseñas; está en revisión.</p>
+        <p class="sm" style="margin-top:var(--space-sm)">El sello sale de las listas que lo informan.</p>
       </div>
     </div>
     <div class="ex" id="ejemplo" hidden>
@@ -273,11 +273,11 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
           const l = L[s.lista];
           return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a class="medio" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="pts">+${esc(s.pts)}</span></li>`;
         }).join("");
-        const hay = norm([d.disco, d.artista, d.genero, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
+        const hay = norm([d.disco, d.artista, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
         return `<li class="row${d.rank === 1 ? " first" : ""}" data-q="${esc(hay)}">
           <span class="rk">${esc(d.rank)}</span>
           <span class="t"><span class="album">${esc(d.disco)}</span><span class="artist">${esc(d.artista)}</span></span>
-          <span class="info">${d.genero ? `<span>${esc(d.genero)}</span>` : ""}${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
+          <span class="info">${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
           <span class="lvl"><b>${esc(d.puntos)}</b><span class="slot" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><small>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</small></span>
           <button class="tog" type="button" aria-expanded="false" aria-controls="${id}">Ver listas</button>
           <div class="det" id="${id}" hidden><ul>${src}</ul></div>
@@ -316,7 +316,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     if (data.actualizado) document.getElementById("upd").textContent = "Actualizado el " + data.actualizado + ".";
 
     addEventListener("claude:export", e => e.detail.setRows("#rank", D.map(d => ({
-      "#": d.rank, Disco: d.disco, Artista: d.artista, Género: d.genero, Sello: d.sello,
+      "#": d.rank, Disco: d.disco, Artista: d.artista, Sello: d.sello,
       Listas: d.listas, Puntos: d.puntos,
       Desglose: d.fuentes.map(s => `${L[s.lista].medio} ${posTxt(s, L[s.lista])} (+${s.pts})`).join("; ")
     }))));

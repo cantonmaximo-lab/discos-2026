@@ -167,6 +167,7 @@ def main():
         d["rank"] = rank
     if sin_origen: print("Sin origen en data/origen.txt:", "; ".join(sorted(set(sin_origen))))
     import datetime
+    for d in ranking: d.pop("genero", None)  # Max (18/12): no mostrar género
     out = {"actualizado": datetime.date.today().strftime("%d/%m/%Y"), "listas": listas, "discos": ranking}
     (DATA / "ranking.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(listas)} listas, {len(ranking)} discos")
