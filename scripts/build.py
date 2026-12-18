@@ -12,14 +12,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
+# Cada aparición suma una base de 3 puntos; el puesto agrega un bono.
+BASE = 3
+MENCION = 2  # mención de honor: menos que aparecer en la lista
+
 def puntos_ranked(pos):
-    if pos == 1: return 10
-    if pos <= 5: return 5
-    if pos <= 10: return 2
-    return 1
+    if pos == 1: return BASE + 5
+    if pos <= 5: return BASE + 3
+    if pos <= 10: return BASE + 1
+    return BASE
 
 def puntos_unranked(n):
-    return 3 if n <= 25 else 1
+    return BASE + 1 if n <= 25 else BASE
 
 def norm(s):
     s = unicodedata.normalize("NFKD", s)
@@ -116,9 +120,9 @@ def main():
                 artist, album = alias[k]; k = key(artist, album)
             # en una lista sin orden, un disco con número explícito (p. ej. el destacado como 1°) suma como puesto
             # en una lista con orden, un disco sin número (mención de honor) suma como "cualquier otra cosa": 1 punto
-            if es_mencion: pts = 1
+            if es_mencion: pts = MENCION
             elif pos: pts = puntos_ranked(pos)
-            elif tipo == "ranked": pts = 1
+            elif tipo == "ranked": pts = MENCION
             else: pts = puntos_unranked(lista["n"])
             if any(f["lista"] == lista["id"] for f in discos.get(k, {}).get("fuentes", [])):
                 continue  # el mismo disco repetido dentro de una lista cuenta una vez

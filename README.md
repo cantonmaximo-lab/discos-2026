@@ -4,8 +4,8 @@ Ranking agregado de las listas de fin de año de discos de 2026, con el desglose
 
 ## Cómo se suman los puntos
 
-- Listas con orden, de cualquier largo: 1° = 10 puntos, 2° a 5° = 5, 6° a 10° = 2, del 11 en adelante = 1.
-- Listas sin orden: 25 discos o menos = 3 puntos cada uno; más de 25 = 1.
+- Cada aparición vale 3 puntos de base y el puesto suma un bono. Listas con orden, de cualquier largo: 1° = 8 puntos, 2° a 5° = 6, 6° a 10° = 4, del 11 en adelante = 3, mención de honor = 2.
+- Listas sin orden: 25 discos o menos = 4 puntos cada uno; más de 25 = 3.
 - Empates: más listas, después más primeros puestos.
 
 ## Cómo agregar una lista
