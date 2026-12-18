@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Los discos de 2026 según la crítica</title>
-<meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con el título sobre una grilla de puntos.">
+<meta name="claude:search" content="Ranking agregado de discos de 2026 según las listas de fin de año de la crítica. Fondo verde claro, tarjetas con portada cuadrada y sombra dura verde oscuro, tipografía grotesca apretada, estilo revista musical independiente. Se puede filtrar por origen del disco y de las listas, buscar y abrir el desglose de cada disco por lista.">
 <meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://discos-2026.vercel.app/">
@@ -14,205 +14,188 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Los discos de 2026 según la crítica, sobre una grilla de puntos">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f3f6f7">
+<meta name="theme-color" content="#B5DCC0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml"><link rel="icon" href="favicon.png?v=1" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
-<link rel="stylesheet" href="tokens.css?v=2">
 <style>
-/* Hallmark · theme: Studio · genre: editorial list · hero: the title as a proof on a dot grid · body: an index under an ink rule */
-*,*::before,*::after{box-sizing:border-box;min-width:0}
-html{overflow-x:clip}
-body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font:400 16px/1.55 var(--font-body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--font-display);font-weight:var(--display-weight);font-synthesis:none;font-optical-sizing:auto;letter-spacing:var(--tracking-display);line-height:1.02;color:var(--color-ink);margin:0;text-wrap:balance}
+:root{color-scheme:light dark;
+  --ground:light-dark(#E6F2E8,#0e1912);--head:light-dark(#B5DCC0,#1b3324);--card:light-dark(#FAFAFA,#1a2c20);
+  --ink:light-dark(#0A0A0B,#eef7f0);--text:light-dark(#363636,#d1e5d6);--dim:light-dark(#5b5560,#a2bba8);
+  --violet:light-dark(#1E8A4C,#45c078);--deep:light-dark(#0F4A2A,#a6dfba);--deep-bg:#0F4A2A;--night:#0D1F14;
+  --rule:light-dark(rgba(13,31,20,.14),rgba(230,242,232,.16));
+  --sh:4px 4px 0 0 var(--deep);--sh-ink:5px 5px 0 0 var(--ink);
+  --disp:"Inter Tight","Helvetica Neue",Arial,sans-serif;--body:"Public Sans",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;overflow-x:clip}
+body{margin:0;background:var(--ground);color:var(--text);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.045em;line-height:1.02;color:var(--ink);margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.4vw,3.25rem)}
+h3{font-size:1.25rem;letter-spacing:-.03em;font-weight:700}
 p{margin:0;text-wrap:pretty}
-a{color:inherit;text-decoration-color:var(--color-rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--color-accent)}
-:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gutter)}
-.sm{font-size:var(--text-sm)}
-.lbl{font:500 var(--text-xs)/1.3 var(--font-body);color:var(--color-muted);font-variant-numeric:tabular-nums}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
+.tag{display:inline-block;background:var(--deep-bg);color:#fff;font:700 12px/1 var(--disp);letter-spacing:-.01em;padding:6px 9px;border-radius:2px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;background:var(--card);color:var(--ink);border:2px solid var(--ink);box-shadow:var(--sh);font:600 15px/1 var(--disp);text-decoration:none;border-radius:0;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 0 var(--deep)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 0 var(--deep)}
+.btn.v{background:var(--violet);border-color:var(--violet);color:#fff}
 
-/* crop marks: eight ticks off the corners */
-.crop{position:relative;--l:8px;--o:12px}
-.crop::before{content:"";position:absolute;inset:calc(-1 * var(--o));pointer-events:none;
-  --m:linear-gradient(var(--color-mark),var(--color-mark));
-  background:
-    var(--m) 0 var(--o)/var(--l) 1px no-repeat, var(--m) var(--o) 0/1px var(--l) no-repeat,
-    var(--m) 100% var(--o)/var(--l) 1px no-repeat, var(--m) calc(100% - var(--o)) 0/1px var(--l) no-repeat,
-    var(--m) 0 calc(100% - var(--o))/var(--l) 1px no-repeat, var(--m) var(--o) 100%/1px var(--l) no-repeat,
-    var(--m) 100% calc(100% - var(--o))/var(--l) 1px no-repeat, var(--m) calc(100% - var(--o)) 100%/1px var(--l) no-repeat}
+/* header: lilac band, centered wordmark */
+header{background:var(--head)}
+header .wrap{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding-block:18px 14px;gap:12px}
+.mark{display:flex;align-items:center;justify-content:center;gap:10px;font:800 clamp(1.4rem,3vw,1.9rem)/1 var(--disp);letter-spacing:-.05em;color:var(--ink);text-decoration:none}
+.mark svg{width:30px;height:30px;flex:none}
+nav{grid-column:1/-1;display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;font:700 14px/1 var(--disp);letter-spacing:-.01em}
+nav a{color:var(--ink);text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--violet)}
+.sbtn{width:40px;height:40px;border:0;background:light-dark(#dfeee3,#284433);display:grid;place-items:center;border-radius:2px}
+.sbtn svg{width:16px;height:16px}
 
-/* the hero: a proof sheet on a dot grid */
-.hero{position:relative;background-image:radial-gradient(circle at 1px 1px,var(--color-dot) 1px,transparent 1.4px);background-size:24px 24px;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
-.hero .wrap{padding-block:var(--space-xl) var(--space-3xl)}
-.bar{display:flex;justify-content:space-between;gap:var(--space-md);padding-bottom:var(--space-sm);border-bottom:var(--rule-hair) solid var(--color-ink);margin-bottom:clamp(48px,7vw,96px)}
-.proof{position:relative}
-.hero h1{font-size:clamp(2.75rem,6.2vw + 1rem,6.75rem);line-height:1;max-width:13ch;position:relative;z-index:1}
-.figs{display:flex;flex-wrap:wrap;gap:var(--space-xl) var(--space-2xl);margin-top:clamp(48px,6vw,80px)}
-.figs > div{padding:var(--space-md) var(--space-lg);background:var(--color-paper-hi);box-shadow:var(--shadow-sheet);border-radius:var(--radius-card)}
-.figs b{display:block;font:400 clamp(2.25rem,3vw + 1rem,3.25rem)/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--color-ink);font-variant-numeric:tabular-nums lining-nums}
-.figs span{font:500 var(--text-xs)/1.3 var(--font-body);color:var(--color-muted)}
+/* top 3: three equal cards, left to right; #1 in mint */
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-block:22px 8px}
+.c{background:var(--card);box-shadow:var(--sh);display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s}
+.c:hover{transform:translate(-2px,-2px)}
+.c .img{aspect-ratio:1;overflow:hidden;background:var(--deep-bg)}
+.c .img img,.c .img .ph{width:100%;height:100%;object-fit:cover;display:block}
+.c .tx{padding:12px 14px 14px;display:grid;gap:6px;align-content:start;flex:1}
+.c h3{font-size:clamp(1.05rem,1.8vw,1.35rem);line-height:1.12}
+.c .by{font-size:13px;color:var(--dim)}
+.c.top{background:var(--head)}
+.c.top .by{color:light-dark(#2f4a38,#b8d6c1)}
+/* ranking */
+section{padding-block:56px 0}
+#ranking{padding-top:40px}
+.lead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px}
+.lead p{max-width:56ch;color:var(--dim)}
+.tools{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;margin-top:22px}
+.fg{display:grid;gap:8px}
+.lbl{font:700 13px/1.2 var(--disp);color:var(--dim);letter-spacing:-.005em}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:40px;padding:0 14px;border:2px solid var(--deep);background:transparent;color:var(--deep);font:600 14px/1 var(--disp);border-radius:0}
+.seg button[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:3px 3px 0 0 var(--ink)}
+.find{flex:1 1 260px;display:grid;gap:8px}
+.find .box{display:flex;align-items:center;background:var(--card);border:2px solid var(--ink);box-shadow:var(--sh)}
+.find input{flex:1;font:16px var(--body);border:0;background:transparent;color:var(--ink);padding:10px 12px;min-height:44px}
+.find input:focus{outline:0}.find .box:focus-within{outline:2px solid var(--violet);outline-offset:2px}
+.find .n{font:600 13px var(--disp);color:var(--dim);padding-right:12px;white-space:nowrap}
 
-/* the list */
-main{padding-block:var(--space-xl) var(--space-2xl)}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-xs) var(--space-lg);padding-bottom:var(--space-md);border-bottom:var(--rule-hair) solid var(--color-ink)}
-.head h2{font-size:clamp(1.75rem,2vw + 1rem,2.5rem)}
-.filters{display:flex;flex-wrap:wrap;gap:var(--space-md) var(--space-xl);padding-top:var(--space-lg)}
-.fgroup{display:grid;gap:var(--space-xs)}
-.seg{display:flex;flex-wrap:wrap;border:var(--rule-hair) solid var(--color-ink);border-radius:2px;width:max-content;max-width:100%;background:var(--color-paper-hi)}
-.seg button{min-height:40px;padding:0 var(--space-md);border:0;border-left:var(--rule-hair) solid var(--color-rule);background:none;color:var(--color-ink);font:500 var(--text-sm)/1 var(--font-body);cursor:pointer}
-.seg button:first-child{border-left:0}
-.seg button:hover{background:var(--color-paper-2)}
-.seg button[aria-pressed=true]{background:var(--color-accent);color:var(--color-accent-ink)}
-.find{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-xs) var(--space-md);padding:var(--space-lg) 0 var(--space-md)}
-.find input{flex:1 1 280px;max-width:30rem;min-height:44px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:var(--radius-card);background:var(--color-paper-hi);color:var(--color-ink);font:400 var(--text-md)/1 var(--font-body)}
-.find input::placeholder{color:var(--color-muted)}
-.find input:focus{outline:none;border-color:var(--color-ink);box-shadow:0 0 0 1px var(--color-ink)}
+ol.rank{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.row{background:var(--card);box-shadow:var(--sh);display:grid;grid-template-columns:3.2rem 72px minmax(0,1fr) auto auto;align-items:center;gap:0 16px;padding:10px 14px 10px 6px}
 .row.off{display:none}
-.empty{padding:var(--space-lg) 0;color:var(--color-muted)}
-ol.rank{list-style:none;margin:0;padding:0}
-.row{display:grid;grid-template-columns:3rem minmax(0,1fr) minmax(0,13rem) 7rem auto;gap:var(--space-xs) var(--space-lg);align-items:center;padding:var(--space-md) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
-.rk{font:400 1.375rem/1 var(--font-display);color:var(--color-muted);font-variant-numeric:tabular-nums}
-.t .album{display:block;font:400 clamp(1.25rem,.7vw + 1rem,1.5625rem)/1.12 var(--font-display);letter-spacing:-.005em;color:var(--color-ink)}
-.t .album,.t .artist,.det li,.srcs li{overflow-wrap:anywhere}
-.t .artist{display:block;color:var(--color-ink-2);font-weight:500;margin-top:2px}
-.info{font-size:var(--text-sm);line-height:1.4;color:var(--color-muted)}
-.info span{display:block}
-.info .lab{color:var(--color-ink-2)}
-.lvl{display:grid;gap:6px}
-.lvl b{font:400 1.875rem/1 var(--font-display);letter-spacing:var(--tracking-display);color:var(--color-ink);font-variant-numeric:tabular-nums lining-nums;text-align:right}
-.lvl small{font:500 var(--text-xs)/1 var(--font-body);text-align:right;color:var(--color-muted)}
-.slot{position:relative;height:7px}
-.slot::before{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:var(--color-rule)}
-.slot i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--l) * 100%);border-left:1px solid var(--color-accent);border-right:1px solid var(--color-accent)}
-.slot i::after{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:var(--color-accent)}
-.tog{position:relative;min-height:40px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-ink);border-radius:2px;background:var(--color-paper-hi);color:var(--color-ink);font:500 var(--text-sm)/1 var(--font-body);cursor:pointer;white-space:nowrap}
-.tog::after{content:"";position:absolute;inset:2px;border:var(--rule-hair) solid var(--color-rule);pointer-events:none}
-.tog:hover::after{border-color:var(--color-mark)}
-.tog[aria-expanded=true]{background:var(--color-accent);color:var(--color-accent-ink)}
-.tog[aria-expanded=true]::after{border-color:color-mix(in oklab,var(--color-ink) 45%,transparent)}
-.det{grid-column:2 / -1;margin:var(--space-sm) 12px var(--space-xs)}
-.det[hidden]{display:none}
-.det ul{list-style:none;margin:0;padding:var(--space-2xs) var(--space-md);border-radius:var(--radius-card);background:var(--color-paper-hi);box-shadow:var(--shadow-sheet)}
-.det li{display:grid;grid-template-columns:5.5rem minmax(0,1fr) 3rem;gap:var(--space-sm);padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-sm);align-items:baseline}
-.det li:first-child{border-top:0}
-.det .pos{font:400 1rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
-.det .medio{color:var(--color-ink);font-weight:500}
-.det .pts{text-align:right;color:var(--color-ink);font-weight:500;font-variant-numeric:tabular-nums}
+.rk{font:800 1.6rem/1 var(--disp);letter-spacing:-.05em;color:var(--violet);text-align:center;font-variant-numeric:tabular-nums}
+.cv{width:72px;height:72px;background:var(--deep-bg);overflow:hidden}
+.cv img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{display:grid;place-items:center;color:#B5DCC0;font:800 1.6rem/1 var(--disp);letter-spacing:-.04em;background:linear-gradient(135deg,#0F4A2A,#1E8A4C)}
+.t{display:grid;gap:2px}
+.t .al{font:700 1.12rem/1.15 var(--disp);letter-spacing:-.03em;color:var(--ink);overflow-wrap:anywhere}
+.t .ar{font-size:14px;color:var(--text);overflow-wrap:anywhere}
+.t .lab{font-size:12px;color:var(--dim)}
+.pts{text-align:right;display:grid;gap:4px;justify-items:end}
+.pts b{font:800 1.5rem/1 var(--disp);letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.pts b small{font:600 12px var(--disp);color:var(--dim);margin-left:3px;letter-spacing:0}
+.bar{width:96px;height:6px;background:light-dark(#d0e6d6,#2a4535)}
+.bar i{display:block;height:100%;width:calc(var(--l)*100%);background:var(--violet)}
+.pts span{font-size:12px;color:var(--dim)}
+.tog{min-height:40px;padding:0 12px;border:2px solid var(--ink);background:transparent;font:600 13px/1 var(--disp);color:var(--ink);white-space:nowrap}
+.tog[aria-expanded=true]{background:var(--ink);color:var(--ground)}
+.row.first{background:var(--violet);color:#e8f5ec}
+.row.first .rk,.row.first .t .al,.row.first .pts b{color:#fff}
+.row.first .t .ar,.row.first .t .lab,.row.first .pts span,.row.first .pts b small{color:#d8eedf}
+.row.first .bar{background:rgba(255,255,255,.25)}.row.first .bar i{background:#fff}
+.row.first .tog{border-color:#fff;color:#fff}.row.first .tog[aria-expanded=true]{background:#fff;color:var(--deep-bg)}
+.det{grid-column:1/-1;margin:12px 0 4px 3.2rem}
+.det ul{list-style:none;margin:0;padding:0;border-top:2px solid currentColor}
+.det li{display:grid;grid-template-columns:7.5rem minmax(0,1fr) auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px;overflow-wrap:anywhere}
+.row.first .det li{border-color:rgba(255,255,255,.25)}
+.det .pos{font:700 13px var(--disp)}
+.det a{font-weight:700;text-decoration-thickness:1px;text-underline-offset:.15em}
+.det .p{font:800 14px var(--disp)}
+.empty{padding:24px;background:var(--card);box-shadow:var(--sh)}
 
-/* method */
-.method{background:var(--color-paper-2);padding-block:var(--space-2xl)}
-.method h2{font-size:clamp(1.75rem,2vw + 1rem,2.5rem);margin-bottom:var(--space-lg)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-xl) var(--gap-columns)}
-.cols h3{font-size:1.375rem;letter-spacing:-.005em;margin-bottom:var(--space-sm)}
-.scale{list-style:none;margin:0;padding:0;border-top:var(--rule-hair) solid var(--color-ink)}
-.scale li{display:flex;justify-content:space-between;gap:var(--space-md);padding:var(--space-xs) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
-.scale b{font:400 1.375rem/1 var(--font-display);color:var(--color-ink);font-variant-numeric:tabular-nums}
-.ex{margin-top:var(--space-2xl);max-width:42rem}
-.ex h3,.srch{font-size:1.375rem;letter-spacing:-.005em;margin-bottom:var(--space-sm)}
-.ex .sm{margin-bottom:var(--space-sm)}
-.ex .scale li.tot{border-top:var(--rule-hair) solid var(--color-ink);font-weight:500;color:var(--color-ink)}
-.srch{margin-top:var(--space-2xl)}
-.srcs{list-style:none;margin:var(--space-sm) 0 0;padding:0;columns:2 300px;column-gap:var(--gap-columns)}
-.srcs li{break-inside:avoid;padding:var(--space-xs) 0;border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-sm)}
-.srcs a{color:var(--color-ink);font-weight:500}
-footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(--space-xl);font-size:var(--text-sm)}
+/* method box: ink border + hard ink shadow, like the "bancá el hosting" box */
+.method{margin-top:8px;background:var(--card);border:2px solid var(--ink);box-shadow:var(--sh-ink);padding:clamp(20px,4vw,40px);display:grid;gap:28px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 36px}
+.cols p{font-size:15px}
+.scale{list-style:none;margin:10px 0 0;padding:0}
+.scale li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.scale b{font:800 1.1rem/1 var(--disp);color:var(--violet)}
+.srcs{list-style:none;margin:14px 0 0;padding:0;columns:2 300px;column-gap:36px}
+.srcs li{break-inside:avoid;padding:8px 0;border-top:1px solid var(--rule);font-size:14px;overflow-wrap:anywhere}
+.srcs a{font-weight:700;color:var(--ink)}
 
-@media(max-width:820px){
-  .row{grid-template-columns:2.25rem minmax(0,1fr) 5.5rem;grid-template-areas:"r t l" "r i b"}
-  .rk{grid-area:r;align-self:start;padding-top:4px}.t{grid-area:t}.info{grid-area:i}.lvl{grid-area:l}.tog{grid-area:b;justify-self:end}
-  .det{grid-column:1 / -1}
-  .fgroup{width:100%}.seg{width:100%;flex-wrap:nowrap}.seg button{flex:1 1 auto;padding:0 6px;font-size:var(--text-xs)}
-  .det li{grid-template-columns:4rem minmax(0,1fr) 2.5rem}
-  .proof{padding-right:0}  .figs{gap:var(--space-md)}.figs > div{padding:var(--space-sm) var(--space-md)}
+footer{margin-top:72px;background:var(--night);color:#b8d6c1;padding-block:40px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer .mark{color:#fff;justify-content:flex-start}
+.note{font-size:13px;color:var(--dim);margin-top:10px}
+
+@media(max-width:860px){
+}
+@media(max-width:600px){
+  .row{grid-template-columns:2.2rem 56px minmax(0,1fr) auto;padding:10px 10px 10px 2px;gap:0 10px}
+  .cv{width:56px;height:56px}.rk{font-size:1.25rem}
+  .tog{grid-column:3/-1;justify-self:start;margin-top:8px}
+  .bar{width:64px}
+  .det{margin-left:0}.det li{grid-template-columns:5.5rem minmax(0,1fr) auto}
+  .bento{grid-template-columns:1fr;gap:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 
-<header class="hero">
+<header>
   <div class="wrap">
-    <div class="bar lbl"><span>Listas de fin de año</span><span>2026</span></div>
-    <div class="proof">
-      <h1 id="title">Los discos de 2026 según la crítica</h1>
-    </div>
-    <div class="figs" id="figs"></div>
+    <span aria-hidden="true"></span>
+    <a class="mark" href="#top" id="top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0A0A0B"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="3.4" fill="#B5DCC0"/></svg>Discos 2026</a>
+    <button class="sbtn" type="button" id="goSearch" aria-label="Buscar un disco"><svg viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 10.5 15 15" stroke="currentColor" stroke-width="2"/></svg></button>
+    <nav aria-label="Secciones"><a href="#ranking">El ranking</a><a href="#metodo">Cómo se suman</a><a href="#listas">Las listas</a></nav>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <div class="head">
-      <h2>El ranking</h2>
-      <p class="sm">Los filtros vuelven a sumar los puntos con las listas elegidas. <a href="#metodo">Cómo se suman los puntos</a></p>
-    </div>
-    <div class="filters">
-      <div class="fgroup"><span class="lbl" id="fl1">Origen del disco</span>
-        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1">
-          <button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button>
-        </div></div>
-      <div class="fgroup"><span class="lbl" id="fl2">Listas que cuentan</span>
-        <div class="seg" data-k="listas" role="group" aria-labelledby="fl2">
-          <button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button>
-        </div></div>
-    </div>
-    <div class="find">
-      <label for="q" class="lbl">Buscar</label>
-      <input id="q" type="search" placeholder="Disco, artista, sello o medio" autocomplete="off">
-      <span class="lbl" id="qn" aria-live="polite"></span>
-    </div>
-    <noscript><p class="sm">El ranking necesita JavaScript activado para mostrarse.</p></noscript>
-    <ol class="rank" id="rank"><li class="row"><span></span><span>Cargando…</span></li></ol>
-  </div>
-</main>
+<main class="wrap">
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Los discos de 2026 según la crítica</h1>
+  <div class="bento" id="bento"></div>
 
-<section class="method" id="metodo" aria-labelledby="metodo-h">
-  <div class="wrap">
-    <h2 id="metodo-h">Cómo se suman los puntos</h2>
-    <div class="cols">
-      <div>
-        <h3>Listas con orden, de cualquier largo</h3>
-        <ul class="scale">
-          <li><span>Primer puesto</span><b>8</b></li>
-          <li><span>Puestos 2 a 5</span><b>6</b></li>
-          <li><span>Puestos 6 a 10</span><b>4</b></li>
-          <li><span>Del 11 en adelante</span><b>3</b></li>
-          <li><span>Mención de honor</span><b>2</b></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Listas sin orden</h3>
-        <ul class="scale">
-          <li><span>25 discos o menos</span><b>4</b></li>
-          <li><span>Más de 25 discos</span><b>3</b></li>
-        </ul>
-        <p class="sm" style="margin-top:var(--space-sm)">Aparecer en una lista vale siempre 3 puntos de base; el puesto suma un bono de 5, 3 o 1. Así pesa más estar en muchas listas que ser primero en una sola.</p>
-      </div>
-      <div>
-        <h3>Desempates</h3>
-        <p class="sm">Los puntos de cada lista se suman. Si dos discos empatan en puntos, va primero el que aparece en más listas; si siguen empatados, el que tiene más primeros puestos. Si todo es igual, comparten el puesto.</p>
-      </div>
-      <div>
-        <h3>Filtros</h3>
-        <p class="sm">El ranking incluye solo discos de artistas de Latinoamérica, España y Portugal; los de otros países que aparecen en las listas no suman. "Origen del disco" achica a Latinoamérica (Argentina incluida) o a Argentina. "Listas que cuentan" vuelve a armar el ranking sumando solo los puntos de medios argentinos o latinoamericanos. Con los dos filtros se puede ver, por ejemplo, el top de discos argentinos según la prensa argentina.</p>
-      </div>
-      <div>
-        <h3>Criterios</h3>
-        <p class="sm">Todos los medios valen lo mismo. Entra todo lo que aparece en las listas: discos, EPs y reediciones; no entran canciones sueltas. Si un disco aparece escrito distinto en dos listas se cuenta una sola vez. Cuando una lista ordena solo sus primeros puestos y el resto va sin orden, los primeros suman por puesto y el resto como lista sin orden.</p>
-        <p class="sm" style="margin-top:var(--space-sm)">El sello sale de las listas que lo informan.</p>
+  <section id="ranking" aria-labelledby="rk-h">
+    <div class="lead">
+      <h2 id="rk-h">Los discos de 2026 según la crítica</h2>
+      <p>Los filtros vuelven a sumar los puntos con las listas elegidas. <a href="#metodo">Cómo se suman los puntos</a></p>
+    </div>
+    <div class="tools">
+      <div class="fg"><span class="lbl" id="fl1">Origen del disco</span>
+        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button></div></div>
+      <div class="fg"><span class="lbl" id="fl2">Listas que cuentan</span>
+        <div class="seg" data-k="listas" role="group" aria-labelledby="fl2"><button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button></div></div>
+      <div class="find"><label class="lbl" for="q">Buscar</label>
+        <div class="box"><input id="q" type="search" placeholder="Disco, artista, sello o medio" autocomplete="off"><span class="n" id="qn" aria-live="polite"></span></div></div>
+    </div>
+    <ol class="rank" id="rank"><li class="empty">Cargando…</li></ol>
+  </section>
+
+  <section id="metodo" aria-labelledby="m-h">
+    <div class="method">
+      <h2 id="m-h">Cómo se suman los puntos</h2>
+      <div class="cols">
+        <div><h3>Listas con orden</h3><ul class="scale"><li><span>Primer puesto</span><b>8</b></li><li><span>Puestos 2 a 5</span><b>6</b></li><li><span>Puestos 6 a 10</span><b>4</b></li><li><span>Del 11 en adelante</span><b>3</b></li><li><span>Mención de honor</span><b>2</b></li></ul></div>
+        <div><h3>Listas sin orden</h3><ul class="scale"><li><span>25 discos o menos</span><b>4</b></li><li><span>Más de 25 discos</span><b>3</b></li></ul>
+          <p style="margin-top:12px">Aparecer en una lista vale siempre 3 puntos de base; el puesto suma un bono de 5, 3 o 1. Así pesa más estar en muchas listas que ser primero en una sola.</p></div>
+        <div><h3>Desempates</h3><p style="margin-top:10px">Si dos discos empatan en puntos, va primero el que aparece en más listas; si siguen empatados, el que tiene más primeros puestos. Si todo es igual, comparten el puesto.</p></div>
+        <div><h3>Qué entra</h3><p style="margin-top:10px">Solo discos de artistas de Latinoamérica, España y Portugal. Todos los medios valen lo mismo. Entran discos, EPs y reediciones; no entran canciones sueltas.</p></div>
       </div>
     </div>
-    <div class="ex" id="ejemplo" hidden>
-      <h3>Un ejemplo: el primero del ranking</h3>
-      <p class="sm" id="ex-intro"></p>
-      <ul class="scale" id="ex-list"></ul>
-    </div>
-    <h3 class="srch">Las listas sumadas</h3>
+  </section>
+
+  <section id="listas" aria-labelledby="l-h">
+    <h2 id="l-h">Las listas sumadas</h2>
     <ul class="srcs" id="srcs"></ul>
-  </div>
-</section>
+  </section>
+</main>
 
 <footer>
   <div class="wrap">
+    <a class="mark" href="#top">Discos 2026</a>
     <p>Datos tomados de las listas publicadas por cada medio. <span id="upd"></span></p>
   </div>
 </footer>
@@ -223,15 +206,26 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
   const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
   const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (s.mencion ? "mención" : (l.tipo === "unranked" ? "sin orden" : "mención"));
+  let COV = {};
+  const key = d => d.artista + "|" + d.disco;
+  const img = (d, lazy = true) => COV[key(d)]
+    ? `<img src="${esc(COV[key(d)])}" alt="" ${lazy ? 'loading="lazy"' : ""}>`
+    : `<span class="ph">${esc((d.disco || "?").trim().charAt(0).toUpperCase())}</span>`;
 
   function render(data) {
     const L = Object.fromEntries(data.listas.map(l => [l.id, l]));
-    const D = data.discos, top = D[0], max = top ? top.puntos : 1;
-    document.getElementById("figs").innerHTML = [
-      [data.listas.length, "listas sumadas"],
-      [D.length, "discos mencionados"],
-      [top ? top.puntos : 0, "puntos del primero"]
-    ].map(([n, t]) => `<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
+    const D = data.discos;
+
+    // bento: top five
+    const t3 = D.slice(0, 3);
+    const card = (d, i) => {
+            return `<a class="c${i === 0 ? " top" : ""}" href="#d${i}">
+        <span class="img">${img(d, false)}</span>
+        <span class="tx"><span><span class="tag">#${esc(d.rank)} · ${esc(d.puntos)} puntos</span></span>
+        <h3>${esc(d.artista)} - ${esc(d.disco)}</h3>
+        <span class="by">${esc(d.listas)} listas${d.sello ? " · " + esc(d.sello) : ""}</span></span></a>`;
+    };
+    document.getElementById("bento").innerHTML = t3.map(card).join("");
 
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
     const P = new URLSearchParams(location.search);
@@ -251,7 +245,6 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     const inScope = (o, v) => v === "todos" || v === "todas" || (v === "ar" ? o === "AR" : o === "AR" || o === "LA");
 
     function view() {
-      // recount each album with only the chosen lists, then keep the chosen origin, then rank
       const rows = [];
       for (const d of D) {
         if (!inScope(d.origen, state.disco)) continue;
@@ -268,24 +261,21 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     function draw() {
       const rows = view(), max = rows.length ? rows[0].puntos : 1;
       rankEl.innerHTML = rows.map((d, i) => {
-        const id = "d" + i;
-        const src = d.fuentes.map(s => {
-          const l = L[s.lista];
-          return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a class="medio" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="pts">+${esc(s.pts)}</span></li>`;
-        }).join("");
+        const id = "x" + i;
+        const src = d.fuentes.map(s => { const l = L[s.lista];
+          return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="p">+${esc(s.pts)}</span></li>`; }).join("");
         const hay = norm([d.disco, d.artista, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
-        return `<li class="row${d.rank === 1 ? " first" : ""}" data-q="${esc(hay)}">
+        return `<li class="row${d.rank === 1 ? " first" : ""}" id="d${i}" data-q="${esc(hay)}">
           <span class="rk">${esc(d.rank)}</span>
-          <span class="t"><span class="album">${esc(d.disco)}</span><span class="artist">${esc(d.artista)}</span></span>
-          <span class="info">${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
-          <span class="lvl"><b>${esc(d.puntos)}</b><span class="slot" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><small>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</small></span>
+          <span class="cv">${img(d)}</span>
+          <span class="t"><span class="al">${esc(d.disco)}</span><span class="ar">${esc(d.artista)}</span>${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
+          <span class="pts"><b>${esc(d.puntos)}<small>pts</small></b><span class="bar" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><span>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</span></span>
           <button class="tog" type="button" aria-expanded="false" aria-controls="${id}">Ver listas</button>
           <div class="det" id="${id}" hidden><ul>${src}</ul></div>
         </li>`;
       }).join("") + `<li class="empty" hidden>Ningún disco coincide con la búsqueda.</li>`;
       filter();
     }
-
     function filter() {
       const rows = [...rankEl.querySelectorAll(".row")], terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
       let n = 0;
@@ -301,39 +291,29 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     }));
     draw();
 
-    document.getElementById("srcs").innerHTML = data.listas
-      .slice().sort((a, b) => a.region.localeCompare(b.region) || a.medio.localeCompare(b.medio))
+    document.getElementById("srcs").innerHTML = data.listas.slice()
+      .sort((a, b) => a.region.localeCompare(b.region) || a.medio.localeCompare(b.medio))
       .map(l => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)} · ${esc(l.region)} · ${esc(l.n)} discos${l.tipo === "unranked" ? ", sin orden" : ""}</li>`).join("");
-    if (top) {
-      document.getElementById("ex-intro").textContent =
-        `${top.disco}, de ${top.artista}, aparece en ${top.listas} listas. Así se llega a sus ${top.puntos} puntos:`;
-      document.getElementById("ex-list").innerHTML = top.fuentes.map(s => {
-        const l = L[s.lista];
-        return `<li><span>${esc(l.medio)} · ${esc(posTxt(s, l))}${l.tipo === "unranked" && !s.pos && !s.mencion ? ` (${esc(l.n)} discos)` : ""}</span><b>+${esc(s.pts)}</b></li>`;
-      }).join("") + `<li class="tot"><span>Total</span><b>${esc(top.puntos)}</b></li>`;
-      document.getElementById("ejemplo").hidden = false;
-    }
     if (data.actualizado) document.getElementById("upd").textContent = "Actualizado el " + data.actualizado + ".";
 
     addEventListener("claude:export", e => e.detail.setRows("#rank", D.map(d => ({
-      "#": d.rank, Disco: d.disco, Artista: d.artista, Sello: d.sello,
-      Listas: d.listas, Puntos: d.puntos,
+      "#": d.rank, Disco: d.disco, Artista: d.artista, Sello: d.sello, Listas: d.listas, Puntos: d.puntos,
       Desglose: d.fuentes.map(s => `${L[s.lista].medio} ${posTxt(s, L[s.lista])} (+${s.pts})`).join("; ")
     }))));
   }
 
   document.getElementById("rank").addEventListener("click", e => {
-    const btn = e.target.closest("button.tog");
-    if (!btn) return;
-    const det = document.getElementById(btn.getAttribute("aria-controls"));
-    const open = det.hidden;
-    det.hidden = !open;
-    btn.setAttribute("aria-expanded", String(open));
-    btn.textContent = open ? "Ocultar" : "Ver listas";
+    const btn = e.target.closest("button.tog"); if (!btn) return;
+    const det = document.getElementById(btn.getAttribute("aria-controls")), open = det.hidden;
+    det.hidden = !open; btn.setAttribute("aria-expanded", String(open)); btn.textContent = open ? "Ocultar" : "Ver listas";
   });
+  document.getElementById("goSearch").addEventListener("click", () => { const q = document.getElementById("q"); q.scrollIntoView({ block: "center" }); q.focus({ preventScroll: true }); });
 
-  fetch("data/ranking.json", { cache: "no-cache" }).then(r => r.json()).then(render).catch(() => {
-    document.getElementById("rank").innerHTML = '<li class="row"><span></span><span>No se pudo cargar el ranking.</span></li>';
+  Promise.all([
+    fetch("data/ranking.json", { cache: "no-cache" }).then(r => r.json()),
+    fetch("data/portadas.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}))
+  ]).then(([data, cov]) => { COV = cov; render(data); }).catch(() => {
+    document.getElementById("rank").innerHTML = '<li class="empty">No se pudo cargar el ranking.</li>';
   });
 }
 </script>
