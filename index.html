@@ -33,7 +33,7 @@ a{color:inherit;text-decoration-color:var(--color-rule);text-underline-offset:.1
 .hero{position:relative;background-image:radial-gradient(circle at 1px 1px,var(--color-dot) 1px,transparent 1.4px);background-size:24px 24px;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
 .hero .wrap{padding-block:var(--space-xl) var(--space-3xl)}
 .bar{display:flex;justify-content:space-between;gap:var(--space-md);padding-bottom:var(--space-sm);border-bottom:var(--rule-hair) solid var(--color-ink);margin-bottom:clamp(48px,7vw,96px)}
-.proof{position:relative;padding-right:min(9rem,18%)}
+.proof{position:relative}
 .hero h1{font-size:clamp(2.75rem,6.2vw + 1rem,6.75rem);line-height:1;max-width:13ch;position:relative;z-index:1}
 .guides{position:absolute;inset:0;pointer-events:none}
 .guide{position:absolute;left:0;right:0;height:1px;background:var(--color-accent);transform-origin:left;transform:scaleX(0);transition:transform var(--dur-long) var(--ease-out)}
@@ -210,7 +210,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       ["Línea de base", base, 0],
       ["Descendente", base + d.actualBoundingBoxDescent, -upm(d.actualBoundingBoxDescent)]
     ];
-    box.innerHTML = rows.map(([n, y, v]) => `<div class="guide" style="top:${Math.round(y)}px"><span>${n} ${v}</span></div>`).join("");
+    box.innerHTML = rows.map(([n, y, v]) => `<div class="guide" style="top:${Math.round(y)}px"></div>`).join("");
     requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add("on")));
   }
   document.fonts.ready.then(drawGuides);
