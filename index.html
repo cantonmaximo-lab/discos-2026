@@ -3,6 +3,18 @@
 <title>Los discos de 2026 según la crítica</title>
 <meta name="claude:search" content="Ranking agregado de las listas de fin de año de discos de 2026: suma puntos según la posición de cada álbum en listas de medios generales, latinoamericanos, argentinos y de género. Cada disco muestra artista, género, sello, puntos y un desplegable con las listas de donde vienen sus puntos. Parecido al resumen de listas de Album of the Year, con el título sobre una grilla de puntos.">
 <meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://discos-2026.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Los discos de 2026 según la crítica">
+<meta property="og:description" content="Las listas de fin de año de 2026 sumadas en un solo ranking de discos de Latinoamérica, España y Portugal, con el desglose de cada disco por lista.">
+<meta property="og:url" content="https://discos-2026.vercel.app/">
+<meta property="og:image" content="https://discos-2026.vercel.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Los discos de 2026 según la crítica, sobre una grilla de puntos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6f7">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml"><link rel="icon" href="favicon.png?v=1" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
@@ -62,6 +74,7 @@ ol.rank{list-style:none;margin:0;padding:0}
 .row{display:grid;grid-template-columns:3rem minmax(0,1fr) minmax(0,13rem) 7rem auto;gap:var(--space-xs) var(--space-lg);align-items:center;padding:var(--space-md) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
 .rk{font:400 1.375rem/1 var(--font-display);color:var(--color-muted);font-variant-numeric:tabular-nums}
 .t .album{display:block;font:400 clamp(1.25rem,.7vw + 1rem,1.5625rem)/1.12 var(--font-display);letter-spacing:-.005em;color:var(--color-ink)}
+.t .album,.t .artist,.det li,.srcs li{overflow-wrap:anywhere}
 .t .artist{display:block;color:var(--color-ink-2);font-weight:500;margin-top:2px}
 .info{font-size:var(--text-sm);line-height:1.4;color:var(--color-muted)}
 .info span{display:block}
@@ -147,13 +160,14 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       <input id="q" type="search" placeholder="Disco, artista, género, sello o medio" autocomplete="off">
       <span class="lbl" id="qn" aria-live="polite"></span>
     </div>
+    <noscript><p class="sm">El ranking necesita JavaScript activado para mostrarse.</p></noscript>
     <ol class="rank" id="rank"><li class="row"><span></span><span>Cargando…</span></li></ol>
   </div>
 </main>
 
-<section class="method" id="metodo">
+<section class="method" id="metodo" aria-labelledby="metodo-h">
   <div class="wrap">
-    <h2>Cómo se suman los puntos</h2>
+    <h2 id="metodo-h">Cómo se suman los puntos</h2>
     <div class="cols">
       <div>
         <h3>Listas con orden, de cualquier largo</h3>
@@ -220,7 +234,20 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     ].map(([n, t]) => `<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
 
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
-    const state = { disco: "todos", listas: "todas" };
+    const P = new URLSearchParams(location.search);
+    const pick = (v, ok, d) => ok.includes(v) ? v : d;
+    const state = { disco: pick(P.get("disco"), ["todos", "la", "ar"], "todos"), listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
+    q.value = (P.get("q") || "").slice(0, 100);
+    document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === state[g.dataset.k]))));
+    let urlT;
+    const syncUrl = () => { clearTimeout(urlT); urlT = setTimeout(() => {
+      const u = new URLSearchParams();
+      if (state.disco !== "todos") u.set("disco", state.disco);
+      if (state.listas !== "todas") u.set("listas", state.listas);
+      if (q.value.trim()) u.set("q", q.value.trim());
+      const s = u.toString();
+      history.replaceState(null, "", s ? "?" + s + location.hash : location.pathname + location.hash);
+    }, 300); };
     const inScope = (o, v) => v === "todos" || v === "todas" || (v === "ar" ? o === "AR" : o === "AR" || o === "LA");
 
     function view() {
@@ -266,11 +293,11 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       rankEl.querySelector(".empty").hidden = n > 0;
       qn.textContent = `${n} ${n === 1 ? "disco" : "discos"}`;
     }
-    q.addEventListener("input", filter);
+    q.addEventListener("input", () => { filter(); syncUrl(); });
     document.querySelectorAll(".seg").forEach(g => g.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-      state[g.dataset.k] = b.dataset.v; draw();
+      state[g.dataset.k] = b.dataset.v; draw(); syncUrl();
     }));
     draw();
 
@@ -305,7 +332,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     btn.textContent = open ? "Ocultar" : "Ver listas";
   });
 
-  fetch("data/ranking.json?v=" + Date.now()).then(r => r.json()).then(render).catch(() => {
+  fetch("data/ranking.json", { cache: "no-cache" }).then(r => r.json()).then(render).catch(() => {
     document.getElementById("rank").innerHTML = '<li class="row"><span></span><span>No se pudo cargar el ranking.</span></li>';
   });
 }
