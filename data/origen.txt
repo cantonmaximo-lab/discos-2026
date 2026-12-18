@@ -33,7 +33,7 @@ Alleh || LA
 Alles Club || LA
 Altertango || AR
 American Football || X
-Ana Milagros || LA
+Ana Milagros || AR
 Ana Tijoux & DJ Dacel || LA
 Anaïs Sylla || X
 Anderson Mário || X
@@ -46,7 +46,7 @@ anti || ES
 Antropoceno || LA
 Aníbal Berraute || AR
 Apartamentos Acapulco || ES
-Aq & Otta || LA
+Aq & Otta || AR
 Araña || LA
 Arca || LA
 Arcángel || LA
@@ -73,7 +73,7 @@ Battle of the Drums || LA
 BB Asul || AR
 Bebé || LA
 Becky G || X
-Belén Natalí || LA
+Belén Natalí || AR
 Bemti || LA
 Benjamín Walker || LA
 Bernal || ES
@@ -95,7 +95,7 @@ Bunbury || ES
 By Storm || X
 CA7RIEL & Paco Amoroso || AR
 Caibo || LA
-Cain Culto || LA
+Cain Culto || X
 Califato 3/4 || ES
 Caliope Family || AR
 Calle Cortada || AR
@@ -157,7 +157,7 @@ César Angeleri, Nicolás Peyrat & Diego Aubía || AR
 Cósmica Pop || LA
 Daddy Yankee || LA
 Daga Voladora || ES
-Dagmar Zuniga || LA
+Dagmar Zuniga || X
 Dahi || X
 Dalvin La Melodía || LA
 Dandara || AR
@@ -189,7 +189,7 @@ Donny Graff || LA
 doppel gangs || AR
 Draco Rosa || LA
 Dry Cleaning || X
-Duratierra || LA
+Duratierra || AR
 Dúo Ranas y Chino Laborde || AR
 Easykid || ES
 Eazy Nolan || LA
@@ -199,7 +199,7 @@ Eddy Marcano y Jesús “Pingüino” González || LA
 Edgar & Os Fita || LA
 El Arkeólogo || LA
 El Audaz Golpe || AR
-El Búho || LA
+El Búho || X
 El Chacal & Los Alpes Floreados || AR
 El David Aguilar || LA
 El daño ya está hecho || LA
@@ -219,7 +219,7 @@ EMJAY || LA
 Empress Of || LA
 Encarta 98 || LA
 Enjambre || LA
-Enjoy Canoa & Lost Twin || LA
+Enjoy Canoa & Lost Twin || ES
 Enzocerobulto || LA
 Erick Hervé || ES
 Erik Urano || ES
@@ -230,13 +230,13 @@ Estela Ríos || LA
 Esterea || AR
 Estoy Bien || LA
 Exclusive Os Cabides || LA
-Expektral || LA
+Expektral || AR
 EZEZEZ || ES
 f18 || LA
 F600 y Leonino || LA
 Fabiano do Nascimento || LA
 Faenna || ES
-fasciolo || LA
+fasciolo || AR
 FBC e BAKA || LA
 Feid || LA
 Feli Colina || AR
@@ -273,14 +273,14 @@ Gente Conversando || AR
 Gepe || LA
 Getúlio Abelha || LA
 Ghetto Kumbé || LA
-Gianluz y Wen || LA
+Gianluz y Wen || AR
 Girl Ultra || LA
 Gisela Magri || AR
 Gorillaz || X
 Greeicy || LA
 Greg Freeman || X
 Greta y las Voces || AR
-Griffonik || LA
+Griffonik || ES
 Grégory Privat || X
 guandu || LA
 Guazuncho || AR
@@ -294,16 +294,16 @@ Hanna Hasen & NetoPro 2-11 || LA
 Hashi Duo || LA
 Hateclash || LA
 heavensouls || X
-Helado Tropical || LA
+Helado Tropical || X
 Hermanos Espinoza || LA
 Hermanos Gutiérrez || LA
 Hernán Possetti || AR
 Hernán Reinaudo || AR
 Hesse Kassel || LA
-Hide Tyson || LA
+Hide Tyson || ES
 Hidrogenesse || ES
 Hojas por el Barrio || AR
-Holanda, Pipo Pardellas || LA
+Holanda, Pipo Pardellas || AR
 Honey Dijon || X
 Hostia Pedagógica || ES
 Hélio Batalha || X
@@ -332,7 +332,7 @@ JEREMIAS || X
 Jessie Reyez || X
 Jill Scott || X
 Joaquina || LA
-Johnny Doc & Allan Parrish || LA
+Johnny Doc & Allan Parrish || ES
 Jorge Drexler || LA
 José Luis Aguirre || AR
 Jovem Dionisio || LA
@@ -372,7 +372,7 @@ Kironimia || AR
 Knats || X
 Kneecap || X
 La Brígida Orquesta || LA
-La Ciudá nel Mar || LA
+La Ciudá nel Mar || ES
 La Doña || X
 La Estrategia del Caracol & Cámara Chilena de la Destrucción || LA
 La Memoria de Funes || AR
@@ -409,7 +409,7 @@ Los Setas || LA
 Los Skeepers || LA
 Los Subtítulos || AR
 Los Tres || LA
-Losa Radiante || LA
+Losa Radiante || AR
 Lourenço Rebetez || LA
 Lu Glass || AR
 luci le || LA
@@ -434,7 +434,7 @@ Maniobras || AR
 Manuela Ocampo || LA
 Mar Pujol || ES
 Marcelinho MeteBala || LA
-Marcelo Criminal || LA
+Marcelo Criminal || ES
 Marchitorial || AR
 Mari Herzer || LA
 Maria Arnal || ES
@@ -450,7 +450,7 @@ Mau y Ricky || LA
 Maui || LA
 Maurício Pereira || LA
 Maxikiosco, Pagano || AR
-Maximiliano Calvo || LA
+Maximiliano Calvo || AR
 Maze 2k || AR
 MC Ari & Mctemático || LA
 Melanie Santiler || LA
@@ -481,7 +481,7 @@ Mujeres 3 || AR
 My New Band Believe || X
 Nacho Vegas || ES
 Naimaculada || LA
-Naldo Ferrán || LA
+Naldo Ferrán || ES
 Nando García || LA
 Nano Ferioli || AR
 Nat Mendoza || LA
@@ -495,10 +495,10 @@ Neva Pray || LA
 Nia Archives || X
 nigeria futebol clube || LA
 Nilza Costa || LA
-Nirosta Steel || LA
+Nirosta Steel || X
 Niños del Cerro || LA
 Noelia José || AR
-Noelia Llorens “Titana” || LA
+Noelia Llorens “Titana” || ES
 Nsqk || LA
 Nu Genea || X
 Nuevos Ríos || LA
@@ -587,7 +587,7 @@ Rebe || LA
 Rebelot || AR
 Rels B || ES
 Renaldo & Clara || ES
-Rey Bichito || LA
+Rey Bichito || AR
 Ricacosa || AR
 Rincon Sapiência || LA
 Rita Payés y Lucía Fumero || ES
@@ -618,7 +618,7 @@ Sampa The Great || X
 samuelpochi || LA
 Sant || LA
 Sara Hebe || AR
-Sarah Negra || LA
+Sarah Negra || PT
 Saramalacara || AR
 Sari Carri || LA
 Scott y Los Pelmazos || LA
@@ -635,7 +635,7 @@ Shoosh || AR
 Siddhartha || LA
 Siempre No || LA
 Siete9 || LA
-Silvia Katz || LA
+Silvia Katz || AR
 Simoncito || LA
 Six Sex || AR
 Slayyyter || X
@@ -643,7 +643,7 @@ Slowkiss || LA
 Sly Hop || LA
 Soema Montenegro || AR
 Sofia Rei || AR
-Solok.Os || ?
+Solok.Os || ES
 Son Rompe Pera || LA
 Soprü || LA
 sorosoro || LA
@@ -654,7 +654,7 @@ Sr. Chinarro || ES
 Stampida || LA
 sueter7 || AR
 Superbronca || LA
-Supermambo || LA
+Supermambo || X
 Supertarde || LA
 Superí || AR
 Susana Baca || LA
@@ -681,7 +681,7 @@ Tipa Tipo || LA
 Tito Double P || LA
 Tobe Nwigwe || X
 Tokischa || LA
-Tomasito || LA
+Tomasito || AR
 Tomates en Verano || AR
 Tori Inu || LA
 torrente, Juan One || LA
@@ -690,7 +690,7 @@ Trip Tease || LA
 TRISOMÍA || AR
 Triste y Gorda || ES
 Triángulo de Amor Bizarro || ES
-Troubless & DJ Secio || LA
+Troubless & DJ Secio || AR
 Troye Sivan || X
 Troylo Delay || AR
 Trueno || AR
@@ -735,7 +735,7 @@ Yendry || LA
 Yerai Cortés || ES
 YEИDRY || LA
 YSY A || AR
-Zara Colombo || LA
+Zara Colombo || AR
 Zábaz || LA
 Zé Pequeña || AR
 Álvaro Díaz || LA
@@ -761,7 +761,7 @@ Maria Codino || AR
 Panchito Villa || AR
 Posdata || AR
 Tunder || AR
-Wyz Montecristo || ?
+Wyz Montecristo || ES
 Kinix Ahau || ES
 Lucas Pulcro || ES
 La Reina Mora & Kas Rules || ES
