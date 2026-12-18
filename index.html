@@ -5,7 +5,7 @@
 <meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="tokens.css?v=2">
 <style>
 /* Hallmark · theme: Studio · genre: editorial list · hero: the title as a proof on a dot grid · body: an index under an ink rule */
 *,*::before,*::after{box-sizing:border-box;min-width:0}
@@ -254,7 +254,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
     btn.textContent = open ? "Ocultar" : "Ver listas";
   });
 
-  fetch("data/ranking.json").then(r => r.json()).then(render).catch(() => {
+  fetch("data/ranking.json?v=" + Date.now()).then(r => r.json()).then(render).catch(() => {
     document.getElementById("rank").innerHTML = '<li class="row"><span></span><span>No se pudo cargar el ranking.</span></li>';
   });
 }
