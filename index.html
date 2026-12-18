@@ -92,7 +92,6 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
   <div class="wrap">
     <p class="kick">Listas de fin de año · 2026</p>
     <h1>Los discos de 2026 según la crítica</h1>
-    <p class="lead" id="lead">Todas las listas de fin de año en un solo ranking. Cada disco suma puntos por el lugar que ocupa en cada lista.</p>
     <div class="figs" id="figs"></div>
   </div>
 </header>
@@ -157,7 +156,7 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
 {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
-  const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (l.tipo === "unranked" ? "sin orden" : "mención");
+  const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (s.mencion ? "mención" : (l.tipo === "unranked" ? "sin orden" : "mención"));
   let nLists = 6;
 
   /* the night: a sky over a low horizon, one lit point per list, breathing slowly */
@@ -239,7 +238,7 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
         `${top.disco}, de ${top.artista}, aparece en ${top.listas} listas. Así se llega a sus ${top.puntos} puntos:`;
       document.getElementById("ex-list").innerHTML = top.fuentes.map(s => {
         const l = L[s.lista];
-        return `<li><span>${esc(l.medio)} · ${esc(posTxt(s, l))}${l.tipo === "unranked" && !s.pos ? ` (${esc(l.n)} discos)` : ""}</span><b>+${esc(s.pts)}</b></li>`;
+        return `<li><span>${esc(l.medio)} · ${esc(posTxt(s, l))}${l.tipo === "unranked" && !s.pos && !s.mencion ? ` (${esc(l.n)} discos)` : ""}</span><b>+${esc(s.pts)}</b></li>`;
       }).join("") + `<li class="tot"><span>Total</span><b>${esc(top.puntos)}</b></li>`;
       document.getElementById("ejemplo").hidden = false;
     }

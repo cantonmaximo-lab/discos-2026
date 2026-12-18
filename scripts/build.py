@@ -94,36 +94,41 @@ def main():
     alias, meta, gfuente = load_alias(), load_meta(), load_generos_fuente()
     listas, discos = [], {}
     for f in sorted((DATA / "listas").glob("*.txt")):
-        head, items = {}, []
+        head, items, menc = {}, [], False
         for line in f.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if not line: continue
+            if line.lower().startswith("# menciones"):
+                menc = True; continue  # lo que sigue son menciones de honor: 1 punto, no cuentan para el largo
             if line.startswith("#"):
                 k, _, v = line[1:].partition(":"); head[k.strip()] = v.strip(); continue
             m = re.match(r"^(\d+)[\.\)]\s+(.*)$", line)
             pos, text = (int(m.group(1)), m.group(2)) if m else (None, line)
-            items.append((pos, *split_entry(text)))
+            items.append((None if menc else pos, *split_entry(text), menc))
         tipo = head.get("tipo", "ranked")
         genero_lista = head.get("genero", "")
         lista = {"id": f.stem, "medio": head.get("medio", f.stem), "titulo": head.get("titulo", ""),
-                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "n": len(items)}
+                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "n": sum(1 for it in items if not it[-1])}
         listas.append(lista)
-        for pos, artist, album, sello in items:
+        for pos, artist, album, sello, es_mencion in items:
             k = key(artist, album)
             if k in alias:
                 artist, album = alias[k]; k = key(artist, album)
             # en una lista sin orden, un disco con número explícito (p. ej. el destacado como 1°) suma como puesto
             # en una lista con orden, un disco sin número (mención de honor) suma como "cualquier otra cosa": 1 punto
-            if pos: pts = puntos_ranked(pos)
+            if es_mencion: pts = 1
+            elif pos: pts = puntos_ranked(pos)
             elif tipo == "ranked": pts = 1
-            else: pts = puntos_unranked(len(items))
+            else: pts = puntos_unranked(lista["n"])
             if any(f["lista"] == lista["id"] for f in discos.get(k, {}).get("fuentes", [])):
                 continue  # el mismo disco repetido dentro de una lista cuenta una vez
             d = discos.setdefault(k, {"artista": artist, "disco": album, "sello": "", "genero": "", "fuentes": []})
             d.setdefault("_a", []).append(artist); d.setdefault("_d", []).append(album)
             if sello and not d["sello"]: d["sello"] = sello
             if genero_lista and not d["genero"]: d["genero"] = genero_lista
-            d["fuentes"].append({"lista": lista["id"], "pos": pos, "pts": pts})
+            fuente = {"lista": lista["id"], "pos": pos, "pts": pts}
+            if es_mencion or (tipo == "ranked" and not pos): fuente["mencion"] = True
+            d["fuentes"].append(fuente)
     for k, d in discos.items():
         d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
         if k in gfuente: d["genero"] = gfuente[k]
