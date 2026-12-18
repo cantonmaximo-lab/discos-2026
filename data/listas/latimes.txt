@@ -3,6 +3,7 @@
 # region: Latinoamérica
 # url: https://www.latimes.com/delos/story/2026-12-15/10-best-latin-music-albums-2026-karol-g-julieta-venegas-diles-que-no-me-maten-trueno
 # tipo: ranked
+# origen: X
 1. Diles Que No Me Maten - Escrito en agua
 2. Karol G - No Me Arrepiento de Sentir Tanto
 3. Ed Maverick - Sin agua es ruta yerma, Vol. I & II

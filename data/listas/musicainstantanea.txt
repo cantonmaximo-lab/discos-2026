@@ -3,6 +3,7 @@
 # region: Brasil
 # url: https://musicainstantanea.com.br/os-50-melhores-discos-brasileiros-de-2026/
 # tipo: ranked
+# origen: LA
 50. Isma - Made In Cohab || Independente
 49. Crise - Por favor, me perdoe. As más notícias finalmente chegaram || Lastro Musical
 48. DJ Ramon Sucesso - Sexta dos Crias 2.0 || Lugar Alto

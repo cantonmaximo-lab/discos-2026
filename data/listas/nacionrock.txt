@@ -3,6 +3,7 @@
 # region: Chile
 # url: https://www.instagram.com/p/DgtYbltkVpK/
 # tipo: unranked
+# origen: LA
 # genero: rock
 Teodioteodio - Echaremos el cielo abajo a patadas
 Chercán - Canto de silicio

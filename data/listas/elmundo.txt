@@ -3,6 +3,7 @@
 # region: España
 # url: https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html
 # tipo: ranked
+# origen: X
 10. Raül Refree - La bola negra: Deluxe Edition
 9. Alcalá Norte - Dejémoslo como estaba
 8. Aiko el Grupo - Señales brutales

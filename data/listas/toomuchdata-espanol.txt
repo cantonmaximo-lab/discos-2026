@@ -3,6 +3,7 @@
 # region: Hip hop en español
 # url: https://www.instagram.com/reel/DgnJ1YFg0c1/
 # tipo: ranked
+# origen: AR
 # genero: rap
 1. Akapellah - La Cruz
 2. Siete9 - El tiempo no se detiene

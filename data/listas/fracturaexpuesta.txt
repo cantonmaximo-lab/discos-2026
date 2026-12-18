@@ -3,6 +3,7 @@
 # region: Tango
 # url: https://www.fracturaexpuesta.com.ar/gotan/50-nuevos-albumes-de-tango-que-definieron-2026/
 # tipo: unranked
+# origen: AR
 Tangorra - En trance
 Orquesta Escuela Emilio Balcarce - 25 años
 Pablo Jaurena - Fueyerías

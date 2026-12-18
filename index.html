@@ -44,6 +44,13 @@ a{color:inherit;text-decoration-color:var(--color-rule);text-underline-offset:.1
 main{padding-block:var(--space-xl) var(--space-2xl)}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-xs) var(--space-lg);padding-bottom:var(--space-md);border-bottom:var(--rule-hair) solid var(--color-ink)}
 .head h2{font-size:clamp(1.75rem,2vw + 1rem,2.5rem)}
+.filters{display:flex;flex-wrap:wrap;gap:var(--space-md) var(--space-xl);padding-top:var(--space-lg)}
+.fgroup{display:grid;gap:var(--space-xs)}
+.seg{display:flex;flex-wrap:wrap;border:var(--rule-hair) solid var(--color-ink);border-radius:2px;width:max-content;max-width:100%;background:var(--color-paper-hi)}
+.seg button{min-height:40px;padding:0 var(--space-md);border:0;border-left:var(--rule-hair) solid var(--color-rule);background:none;color:var(--color-ink);font:500 var(--text-sm)/1 var(--font-body);cursor:pointer}
+.seg button:first-child{border-left:0}
+.seg button:hover{background:var(--color-paper-2)}
+.seg button[aria-pressed=true]{background:var(--color-accent);color:var(--color-accent-ink)}
 .find{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-xs) var(--space-md);padding:var(--space-lg) 0 var(--space-md)}
 .find input{flex:1 1 280px;max-width:30rem;min-height:44px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:var(--radius-card);background:var(--color-paper-hi);color:var(--color-ink);font:400 var(--text-md)/1 var(--font-body)}
 .find input::placeholder{color:var(--color-muted)}
@@ -101,6 +108,7 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
   .row{grid-template-columns:2.25rem minmax(0,1fr) 5.5rem;grid-template-areas:"r t l" "r i b"}
   .rk{grid-area:r;align-self:start;padding-top:4px}.t{grid-area:t}.info{grid-area:i}.lvl{grid-area:l}.tog{grid-area:b;justify-self:end}
   .det{grid-column:1 / -1}
+  .fgroup{width:100%}.seg{width:100%;flex-wrap:nowrap}.seg button{flex:1 1 auto;padding:0 6px;font-size:var(--text-xs)}
   .det li{grid-template-columns:4rem minmax(0,1fr) 2.5rem}
   .proof{padding-right:0}  .figs{gap:var(--space-md)}.figs > div{padding:var(--space-sm) var(--space-md)}
 }
@@ -121,7 +129,17 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
   <div class="wrap">
     <div class="head">
       <h2>El ranking</h2>
-      <p class="sm">Empates: más listas, después más primeros puestos. <a href="#metodo">Cómo se suman los puntos</a></p>
+      <p class="sm">Los filtros vuelven a sumar los puntos con las listas elegidas. <a href="#metodo">Cómo se suman los puntos</a></p>
+    </div>
+    <div class="filters">
+      <div class="fgroup"><span class="lbl" id="fl1">Origen del disco</span>
+        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1">
+          <button type="button" data-v="todos" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button>
+        </div></div>
+      <div class="fgroup"><span class="lbl" id="fl2">Listas que cuentan</span>
+        <div class="seg" data-k="listas" role="group" aria-labelledby="fl2">
+          <button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button>
+        </div></div>
     </div>
     <div class="find">
       <label for="q" class="lbl">Buscar</label>
@@ -155,6 +173,10 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       <div>
         <h3>Desempates</h3>
         <p class="sm">Los puntos de cada lista se suman. Si dos discos empatan en puntos, va primero el que aparece en más listas; si siguen empatados, el que tiene más primeros puestos. Si todo es igual, comparten el puesto.</p>
+      </div>
+      <div>
+        <h3>Filtros</h3>
+        <p class="sm">"Origen del disco" muestra solo discos de artistas argentinos, o de toda Latinoamérica (Argentina incluida). España y los artistas latinos nacidos en Estados Unidos cuentan como resto del mundo. "Listas que cuentan" vuelve a armar el ranking sumando solo los puntos de medios argentinos o latinoamericanos. Con los dos filtros se puede ver, por ejemplo, el top de discos argentinos según la prensa argentina.</p>
       </div>
       <div>
         <h3>Criterios</h3>
@@ -194,34 +216,60 @@ footer{background:var(--color-ink);color:var(--color-paper-2);padding-block:var(
       [top ? top.puntos : 0, "puntos del primero"]
     ].map(([n, t]) => `<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
 
-    document.getElementById("rank").innerHTML = D.map((d, i) => {
-      const id = "d" + i;
-      const src = d.fuentes.map(s => {
-        const l = L[s.lista];
-        return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a class="medio" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="pts">+${esc(s.pts)}</span></li>`;
-      }).join("");
-      const hay = norm([d.disco, d.artista, d.genero, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
-      return `<li class="row${d.rank === 1 ? " first" : ""}" data-q="${esc(hay)}">
-        <span class="rk">${esc(d.rank)}</span>
-        <span class="t"><span class="album">${esc(d.disco)}</span><span class="artist">${esc(d.artista)}</span></span>
-        <span class="info">${d.genero ? `<span>${esc(d.genero)}</span>` : ""}${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
-        <span class="lvl"><b>${esc(d.puntos)}</b><span class="slot" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><small>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</small></span>
-        <button class="tog" type="button" aria-expanded="false" aria-controls="${id}">Ver listas</button>
-        <div class="det" id="${id}" hidden><ul>${src}</ul></div>
-      </li>`;
-    }).join("");
+    const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
+    const state = { disco: "todos", listas: "todas" };
+    const inScope = (o, v) => v === "todos" || v === "todas" || (v === "ar" ? o === "AR" : o === "AR" || o === "LA");
 
-    const rows = [...document.querySelectorAll("#rank > .row")], q = document.getElementById("q"), qn = document.getElementById("qn");
-    let empty = document.createElement("li"); empty.className = "empty"; empty.textContent = "Ningún disco coincide con la búsqueda."; empty.hidden = true;
-    document.getElementById("rank").append(empty);
-    const filter = () => {
-      const terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
+    function view() {
+      // recount each album with only the chosen lists, then keep the chosen origin, then rank
+      const rows = [];
+      for (const d of D) {
+        if (!inScope(d.origen, state.disco)) continue;
+        const f = d.fuentes.filter(s => inScope(L[s.lista].origen, state.listas));
+        if (!f.length) continue;
+        rows.push({ ...d, fuentes: f, puntos: f.reduce((t, s) => t + s.pts, 0), listas: f.length, primeros: f.filter(s => s.pos === 1).length });
+      }
+      rows.sort((x, y) => y.puntos - x.puntos || y.listas - x.listas || y.primeros - x.primeros || norm(x.artista).localeCompare(norm(y.artista)));
+      let r = 0;
+      rows.forEach((d, i) => { const p = rows[i - 1]; if (!p || p.puntos !== d.puntos || p.listas !== d.listas || p.primeros !== d.primeros) r = i + 1; d.rank = r; });
+      return rows;
+    }
+
+    function draw() {
+      const rows = view(), max = rows.length ? rows[0].puntos : 1;
+      rankEl.innerHTML = rows.map((d, i) => {
+        const id = "d" + i;
+        const src = d.fuentes.map(s => {
+          const l = L[s.lista];
+          return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a class="medio" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="pts">+${esc(s.pts)}</span></li>`;
+        }).join("");
+        const hay = norm([d.disco, d.artista, d.genero, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
+        return `<li class="row${d.rank === 1 ? " first" : ""}" data-q="${esc(hay)}">
+          <span class="rk">${esc(d.rank)}</span>
+          <span class="t"><span class="album">${esc(d.disco)}</span><span class="artist">${esc(d.artista)}</span></span>
+          <span class="info">${d.genero ? `<span>${esc(d.genero)}</span>` : ""}${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
+          <span class="lvl"><b>${esc(d.puntos)}</b><span class="slot" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><small>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</small></span>
+          <button class="tog" type="button" aria-expanded="false" aria-controls="${id}">Ver listas</button>
+          <div class="det" id="${id}" hidden><ul>${src}</ul></div>
+        </li>`;
+      }).join("") + `<li class="empty" hidden>Ningún disco coincide con la búsqueda.</li>`;
+      filter();
+    }
+
+    function filter() {
+      const rows = [...rankEl.querySelectorAll(".row")], terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
       let n = 0;
       for (const r of rows) { const ok = terms.every(t => r.dataset.q.includes(t)); r.classList.toggle("off", !ok); if (ok) n++; }
-      empty.hidden = n > 0;
-      qn.textContent = terms.length ? `${n} de ${rows.length} discos` : "";
-    };
+      rankEl.querySelector(".empty").hidden = n > 0;
+      qn.textContent = `${n} ${n === 1 ? "disco" : "discos"}`;
+    }
     q.addEventListener("input", filter);
+    document.querySelectorAll(".seg").forEach(g => g.addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      state[g.dataset.k] = b.dataset.v; draw();
+    }));
+    draw();
 
     document.getElementById("srcs").innerHTML = data.listas
       .slice().sort((a, b) => a.region.localeCompare(b.region) || a.medio.localeCompare(b.medio))

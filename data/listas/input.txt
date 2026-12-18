@@ -3,6 +3,7 @@
 # region: Argentina
 # url: https://input.ink/musica/mejores-discos-argentinos-2026/
 # tipo: unranked
+# origen: AR
 CA7RIEL & Paco Amoroso - Free Spirits
 Dillom - La nueva violencia
 Trueno - Turr4zo

@@ -3,6 +3,7 @@
 # region: España
 # url: https://muzikalia.com/los-mejores-discos-nacionales-de-2026/
 # tipo: ranked
+# origen: X
 1. Marina Herlop - Dja Dja || Autoeditado
 2. Hidrogenesse - Variaciones Pombo || Austrohúngaro
 3. Triángulo de Amor Bizarro - Mi Catedral || Sonido Muchacho

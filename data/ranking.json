@@ -8,6 +8,7 @@
    "region": "Latinoamérica",
    "url": "https://www.billboard.com/lists/mejores-albumes-musica-latina-2026-clasificados/",
    "tipo": "ranked",
+   "origen": "X",
    "n": 26
   },
   {
@@ -17,6 +18,7 @@
    "region": "Chile",
    "url": "https://citylab.link/esenciales/mejores-discos",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 26
   },
   {
@@ -26,6 +28,7 @@
    "region": "Latinoamérica",
    "url": "https://consequence.net/list/best-latin-albums-of-2026/",
    "tipo": "unranked",
+   "origen": "X",
    "n": 10
   },
   {
@@ -35,6 +38,7 @@
    "region": "General",
    "url": "https://dantesabatto.substack.com/p/los-mejores-discos-de-2026",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 30
   },
   {
@@ -44,6 +48,7 @@
    "region": "Colombia",
    "url": "https://youtu.be/rCO0iXUee8c",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 25
   },
   {
@@ -53,6 +58,7 @@
    "region": "España",
    "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
    "tipo": "ranked",
+   "origen": "X",
    "n": 10
   },
   {
@@ -62,6 +68,7 @@
    "region": "Latinoamérica",
    "url": "https://elritmodemisacontecimientos.blogspot.com/2026/12/mis-mejores-discos-latinoamericanos-de.html",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 15
   },
   {
@@ -71,6 +78,7 @@
    "region": "Argentina",
    "url": "https://estacionk2.com/nota/185119/elegimos-los-10-discos-nacionales-del-2026/",
    "tipo": "unranked",
+   "origen": "AR",
    "n": 10
   },
   {
@@ -80,6 +88,7 @@
    "region": "General",
    "url": "https://florviva.substack.com/p/mis-50-discos-del-2026",
    "tipo": "unranked",
+   "origen": "AR",
    "n": 51
   },
   {
@@ -89,6 +98,7 @@
    "region": "Tango",
    "url": "https://www.fracturaexpuesta.com.ar/gotan/50-nuevos-albumes-de-tango-que-definieron-2026/",
    "tipo": "unranked",
+   "origen": "AR",
    "n": 50
   },
   {
@@ -98,6 +108,7 @@
    "region": "Argentina",
    "url": "https://indieclubargentina.com/los-20-discos-del-2026/",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 20
   },
   {
@@ -107,6 +118,7 @@
    "region": "General",
    "url": "https://indiehoy.com/listas/los-50-mejores-discos-de-2026/",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 50
   },
   {
@@ -116,6 +128,7 @@
    "region": "Argentina",
    "url": "https://input.ink/musica/mejores-discos-argentinos-2026/",
    "tipo": "unranked",
+   "origen": "AR",
    "n": 36
   },
   {
@@ -125,6 +138,7 @@
    "region": "Argentina",
    "url": "https://www.instagram.com/p/DgnOEflpYld/",
    "tipo": "unranked",
+   "origen": "AR",
    "n": 81
   },
   {
@@ -134,6 +148,7 @@
    "region": "Brasil",
    "url": "https://youtu.be/6PBvOFmYnXg",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 1
   },
   {
@@ -143,6 +158,7 @@
    "region": "Hip hop en español",
    "url": "https://youtu.be/HxExb-mwmo0",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 11
   },
   {
@@ -152,6 +168,7 @@
    "region": "Latinoamérica",
    "url": "https://www.latimes.com/delos/story/2026-12-15/10-best-latin-music-albums-2026-karol-g-julieta-venegas-diles-que-no-me-maten-trueno",
    "tipo": "ranked",
+   "origen": "X",
    "n": 10
   },
   {
@@ -161,6 +178,7 @@
    "region": "Chile",
    "url": "https://www.instagram.com/reel/DhEUsuugVNL/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 5
   },
   {
@@ -170,6 +188,7 @@
    "region": "En español",
    "url": "https://www.mehaceruido.com/2026/12/los-35-mejores-discos-en-espanol-2026-segun-mhr/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 35
   },
   {
@@ -179,6 +198,7 @@
    "region": "Brasil",
    "url": "https://minutoindie.com/50-melhores-discos-br-lancados-em-2026/",
    "tipo": "unranked",
+   "origen": "LA",
    "n": 50
   },
   {
@@ -188,6 +208,7 @@
    "region": "Brasil",
    "url": "https://musicainstantanea.com.br/os-50-melhores-discos-brasileiros-de-2026/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 50
   },
   {
@@ -197,6 +218,7 @@
    "region": "España",
    "url": "https://muzikalia.com/los-mejores-discos-nacionales-de-2026/",
    "tipo": "ranked",
+   "origen": "X",
    "n": 50
   },
   {
@@ -206,6 +228,7 @@
    "region": "Chile",
    "url": "https://www.instagram.com/p/DgtYbltkVpK/",
    "tipo": "unranked",
+   "origen": "LA",
    "n": 18
   },
   {
@@ -215,6 +238,7 @@
    "region": "Perú",
    "url": "https://www.instagram.com/p/Dg-NJupAVh0/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 5
   },
   {
@@ -224,6 +248,7 @@
    "region": "Brasil",
    "url": "https://pelacritica.com.br/melhores-de-2026",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 45
   },
   {
@@ -233,6 +258,7 @@
    "region": "Iberoamérica",
    "url": "https://revistaposdata.com/20-discos-de-iberoamerica-para-recordar-en-el-2026/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 20
   },
   {
@@ -242,6 +268,7 @@
    "region": "Hip hop en español",
    "url": "https://elenemigo.substack.com/p/rap-sin-cuenta-2026",
    "tipo": "unranked",
+   "origen": "LA",
    "n": 46
   },
   {
@@ -251,6 +278,7 @@
    "region": "Iberoamérica",
    "url": "https://es.rollingstone.com/50-grandes-albumes-de-2026/",
    "tipo": "ranked",
+   "origen": "LA",
    "n": 50
   },
   {
@@ -260,6 +288,7 @@
    "region": "Latinoamérica",
    "url": "https://www.rollingstone.com/music/music-latin-lists/best-latin-albums-of-2026-1235669137/",
    "tipo": "ranked",
+   "origen": "X",
    "n": 50
   },
   {
@@ -269,6 +298,7 @@
    "region": "Chile",
    "url": "https://www.instagram.com/p/DhEGL7tGkhC/",
    "tipo": "unranked",
+   "origen": "LA",
    "n": 63
   },
   {
@@ -278,6 +308,7 @@
    "region": "Hip hop en español",
    "url": "https://www.instagram.com/reel/DgnJ1YFg0c1/",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 10
   },
   {
@@ -287,6 +318,7 @@
    "region": "General",
    "url": "https://www.instagram.com/reel/Dg59OBmz7uD/",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 10
   },
   {
@@ -296,6 +328,7 @@
    "region": "Iberoamérica",
    "url": "https://visionesincomunicadas.substack.com/p/discos-favoritos-de-2026-iberoamericanos",
    "tipo": "ranked",
+   "origen": "AR",
    "n": 25
   },
   {
@@ -305,6 +338,7 @@
    "region": "General",
    "url": "https://zachary-jones.com/zambombazo/mejores-discos-2026/",
    "tipo": "unranked",
+   "origen": "X",
    "n": 100
   }
  ],
@@ -361,6 +395,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 30,
    "listas": 9,
    "primeros": 1,
@@ -398,6 +433,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 28,
    "listas": 5,
    "primeros": 2,
@@ -460,6 +496,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 27,
    "listas": 10,
    "primeros": 1,
@@ -512,6 +549,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 27,
    "listas": 8,
    "primeros": 1,
@@ -550,6 +588,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 27,
    "listas": 5,
    "primeros": 2,
@@ -597,6 +636,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 25,
    "listas": 7,
    "primeros": 1,
@@ -649,6 +689,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 24,
    "listas": 8,
    "primeros": 1,
@@ -686,6 +727,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 24,
    "listas": 5,
    "primeros": 1,
@@ -738,6 +780,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 23,
    "listas": 8,
    "primeros": 0,
@@ -785,6 +828,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 20,
    "listas": 7,
    "primeros": 1,
@@ -832,6 +876,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 18,
    "listas": 7,
    "primeros": 1,
@@ -869,6 +914,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 18,
    "listas": 5,
    "primeros": 1,
@@ -901,6 +947,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 17,
    "listas": 4,
    "primeros": 1,
@@ -933,6 +980,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 17,
    "listas": 4,
    "primeros": 1,
@@ -960,6 +1008,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 16,
    "listas": 3,
    "primeros": 1,
@@ -992,6 +1041,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 15,
    "listas": 4,
    "primeros": 1,
@@ -1014,6 +1064,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 15,
    "listas": 2,
    "primeros": 1,
@@ -1036,6 +1087,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 15,
    "listas": 2,
    "primeros": 1,
@@ -1058,6 +1110,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 15,
    "listas": 2,
    "primeros": 1,
@@ -1111,6 +1164,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 14,
    "listas": 8,
    "primeros": 0,
@@ -1163,6 +1217,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 14,
    "listas": 8,
    "primeros": 0,
@@ -1211,6 +1266,7 @@
      "mencion": true
     }
    ],
+   "origen": "AR",
    "puntos": 14,
    "listas": 7,
    "primeros": 0,
@@ -1253,6 +1309,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 14,
    "listas": 6,
    "primeros": 0,
@@ -1295,6 +1352,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 13,
    "listas": 6,
    "primeros": 0,
@@ -1332,6 +1390,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 13,
    "listas": 5,
    "primeros": 0,
@@ -1364,6 +1423,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 12,
    "listas": 4,
    "primeros": 0,
@@ -1396,6 +1456,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 12,
    "listas": 4,
    "primeros": 0,
@@ -1423,6 +1484,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 12,
    "listas": 3,
    "primeros": 1,
@@ -1445,6 +1507,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 12,
    "listas": 2,
    "primeros": 1,
@@ -1472,6 +1535,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 11,
    "listas": 3,
    "primeros": 0,
@@ -1499,6 +1563,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 11,
    "listas": 3,
    "primeros": 0,
@@ -1526,6 +1591,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 11,
    "listas": 3,
    "primeros": 0,
@@ -1548,6 +1614,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 11,
    "listas": 2,
    "primeros": 1,
@@ -1570,6 +1637,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 11,
    "listas": 2,
    "primeros": 1,
@@ -1607,6 +1675,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 10,
    "listas": 5,
    "primeros": 0,
@@ -1624,6 +1693,7 @@
      "pts": 10
     }
    ],
+   "origen": "LA",
    "puntos": 10,
    "listas": 1,
    "primeros": 1,
@@ -1641,6 +1711,7 @@
      "pts": 10
     }
    ],
+   "origen": "LA",
    "puntos": 10,
    "listas": 1,
    "primeros": 1,
@@ -1658,6 +1729,7 @@
      "pts": 10
     }
    ],
+   "origen": "LA",
    "puntos": 10,
    "listas": 1,
    "primeros": 1,
@@ -1695,6 +1767,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 9,
    "listas": 5,
    "primeros": 0,
@@ -1732,6 +1805,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 9,
    "listas": 5,
    "primeros": 0,
@@ -1769,6 +1843,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 9,
    "listas": 5,
    "primeros": 0,
@@ -1796,6 +1871,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 9,
    "listas": 3,
    "primeros": 0,
@@ -1838,6 +1914,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 8,
    "listas": 6,
    "primeros": 0,
@@ -1880,6 +1957,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 8,
    "listas": 6,
    "primeros": 0,
@@ -1912,6 +1990,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 8,
    "listas": 4,
    "primeros": 0,
@@ -1944,6 +2023,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 8,
    "listas": 4,
    "primeros": 0,
@@ -1971,6 +2051,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 8,
    "listas": 3,
    "primeros": 0,
@@ -1998,6 +2079,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 8,
    "listas": 3,
    "primeros": 0,
@@ -2030,6 +2112,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 4,
    "primeros": 0,
@@ -2062,6 +2145,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 4,
    "primeros": 0,
@@ -2089,6 +2173,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2116,6 +2201,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2143,6 +2229,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2171,6 +2258,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2198,6 +2286,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2225,6 +2314,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2252,6 +2342,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 3,
    "primeros": 0,
@@ -2274,6 +2365,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 7,
    "listas": 2,
    "primeros": 0,
@@ -2296,6 +2388,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 7,
    "listas": 2,
    "primeros": 0,
@@ -2318,6 +2411,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 7,
    "listas": 2,
    "primeros": 0,
@@ -2355,6 +2449,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 5,
    "primeros": 0,
@@ -2387,6 +2482,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 4,
    "primeros": 0,
@@ -2414,6 +2510,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 3,
    "primeros": 0,
@@ -2436,6 +2533,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2458,6 +2556,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2480,6 +2579,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2502,6 +2602,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2524,6 +2625,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2546,6 +2648,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2568,6 +2671,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2591,6 +2695,7 @@
      "mencion": true
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2613,6 +2718,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2635,6 +2741,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2657,6 +2764,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2679,6 +2787,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2701,6 +2810,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2724,6 +2834,7 @@
      "mencion": true
     }
    ],
+   "origen": "X",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2746,6 +2857,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -2778,6 +2890,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 4,
    "primeros": 0,
@@ -2810,6 +2923,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 4,
    "primeros": 0,
@@ -2843,6 +2957,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 4,
    "primeros": 0,
@@ -2870,6 +2985,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 3,
    "primeros": 0,
@@ -2897,6 +3013,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 3,
    "primeros": 0,
@@ -2914,6 +3031,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -2931,6 +3049,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -2948,6 +3067,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -2965,6 +3085,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -2982,6 +3103,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -2999,6 +3121,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3016,6 +3139,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3033,6 +3157,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3050,6 +3175,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3067,6 +3193,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3084,6 +3211,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3101,6 +3229,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3118,6 +3247,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3135,6 +3265,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3152,6 +3283,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3169,6 +3301,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3186,6 +3319,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3203,6 +3337,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3220,6 +3355,7 @@
      "pts": 5
     }
    ],
+   "origen": "AR",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3237,6 +3373,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3254,6 +3391,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3271,6 +3409,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3288,6 +3427,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3305,6 +3445,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3322,6 +3463,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3339,6 +3481,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3356,6 +3499,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3373,6 +3517,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3390,6 +3535,7 @@
      "pts": 5
     }
    ],
+   "origen": "LA",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3407,6 +3553,7 @@
      "pts": 5
     }
    ],
+   "origen": "X",
    "puntos": 5,
    "listas": 1,
    "primeros": 0,
@@ -3439,6 +3586,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 4,
    "primeros": 0,
@@ -3471,6 +3619,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 4,
    "primeros": 0,
@@ -3503,6 +3652,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 4,
    "primeros": 0,
@@ -3530,6 +3680,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3557,6 +3708,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3584,6 +3736,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3611,6 +3764,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3638,6 +3792,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3665,6 +3820,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3692,6 +3848,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3719,6 +3876,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3746,6 +3904,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3773,6 +3932,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 3,
    "primeros": 0,
@@ -3795,6 +3955,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 4,
    "listas": 2,
    "primeros": 0,
@@ -3817,6 +3978,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 4,
    "listas": 2,
    "primeros": 0,
@@ -3839,6 +4001,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 4,
    "listas": 2,
    "primeros": 0,
@@ -3866,6 +4029,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -3893,6 +4057,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -3920,6 +4085,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -3947,6 +4113,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -3974,6 +4141,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4001,6 +4169,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4028,6 +4197,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4055,6 +4225,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4082,6 +4253,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4109,6 +4281,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4136,6 +4309,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4163,6 +4337,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4190,6 +4365,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4217,6 +4393,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4244,6 +4421,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4271,6 +4449,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4298,6 +4477,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4325,6 +4505,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4352,6 +4533,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4379,6 +4561,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4406,6 +4589,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4433,6 +4617,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 3,
    "primeros": 0,
@@ -4455,6 +4640,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4477,6 +4663,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4499,6 +4686,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4521,6 +4709,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4543,6 +4732,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4565,6 +4755,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4587,6 +4778,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4610,6 +4802,7 @@
      "mencion": true
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4632,6 +4825,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4654,6 +4848,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4676,6 +4871,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4698,6 +4894,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4720,6 +4917,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4742,6 +4940,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 2,
    "primeros": 0,
@@ -4759,6 +4958,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4776,6 +4976,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4793,6 +4994,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4810,6 +5012,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4827,6 +5030,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4844,6 +5048,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4861,6 +5066,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4878,6 +5084,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4895,6 +5102,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4912,6 +5120,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4929,6 +5138,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4946,6 +5156,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4963,6 +5174,7 @@
      "pts": 3
     }
    ],
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4980,6 +5192,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -4997,6 +5210,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -5014,6 +5228,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -5031,6 +5246,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -5048,6 +5264,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -5065,6 +5282,7 @@
      "pts": 3
     }
    ],
+   "origen": "LA",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -5087,6 +5305,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5109,6 +5328,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5131,6 +5351,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5153,6 +5374,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5176,6 +5398,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5198,6 +5421,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5220,6 +5444,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5242,6 +5467,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5264,6 +5490,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5286,6 +5513,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5308,6 +5536,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5330,6 +5559,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5352,6 +5582,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5374,6 +5605,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5396,6 +5628,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5418,6 +5651,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5440,6 +5674,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5462,6 +5697,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5484,6 +5720,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5506,6 +5743,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5528,6 +5766,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5550,6 +5789,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5572,6 +5812,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5594,6 +5835,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5616,6 +5858,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5638,6 +5881,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5660,6 +5904,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5682,6 +5927,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5704,6 +5950,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5726,6 +5973,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5748,6 +5996,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5771,6 +6020,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5793,6 +6043,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5816,6 +6067,7 @@
      "mencion": true
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5838,6 +6090,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5860,6 +6113,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5882,6 +6136,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5904,6 +6159,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5926,6 +6182,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5948,6 +6205,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5970,6 +6228,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -5992,6 +6251,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6014,6 +6274,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6036,6 +6297,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6058,6 +6320,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6080,6 +6343,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6102,6 +6366,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6124,6 +6389,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6146,6 +6412,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6168,6 +6435,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6190,6 +6458,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6212,6 +6481,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6234,6 +6504,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 2,
    "primeros": 0,
@@ -6251,6 +6522,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6268,6 +6540,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6285,6 +6558,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6302,6 +6576,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6319,6 +6594,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6336,6 +6612,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6353,6 +6630,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6370,6 +6648,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6387,6 +6666,7 @@
      "pts": 2
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6404,6 +6684,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6421,6 +6702,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6438,6 +6720,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6455,6 +6738,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6472,6 +6756,7 @@
      "pts": 2
     }
    ],
+   "origen": "AR",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6489,6 +6774,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6506,6 +6792,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6523,6 +6810,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6540,6 +6828,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6557,6 +6846,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6574,6 +6864,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6591,6 +6882,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6608,6 +6900,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6625,6 +6918,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6642,6 +6936,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6659,6 +6954,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6676,6 +6972,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6693,6 +6990,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6710,6 +7008,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6727,6 +7026,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6744,6 +7044,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6761,6 +7062,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6778,6 +7080,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6795,6 +7098,7 @@
      "pts": 2
     }
    ],
+   "origen": "LA",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6812,6 +7116,7 @@
      "pts": 2
     }
    ],
+   "origen": "X",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
@@ -6829,6 +7134,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6847,6 +7153,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6864,6 +7171,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6881,6 +7189,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6898,6 +7207,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6915,6 +7225,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6932,6 +7243,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6949,6 +7261,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6966,6 +7279,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -6983,6 +7297,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7000,6 +7315,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7017,6 +7333,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7034,6 +7351,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7051,6 +7369,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7068,6 +7387,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7085,6 +7405,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7102,6 +7423,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7119,6 +7441,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7136,6 +7459,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7153,6 +7477,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7170,6 +7495,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7187,6 +7513,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7204,6 +7531,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7221,6 +7549,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7238,6 +7567,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7255,6 +7585,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7272,6 +7603,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7289,6 +7621,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7306,6 +7639,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7323,6 +7657,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7340,6 +7675,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7357,6 +7693,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7374,6 +7711,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7391,6 +7729,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7408,6 +7747,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7425,6 +7765,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7442,6 +7783,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7459,6 +7801,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7476,6 +7819,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7494,6 +7838,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7512,6 +7857,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7529,6 +7875,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7546,6 +7893,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7563,6 +7911,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7580,6 +7929,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7597,6 +7947,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7614,6 +7965,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7631,6 +7983,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7648,6 +8001,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7665,6 +8019,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7682,6 +8037,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7699,6 +8055,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7716,6 +8073,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7733,6 +8091,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7750,6 +8109,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7767,6 +8127,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7784,6 +8145,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7801,6 +8163,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7818,6 +8181,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7835,6 +8199,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7852,6 +8217,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7869,6 +8235,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7886,6 +8253,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7903,6 +8271,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7920,6 +8289,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7937,6 +8307,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7954,6 +8325,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7971,6 +8343,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -7988,6 +8361,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8005,6 +8379,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8022,6 +8397,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8039,6 +8415,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8056,6 +8433,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8073,6 +8451,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8090,6 +8469,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8107,6 +8487,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8124,6 +8505,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8141,6 +8523,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8158,6 +8541,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8175,6 +8559,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8192,6 +8577,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8209,6 +8595,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8226,6 +8613,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8243,6 +8631,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8260,6 +8649,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8277,6 +8667,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8294,6 +8685,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8311,6 +8703,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8328,6 +8721,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8345,6 +8739,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8362,6 +8757,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8380,6 +8776,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8398,6 +8795,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8415,6 +8813,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8432,6 +8831,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8449,6 +8849,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8466,6 +8867,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8483,6 +8885,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8500,6 +8903,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8517,6 +8921,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8534,6 +8939,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8551,6 +8957,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8568,6 +8975,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8586,6 +8994,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8604,6 +9013,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8622,6 +9032,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8639,6 +9050,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8656,6 +9068,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8673,6 +9086,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8690,6 +9104,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8707,6 +9122,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8724,6 +9140,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8741,6 +9158,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8758,6 +9176,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8775,6 +9194,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8792,6 +9212,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8809,6 +9230,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8826,6 +9248,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8843,6 +9266,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8860,6 +9284,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8877,6 +9302,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8894,6 +9320,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8911,6 +9338,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8928,6 +9356,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8945,6 +9374,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8962,6 +9392,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8979,6 +9410,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -8996,6 +9428,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9013,6 +9446,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9030,6 +9464,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9047,6 +9482,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9064,6 +9500,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9081,6 +9518,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9099,6 +9537,7 @@
      "mencion": true
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9116,6 +9555,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9133,6 +9573,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9150,6 +9591,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9167,6 +9609,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9184,6 +9627,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9201,6 +9645,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9218,6 +9663,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9235,6 +9681,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9252,6 +9699,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9269,6 +9717,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9286,6 +9735,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9303,6 +9753,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9320,6 +9771,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9337,6 +9789,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9354,6 +9807,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9371,6 +9825,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9388,6 +9843,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9405,6 +9861,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9422,6 +9879,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9439,6 +9897,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9456,6 +9915,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9473,6 +9933,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9490,6 +9951,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9507,6 +9969,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9524,6 +9987,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9541,6 +10005,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9558,6 +10023,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9575,6 +10041,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9592,6 +10059,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9609,6 +10077,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9626,6 +10095,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9644,6 +10114,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9661,6 +10132,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9678,6 +10150,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9695,6 +10168,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9712,6 +10186,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9729,6 +10204,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9746,6 +10222,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9763,6 +10240,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9780,6 +10258,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9797,6 +10276,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9814,6 +10294,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9831,6 +10312,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9848,6 +10330,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9865,6 +10348,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9882,6 +10366,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9899,6 +10384,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9916,6 +10402,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9933,6 +10420,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9950,6 +10438,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9968,6 +10457,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -9985,6 +10475,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10002,6 +10493,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10020,6 +10512,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10037,6 +10530,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10054,6 +10548,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10071,6 +10566,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10088,6 +10584,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10105,6 +10602,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10122,6 +10620,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10139,6 +10638,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10156,6 +10656,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10173,6 +10674,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10190,6 +10692,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10207,6 +10710,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10224,6 +10728,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10241,6 +10746,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10258,6 +10764,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10275,6 +10782,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10292,6 +10800,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10309,6 +10818,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10326,6 +10836,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10343,6 +10854,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10360,6 +10872,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10377,6 +10890,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10394,6 +10908,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10411,6 +10926,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10428,6 +10944,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10445,6 +10962,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10462,6 +10980,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10479,6 +10998,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10496,6 +11016,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10513,6 +11034,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10530,6 +11052,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10547,6 +11070,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10564,6 +11088,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10581,6 +11106,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10598,6 +11124,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10615,6 +11142,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10632,6 +11160,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10649,6 +11178,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10666,6 +11196,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10683,6 +11214,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10700,6 +11232,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10717,6 +11250,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10734,6 +11268,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10751,6 +11286,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10768,6 +11304,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10785,6 +11322,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10802,6 +11340,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10819,6 +11358,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10836,6 +11376,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10853,6 +11394,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10870,6 +11412,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10887,6 +11430,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10904,6 +11448,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10921,6 +11466,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10938,6 +11484,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10955,6 +11502,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10972,6 +11520,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -10989,6 +11538,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11006,6 +11556,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11023,6 +11574,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11040,6 +11592,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11057,6 +11610,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11074,6 +11628,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11091,6 +11646,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11108,6 +11664,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11125,6 +11682,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11142,6 +11700,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11160,6 +11719,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11177,6 +11737,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11194,6 +11755,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11211,6 +11773,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11228,6 +11791,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11245,6 +11809,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11262,6 +11827,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11279,6 +11845,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11296,6 +11863,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11313,6 +11881,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11330,6 +11899,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11347,6 +11917,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11364,6 +11935,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11381,6 +11953,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11398,6 +11971,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11415,6 +11989,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11432,6 +12007,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11449,6 +12025,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11466,6 +12043,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11483,6 +12061,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11500,6 +12079,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11517,6 +12097,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11534,6 +12115,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11551,6 +12133,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11569,6 +12152,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11586,6 +12170,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11603,6 +12188,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11620,6 +12206,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11637,6 +12224,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11654,6 +12242,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11671,6 +12260,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11688,6 +12278,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11705,6 +12296,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11722,6 +12314,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11739,6 +12332,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11756,6 +12350,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11773,6 +12368,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11790,6 +12386,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11807,6 +12404,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11824,6 +12422,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11841,6 +12440,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11858,6 +12458,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11875,6 +12476,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11892,6 +12494,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11909,6 +12512,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11926,6 +12530,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11943,6 +12548,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11960,6 +12566,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11977,6 +12584,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -11994,6 +12602,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12011,6 +12620,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12028,6 +12638,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12045,6 +12656,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12062,6 +12674,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12079,6 +12692,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12096,6 +12710,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12113,6 +12728,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12130,6 +12746,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12147,6 +12764,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12164,6 +12782,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12181,6 +12800,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12198,6 +12818,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12215,6 +12836,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12232,6 +12854,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12249,6 +12872,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12266,6 +12890,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12283,6 +12908,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12300,6 +12926,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12317,6 +12944,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12334,6 +12962,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12351,6 +12980,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12368,6 +12998,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12385,6 +13016,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12402,6 +13034,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12419,6 +13052,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12436,6 +13070,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12453,6 +13088,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12470,6 +13106,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12487,6 +13124,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12504,6 +13142,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12521,6 +13160,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12538,6 +13178,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12555,6 +13196,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12572,6 +13214,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12589,6 +13232,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12606,6 +13250,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12623,6 +13268,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12640,6 +13286,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12657,6 +13304,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12674,6 +13322,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12691,6 +13340,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12708,6 +13358,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12725,6 +13376,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12742,6 +13394,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12759,6 +13412,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12776,6 +13430,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12793,6 +13448,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12810,6 +13466,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12827,6 +13484,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12844,6 +13502,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12861,6 +13520,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12878,6 +13538,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12895,6 +13556,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12912,6 +13574,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12929,6 +13592,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12946,6 +13610,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12963,6 +13628,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12981,6 +13647,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -12998,6 +13665,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13015,6 +13683,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13032,6 +13701,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13049,6 +13719,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13066,6 +13737,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13083,6 +13755,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13100,6 +13773,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13117,6 +13791,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13134,6 +13809,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13151,6 +13827,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13168,6 +13845,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13185,6 +13863,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13202,6 +13881,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13219,6 +13899,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13236,6 +13917,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13253,6 +13935,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13270,6 +13953,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13287,6 +13971,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13304,6 +13989,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13321,6 +14007,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13338,6 +14025,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13355,6 +14043,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13372,6 +14061,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13390,6 +14080,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13407,6 +14098,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13424,6 +14116,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13441,6 +14134,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13458,6 +14152,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13475,6 +14170,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13492,6 +14188,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13509,6 +14206,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13526,6 +14224,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13543,6 +14242,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13561,6 +14261,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13578,6 +14279,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13595,6 +14297,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13612,6 +14315,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13629,6 +14333,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13646,6 +14351,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13663,6 +14369,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13680,6 +14387,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13698,6 +14406,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13715,6 +14424,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13732,6 +14442,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13749,6 +14460,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13766,6 +14478,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13783,6 +14496,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13800,6 +14514,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13817,6 +14532,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13834,6 +14550,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13851,6 +14568,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13868,6 +14586,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13885,6 +14604,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13902,6 +14622,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13919,6 +14640,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13936,6 +14658,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13953,6 +14676,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13970,6 +14694,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -13987,6 +14712,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14005,6 +14731,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14022,6 +14749,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14039,6 +14767,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14056,6 +14785,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14073,6 +14803,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14090,6 +14821,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14107,6 +14839,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14124,6 +14857,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14141,6 +14875,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14158,6 +14893,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14175,6 +14911,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14192,6 +14929,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14209,6 +14947,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14226,6 +14965,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14244,6 +14984,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14261,6 +15002,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14278,6 +15020,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14295,6 +15038,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14312,6 +15056,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14329,6 +15074,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14346,6 +15092,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14363,6 +15110,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14380,6 +15128,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14397,6 +15146,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14414,6 +15164,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14431,6 +15182,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14448,6 +15200,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14465,6 +15218,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14482,6 +15236,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14499,6 +15254,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14516,6 +15272,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14533,6 +15290,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14550,6 +15308,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14567,6 +15326,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14584,6 +15344,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14601,6 +15362,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14618,6 +15380,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14635,6 +15398,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14652,6 +15416,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14669,6 +15434,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14687,6 +15453,7 @@
      "mencion": true
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14704,6 +15471,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14721,6 +15489,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14738,6 +15507,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14755,6 +15525,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14772,6 +15543,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14789,6 +15561,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14806,6 +15579,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14823,6 +15597,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14840,6 +15615,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14857,6 +15633,7 @@
      "pts": 1
     }
    ],
+   "origen": "X",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14874,6 +15651,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14891,6 +15669,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14908,6 +15687,7 @@
      "pts": 1
     }
    ],
+   "origen": "LA",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,
@@ -14925,6 +15705,7 @@
      "pts": 1
     }
    ],
+   "origen": "AR",
    "puntos": 1,
    "listas": 1,
    "primeros": 0,

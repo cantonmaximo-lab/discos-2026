@@ -3,6 +3,7 @@
 # region: Argentina
 # url: https://indieclubargentina.com/los-20-discos-del-2026/
 # tipo: ranked
+# origen: AR
 20. Mujer Cebra - Inhibidor
 19. Marina Fages - Atalaya avalancha
 18. Pizza - Así es como se hace

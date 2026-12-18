@@ -3,6 +3,7 @@
 # region: Iberoamérica
 # url: https://visionesincomunicadas.substack.com/p/discos-favoritos-de-2026-iberoamericanos
 # tipo: ranked
+# origen: AR
 25. DJ URUTAU - Ornitofagia
 24. mono guitarra - Canciones que no cuestan nada
 23. Feli Colina - LA OTRA MEJILLA

@@ -3,6 +3,7 @@
 # region: Latinoamérica
 # url: https://elritmodemisacontecimientos.blogspot.com/2026/12/mis-mejores-discos-latinoamericanos-de.html
 # tipo: ranked
+# origen: LA
 1. Teodioteodio - Echaremos el cielo abajo a patadas
 2. Diles Que No Me Maten - Escrito en agua
 3. Hesse Kassel - Morir saltando

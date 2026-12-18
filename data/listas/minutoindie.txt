@@ -3,6 +3,7 @@
 # region: Brasil
 # url: https://minutoindie.com/50-melhores-discos-br-lancados-em-2026/
 # tipo: unranked
+# origen: LA
 # nota: el 1° está destacado como disco del año; del 2 al 50 están en orden alfabético, así que cuentan como lista sin orden
 1. Antropoceno - No Ritmo da Terra
 ARPAK e Vici - TODO DURO VS HOLYFIELD

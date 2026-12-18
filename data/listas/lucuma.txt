@@ -3,6 +3,7 @@
 # region: Chile
 # url: https://www.instagram.com/reel/DhEUsuugVNL/
 # tipo: ranked
+# origen: LA
 1. Sly Hop - Sweg Hop
 2. Congelador - Distancia
 3. $lum - Relatos

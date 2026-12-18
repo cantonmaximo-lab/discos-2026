@@ -108,7 +108,7 @@ def main():
         tipo = head.get("tipo", "ranked")
         genero_lista = head.get("genero", "")
         lista = {"id": f.stem, "medio": head.get("medio", f.stem), "titulo": head.get("titulo", ""),
-                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "n": sum(1 for it in items if not it[-1])}
+                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "origen": head.get("origen", ""), "n": sum(1 for it in items if not it[-1])}
         listas.append(lista)
         for pos, artist, album, sello, es_mencion in items:
             k = key(artist, album)
@@ -129,8 +129,17 @@ def main():
             fuente = {"lista": lista["id"], "pos": pos, "pts": pts}
             if es_mencion or (tipo == "ranked" and not pos): fuente["mencion"] = True
             d["fuentes"].append(fuente)
+    origen = {}
+    of = DATA / "origen.txt"
+    if of.exists():
+        for line in of.read_text(encoding="utf-8").splitlines():
+            if "||" in line and not line.startswith("#"):
+                a, _, o = line.partition("||"); origen[norm(a.strip())] = o.strip()
+    sin_origen = []
     for k, d in discos.items():
         d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
+        d["origen"] = origen.get(norm(d["artista"]), "")
+        if not d["origen"]: sin_origen.append(d["artista"])
         if k in gfuente: d["genero"] = gfuente[k]
         if k in meta:
             d["genero"] = meta[k]["genero"] or d["genero"]
@@ -146,6 +155,7 @@ def main():
         if not prev or (prev["puntos"], prev["listas"], prev["primeros"]) != (d["puntos"], d["listas"], d["primeros"]):
             rank = i + 1
         d["rank"] = rank
+    if sin_origen: print("Sin origen en data/origen.txt:", "; ".join(sorted(set(sin_origen))))
     import datetime
     out = {"actualizado": datetime.date.today().strftime("%d/%m/%Y"), "listas": listas, "discos": ranking}
     (DATA / "ranking.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

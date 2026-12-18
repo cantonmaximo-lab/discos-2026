@@ -3,6 +3,7 @@
 # region: General
 # url: https://www.instagram.com/reel/Dg59OBmz7uD/
 # tipo: ranked
+# origen: AR
 1. Jorge Drexler - Taracá
 2. Sly Hop - Sweg Hop
 3. Wyatt Waddell - The Understudy

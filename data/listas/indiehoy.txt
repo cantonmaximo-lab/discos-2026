@@ -3,6 +3,7 @@
 # region: General
 # url: https://indiehoy.com/listas/los-50-mejores-discos-de-2026/
 # tipo: ranked
+# origen: AR
 50. AgusFortnite2008 & Stiffy - Perdiendo rasgos adolescentes || Dale Play Records
 49. Losa Radiante - Las piezas de mi dispositivo infinito || Anomalía Ediciones
 48. Víctimas de Vértigo - Sueño eterno || G Music

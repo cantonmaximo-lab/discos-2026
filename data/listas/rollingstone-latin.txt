@@ -3,6 +3,7 @@
 # region: Latinoamérica
 # url: https://www.rollingstone.com/music/music-latin-lists/best-latin-albums-of-2026-1235669137/
 # tipo: ranked
+# origen: X
 50. Little Boogie & Stereo - El que compró perdió
 49. Quevedo - El Baifo
 48. Inundaremos - Tanquemante
