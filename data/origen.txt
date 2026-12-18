@@ -97,7 +97,7 @@ CA7RIEL & Paco Amoroso || AR
 Caibo || ?
 Cain Culto || LA
 Califato 3/4 || ES
-Caliope Family || ?
+Caliope Family || AR
 Calle Cortada || AR
 Camilo || LA
 Camionero || AR
@@ -152,7 +152,7 @@ Cruzando el Charco || AR
 crybaby!! || AR
 Cuando el Problema No Existe || LA
 Cult of the Damned || X
-Cyano || ?
+Cyano || AR
 César Angeleri, Nicolás Peyrat & Diego Aubía || AR
 Cósmica Pop || LA
 Daddy Yankee || LA
@@ -166,7 +166,7 @@ Daniela Andrade || LA
 Danny Ocean || LA
 Dano, Mir Nicolás, H de Perra & Cerounno || ES
 Dante Spinetta || AR
-Davus || ?
+Davus || AR
 Dayvan || AR
 De Mar & Río || LA
 Deadkings || LA
@@ -203,7 +203,7 @@ El Búho || LA
 El Chacal & Los Alpes Floreados || AR
 El David Aguilar || LA
 El daño ya está hecho || LA
-EL DOSCIENTOSIETE || ?
+EL DOSCIENTOSIETE || AR
 El Fruto del Ruido || LA
 El Kuelgue || AR
 El Maquinista || LA
@@ -289,11 +289,11 @@ Guerrita & Manu Beats || ?
 Guilherme Arantes || LA
 Guille Galván || ES
 Guttman Tango Quintet || AR
-H de Perra & Cerounno || ?
+H de Perra & Cerounno || AR
 Hanna Hasen & NetoPro 2-11 || LA
 Hashi Duo || ?
 Hateclash || LA
-heavensouls || ?
+heavensouls || X
 Helado Tropical || LA
 Hermanos Espinoza || LA
 Hermanos Gutiérrez || ?
@@ -514,7 +514,7 @@ Omar Courtz || LA
 Onemillonkisses y Freddy Moreno || LA
 OP3RADOR || ?
 Original Juan || LA
-Orion XL || ?
+Orion XL || AR
 Orquesta Akokán || LA
 Orquesta Escuela Emilio Balcarce || AR
 Orquesta Invisible || AR
@@ -539,13 +539,13 @@ Paulo Londra || AR
 Pedro Capó || LA
 Pedro Lanches || LA
 Pedro Mizutani || LA
-Penyair || ?
+Penyair || AR
 Perra Brava || LA
 Pezcuis || AR
 Phoebe Bridgers || X
 Phuyu y la Fantasma || LA
 Piba || AR
-Pielroja & Alka Produce || ?
+Pielroja & Alka Produce || LA
 Pink Pablo || LA
 Pipe Bueno || LA
 Pipiolas || ES

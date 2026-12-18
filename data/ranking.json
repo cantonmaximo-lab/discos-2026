@@ -3062,7 +3062,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 10,
    "listas": 3,
    "primeros": 0,
@@ -4907,7 +4907,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -6669,7 +6669,7 @@
      "pts": 6
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
@@ -7029,7 +7029,7 @@
      "mencion": true
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "puntos": 5,
    "listas": 2,
    "primeros": 0,
@@ -7641,7 +7641,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -9243,7 +9243,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -10539,7 +10539,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -10572,24 +10572,6 @@
     {
      "lista": "zambombazo",
      "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "?",
-   "puntos": 3,
-   "listas": 1,
-   "primeros": 0,
-   "rank": 292
-  },
-  {
-   "artista": "heavensouls",
-   "disco": "westside trapped",
-   "sello": "",
-   "genero": "",
-   "fuentes": [
-    {
-     "lista": "ejez",
-     "pos": 29,
      "pts": 3
     }
    ],
@@ -13023,7 +13005,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -14918,7 +14900,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Atomic Aggressor",
@@ -14937,7 +14919,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Auka",
@@ -14956,7 +14938,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Critical Defiance",
@@ -14975,7 +14957,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Cuando el Problema No Existe",
@@ -14994,7 +14976,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Deadkings",
@@ -15013,7 +14995,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Deathwards",
@@ -15032,7 +15014,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Delatores",
@@ -15051,7 +15033,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Elio Toffana",
@@ -15070,7 +15052,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Geassassin, Solo Cadáver & Drama Theme",
@@ -15089,7 +15071,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Hateclash",
@@ -15108,7 +15090,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Hermanos Espinoza",
@@ -15127,7 +15109,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Los Peores de Chile",
@@ -15146,7 +15128,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Matamune",
@@ -15165,7 +15147,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Racal Tresvecestres",
@@ -15184,7 +15166,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Rotten Tomb",
@@ -15203,7 +15185,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Sant",
@@ -15222,7 +15204,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Shinigami",
@@ -15241,7 +15223,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Superbronca",
@@ -15260,7 +15242,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Thiago Elniño",
@@ -15279,7 +15261,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   },
   {
    "artista": "Voikot",
@@ -15298,7 +15280,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 685
+   "rank": 684
   }
  ]
 }
