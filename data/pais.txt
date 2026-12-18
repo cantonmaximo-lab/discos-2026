@@ -97,6 +97,5 @@ OGermano || BR
 Os Garotin || BR
 Samba de Coco Raízes de Arcoverde || BR
 Taliska || BR
-Antropoceno || ?BR
-Pedro Mizutani || ?BR
-Dandara || ?BR
+Antropoceno || BR
+Pedro Mizutani || BR
