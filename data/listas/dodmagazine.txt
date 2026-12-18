@@ -1,0 +1,36 @@
+# medio: dod Magazine
+# titulo: Los mejores discos nacionales de 2026
+# region: España
+# url: https://www.dodmagazine.es/mejores-discos-nacionales-2026/
+# tipo: ranked
+# origen: X
+1. Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye
+2. EZEZEZ - Burubero
+3. Bernal - Vida y Milagros
+4. Triángulo de Amor Bizarro - Mi catedral
+5. El Diablo de Shanghai - Testamento
+6. Marina Herlop - Dja Dja
+7. For Your Information - Y Todo Este Futuro
+8. Toundra - Siete
+9. Anni B Sweet - Alegría
+10. Alcalá Norte - Dejémoslo como estaba
+11. Pinpilinpussies - Para ser dos chicas
+12. Los Punsetes - Un Río De Angustia Desbocada
+13. Cariño - Pop! Magic! Tragedy!
+14. Maria Arnal - AMA
+15. OR - Music for empty stadiums
+16. Parquesvr - Mitos y Leyendas
+17. Pipiolas - Pipiolas
+18. Daga Voladora - La luna sobre el desierto
+19. Apartamentos Acapulco - Todos quieren ser los campeones
+20. Renaldo & Clara - L'Encant
+21. La Milagrosa - NECESITO ESTÍMULOS
+22. Aiko el grupo - Señales Brutales
+23. Nacho Vegas - Vidas semipreciosas
+24. Comic Sans - Todas las cosas que nos salieron mal
+25. Madee - Bury Me In The Craters Of The Moon
+26. El Altar del Holocausto - Ecos
+27. Toldos Verdes - Hace tiempo que quiero estar así
+28. Mucho - ¿puede Martí bajar a jugar?
+29. Mujeres - Es un dolor inexplicable
+30. El Último Vecino - La vida es un chiste demasiado largo

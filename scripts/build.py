@@ -143,7 +143,7 @@ def main():
     for k, d in discos.items():
         d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
         d["origen"] = origen.get(norm(d["artista"]), "")
-        if not d["origen"]: sin_origen.append(d["artista"])
+        if not d["origen"]: sin_origen.append(d["artista"]); d["origen"] = "?"
         if k in gfuente: d["genero"] = gfuente[k]
         if k in meta:
             d["genero"] = meta[k]["genero"] or d["genero"]
@@ -152,6 +152,12 @@ def main():
         d["listas"] = len(d["fuentes"])
         d["primeros"] = sum(1 for s in d["fuentes"] if s["pos"] == 1)
         d["fuentes"].sort(key=lambda s: (-s["pts"], s["pos"] or 999))
+    # Solo entran discos de Latinoamérica, España y Portugal; X = resto del mundo
+    fuera = [d for d in discos.values() if d["origen"] == "X"]
+    discos = {k: d for k, d in discos.items() if d["origen"] != "X"}
+    print(f"Fuera del ranking por origen: {len(fuera)} discos")
+    dudas = sorted({d["artista"] for d in discos.values() if d["origen"] == "?"})
+    if dudas: print("Origen dudoso (entran hasta confirmar):", "; ".join(dudas))
     ranking = sorted(discos.values(), key=lambda d: (-d["puntos"], -d["listas"], -d["primeros"], norm(d["artista"])))
     rank = 0
     for i, d in enumerate(ranking):
