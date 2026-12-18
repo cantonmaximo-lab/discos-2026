@@ -1,9 +1,30 @@
 # medio: Muzikalia
-# titulo: Los mejores discos nacionales de 2026 (puestos 22 a 50, tomados de QConciertos; faltan del 1 al 21)
+# titulo: Los mejores discos nacionales de 2026
 # region: España
 # url: https://muzikalia.com/los-mejores-discos-nacionales-de-2026/
 # tipo: ranked
-22. Mala Gestión - Hacemos lo que podemos
+1. Marina Herlop - Dja Dja || Autoeditado
+2. Hidrogenesse - Variaciones Pombo || Austrohúngaro
+3. Triángulo de Amor Bizarro - Mi Catedral || Sonido Muchacho
+4. From - Furar Hondo || Humo Internacional
+5. Maria Arnal - Ama || Atlantic Records
+6. EZEZEZ - Burubero || LUME! / Altafonte
+7. Nacho Vegas - Vidas Semipreciosas || Oso Polita
+8. Adiós Adiós - La Cuchara Caliente, La Sopa Fría || Cimatorio Fuexo Recordings
+9. Daga Voladora - La luna sobre el desierto || Lovemonk
+10. Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye || Fueled by Salmorejo
+11. Ramper - Dos criaturas || Humo Internacional
+12. Sr. Chinarro - Las fuerzas y los cuerpos || Eclipse Melodies
+13. Los Punsetes - Un río de angustia desbocada || Sonido Muchacho
+14. Alcalá Norte - Dejémoslo como estaba || Balaunka
+15. Toundra - Siete || Autoeditado
+16. Aiko el grupo - Señales Brutales || Primavera Labels
+17. Pipiolas - Pipiolas || Elefant Records
+18. Hostia Pedagógica - Homo Lamentabilis || Limbo Starr
+19. Anni B Sweet - Alegría || Subterfuge Records
+20. Monstruo Laberinto - Negro Fosforito || Autoeditado
+21. Los Enemigos - Canciones chulas || Mushroom Pillow
+22. Mala Gestión - Hacemos lo que podemos || Acqustic
 23. paco te quiero - Hay un pez naranja en el suelo del metro || Helsinkipro
 24. Mujeres - Es un dolor inexplicable || Sonido Muchacho
 25. anti - vendedor ambulante de estrellas va por la avenida de espuma de mar
