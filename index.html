@@ -214,8 +214,6 @@ footer{background:var(--color-band);color:oklch(84% 0.015 85);padding-block:var(
       [D.length, "discos mencionados"],
       [top ? top.puntos : 0, "puntos del primero"]
     ].map(([n, t]) => `<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
-    if (top) document.getElementById("lead").textContent =
-      `${top.artista} encabeza con ${top.disco}: aparece en ${top.listas} de ${data.listas.length} listas y suma ${top.puntos} puntos.`;
 
     document.getElementById("rank").innerHTML = D.map((d, i) => {
       const id = "d" + i;
