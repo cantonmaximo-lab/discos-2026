@@ -246,7 +246,7 @@ Fernando Otero || AR
 Ferran Palau || ES
 Fillas de Cassandra || ES
 Fito Páez || AR
-Flavio Rodríguez || LA
+Flavio Rodríguez || ES
 FLVCKKA || LA
 Fonseca || LA
 Fonso y las Paritarias || AR
@@ -285,7 +285,7 @@ Grégory Privat || X
 guandu || LA
 Guazuncho || AR
 gueersh || LA
-Guerrita & Manu Beats || ?
+Guerrita & Manu Beats || ES
 Guilherme Arantes || LA
 Guille Galván || ES
 Guttman Tango Quintet || AR
@@ -527,7 +527,7 @@ Overtoun || LA
 Pablo Dacal || AR
 Pablo Gignoli || AR
 Pablo Jaurena || AR
-Pablo y Los Ciervos Dorados || LA
+Pablo y Los Ciervos Dorados || ES
 Pachu || LA
 paco te quiero || ES
 Paloma Morphy || LA
@@ -622,7 +622,7 @@ Sarah Negra || LA
 Saramalacara || AR
 Sari Carri || LA
 Scott y Los Pelmazos || LA
-SD Kong & C. Spaulding || ?
+SD Kong & C. Spaulding || ES
 Se picó tango || AR
 segundos auxilios || LA
 Selene & Afromak || LA
@@ -643,7 +643,7 @@ Slowkiss || LA
 Sly Hop || LA
 Soema Montenegro || AR
 Sofia Rei || AR
-Solok.Os || LA
+Solok.Os || ?
 Son Rompe Pera || LA
 Soprü || LA
 sorosoro || LA
@@ -761,3 +761,23 @@ Maria Codino || AR
 Panchito Villa || AR
 Posdata || AR
 Tunder || AR
+Wyz Montecristo || ?
+Kinix Ahau || ES
+Lucas Pulcro || ES
+La Reina Mora & Kas Rules || ES
+SP1WN, Magg7 & Jay Trama || ES
+Priteo & Ochoa || ES
+bobo.malamore & Ciclo || ES
+Niña Polaca || ES
+Rebrote || ES
+Ana Lua Caiano || PT
+Mexican Institute of Sound & Meridian Brothers || LA
+Mayte Martín || ES
+Andrés Barrios || ES
+La Tremendita || ES
+Chico Pérez & Sergio de Lope || ES
+Alicia Morales || ES
+MAQUINA. || PT
+Víbora || ES
+SACRALVNA || ES
+SOTABOSC || ES

@@ -1,0 +1,14 @@
+# medio: El País (Babelia)
+# titulo: Los mejores discos de 2026 por género (músicas del mundo, experimental, flamenco)
+# region: España
+# url: https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html
+# tipo: ranked
+# origen: X
+1. Ana Lua Caiano - Devagar Que A Vida É Corta
+2. Mexican Institute of Sound & Meridian Brothers - Ruido Tovar
+1. Marina Herlop - Dja Dja
+1. Mayte Martín - In illo tempore
+2. Andrés Barrios - Marea viva
+3. La Tremendita - Menos es más
+4. Chico Pérez & Sergio de Lope - Ibérica
+5. Alicia Morales - Honores a Antonio Pozo 'El Mochuelo'

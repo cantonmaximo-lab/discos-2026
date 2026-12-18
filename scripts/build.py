@@ -112,7 +112,7 @@ def main():
         tipo = head.get("tipo", "ranked")
         genero_lista = head.get("genero", "")
         lista = {"id": f.stem, "medio": head.get("medio", f.stem), "titulo": head.get("titulo", ""),
-                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "origen": head.get("origen", ""), "n": sum(1 for it in items if not it[-1])}
+                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "origen": head.get("origen", ""), "n": int(head["total"]) if head.get("total","").isdigit() else sum(1 for it in items if not it[-1])}
         listas.append(lista)
         for pos, artist, album, sello, es_mencion in items:
             k = key(artist, album)

@@ -1,0 +1,11 @@
+# medio: El País (Babelia)
+# titulo: Los mejores discos de 2026 (nacional)
+# region: España
+# url: https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html
+# tipo: ranked
+# origen: X
+1. Nacho Vegas - Vidas semipreciosas
+2. Faenna - Hasta mañanita si Dios quiere
+3. Jorge Drexler - Taracá
+4. Niña Polaca - ¿Dónde está la ONU cuando más la necesitas?
+5. Rebrote - Rebrote
