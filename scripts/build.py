@@ -167,6 +167,25 @@ def main():
         d["rank"] = rank
     if sin_origen: print("Sin origen en data/origen.txt:", "; ".join(sorted(set(sin_origen))))
     import datetime
+    # Portadas: data/portadas.txt ("Artista - Disco || url || OK|DUDA|MANUAL|NO"), imágenes en covers/
+    import hashlib
+    pf = DATA / "portadas.txt"
+    portadas = {}
+    if pf.exists():
+        for line in pf.read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or "||" not in line: continue
+            parts = [x.strip() for x in line.split("||")]
+            sp = split_entry(parts[0])
+            if sp and len(parts) >= 3: portadas[key(sp[0], sp[1])] = parts[2]
+    sin_portada, cov = [], {}
+    for d in ranking:
+        k = key(d["artista"], d["disco"])
+        f = "covers/" + hashlib.md5(k.encode()).hexdigest()[:12] + ".jpg"
+        if portadas.get(k) in ("OK", "MANUAL") and (DATA.parent / f).exists(): cov[d["artista"] + "|" + d["disco"]] = f
+        else: sin_portada.append(d["artista"] + " - " + d["disco"])
+    print(f"Sin portada: {len(sin_portada)} discos")
+    # la página lee data/portadas.json: {"Artista|Disco": "covers/xxx.jpg"}
+    (DATA / "portadas.json").write_text(json.dumps(cov, ensure_ascii=False), encoding="utf-8")
     for d in ranking: d.pop("genero", None)  # Max (18/12): no mostrar género
     out = {"actualizado": datetime.date.today().strftime("%d/%m/%Y"), "listas": listas, "discos": ranking}
     (DATA / "ranking.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
