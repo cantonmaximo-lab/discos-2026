@@ -165,7 +165,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     </div>
     <div class="tools">
       <div class="fg"><span class="lbl" id="fl1">Origen del disco</span>
-        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button></div></div>
+        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button><button type="button" data-v="br" aria-pressed="false">Brasil</button><button type="button" data-v="es" aria-pressed="false">España</button></div></div>
       <div class="fg"><span class="lbl" id="fl2">Listas que cuentan</span>
         <div class="seg" data-k="listas" role="group" aria-labelledby="fl2"><button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button></div></div>
       <div class="find"><label class="lbl" for="q">Buscar</label>
@@ -230,7 +230,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
     const P = new URLSearchParams(location.search);
     const pick = (v, ok, d) => ok.includes(v) ? v : d;
-    const state = { disco: pick(P.get("disco"), ["todos", "la", "ar"], "todos"), listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
+    const state = { disco: pick(P.get("disco"), ["todos", "la", "ar", "br", "es"], "todos"), listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
     q.value = (P.get("q") || "").slice(0, 100);
     document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === state[g.dataset.k]))));
     let urlT;
@@ -247,7 +247,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     function view() {
       const rows = [];
       for (const d of D) {
-        if (!inScope(d.origen, state.disco)) continue;
+        if (state.disco === "br" ? d.pais !== "BR" : state.disco === "es" ? d.origen !== "ES" : !inScope(d.origen, state.disco)) continue;
         const f = d.fuentes.filter(s => inScope(L[s.lista].origen, state.listas));
         if (!f.length) continue;
         rows.push({ ...d, fuentes: f, puntos: f.reduce((t, s) => t + s.pts, 0), listas: f.length, primeros: f.filter(s => s.pos === 1).length });

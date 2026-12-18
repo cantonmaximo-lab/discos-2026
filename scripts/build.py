@@ -139,11 +139,19 @@ def main():
         for line in of.read_text(encoding="utf-8").splitlines():
             if "||" in line and not line.startswith("#"):
                 a, _, o = line.partition("||"); origen[norm(a.strip())] = o.strip()
+    pais = {}
+    pf_pais = DATA / "pais.txt"
+    if pf_pais.exists():
+        for line in pf_pais.read_text(encoding="utf-8").splitlines():
+            if "||" in line and not line.startswith("#"):
+                a, _, c = line.partition("||"); pais[norm(a.strip())] = c.strip()
     sin_origen = []
     for k, d in discos.items():
         d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
         d["origen"] = origen.get(norm(d["artista"]), "")
         if not d["origen"]: sin_origen.append(d["artista"]); d["origen"] = "?"
+        p = pais.get(norm(d["artista"]), "")
+        d["pais"] = p if p == "BR" else (d["origen"] if d["origen"] in ("AR", "ES", "PT") else "")
         if k in gfuente: d["genero"] = gfuente[k]
         if k in meta:
             d["genero"] = meta[k]["genero"] or d["genero"]

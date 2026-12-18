@@ -1,0 +1,102 @@
+# País de artistas latinoamericanos (código ISO). Por ahora solo Brasil (prueba piloto).
+# Criterio: aparecen solo en listas brasileñas, o se verificó a mano. Dudosos al final con '?BR'.
+ARPAK e Vici || BR
+Adame DJ || BR
+Afrodite BXD || BR
+Alaíde Costa || BR
+Alice Caymmi || BR
+Alles Club || BR
+Anelis Assumpção || BR
+Aya Ibeji || BR
+Babidi || BR
+Bebé || BR
+Bemti || BR
+Bia Soull || BR
+Black Pantera || BR
+Buhr || BR
+CESRV, Febem, Fleezus || BR
+Chococorn And The Sugarcanes || BR
+Cidade Dormitório || BR
+Cidadão Instigado || BR
+Criolo, Dino D'Santiago e Amaro Freitas || BR
+Crise || BR
+DEAFKIDS || BR
+DJ Ramon Sucesso || BR
+Edgar & Os Fita || BR
+Exclusive Os Cabides || BR
+FBC e BAKA || BR
+Fossilization || BR
+Fresno || BR
+Getúlio Abelha || BR
+Guilherme Arantes || BR
+Infinito Latente || BR
+Isma || BR
+Jovem Dionisio || BR
+João Gomes || BR
+Juliana Linhares || BR
+Juçara Marçal & Thais Nicodemo || BR
+Kaatayra || BR
+Lello Bezerra || BR
+Lourenço Rebetez || BR
+Ludovic || BR
+Luiz Barata || BR
+Lô Borges || BR
+Maglore || BR
+Mari Herzer || BR
+Marina Mole || BR
+Maui || BR
+Maurício Pereira || BR
+Melly || BR
+Naimaculada || BR
+Nação Zumbi || BR
+Oblomov || BR
+Os Amantes || BR
+Ottopapi || BR
+Papangu || BR
+Pedro Lanches || BR
+Possanti || BR
+Pupillo || BR
+Puterrier || BR
+QMAR || BR
+QuedaLivre || BR
+Racionais MC's || BR
+Rancore || BR
+Raquel Dimantas || BR
+Rincon Sapiência || BR
+Romulo Fróes || BR
+Ryan Fidelis || BR
+Sant || BR
+Seu Jorge || BR
+Soprü || BR
+Tangolo Mangos || BR
+Terminal Guadalupe || BR
+Thiago Elniño || BR
+Tietê || BR
+Varanda || BR
+Vera Fischer Era Clubber || BR
+Violins || BR
+Vita || BR
+Vitor Araújo || BR
+guandu || BR
+gueersh || BR
+nigeria futebol clube || BR
+sorosoro || BR
+Índio da Cuíca || BR
+Ítallo || BR
+Anitta || BR
+Clau Aniz || BR
+Fabiano do Nascimento || BR
+Froid || BR
+IZA || BR
+Kiko Dinucci || BR
+Leo Middea || BR
+MINTTT do Grelão || BR
+Marcelinho MeteBala || BR
+Nilza Costa || BR
+OGermano || BR
+Os Garotin || BR
+Samba de Coco Raízes de Arcoverde || BR
+Taliska || BR
+Antropoceno || ?BR
+Pedro Mizutani || ?BR
+Dandara || ?BR
