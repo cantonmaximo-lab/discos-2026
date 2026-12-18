@@ -1,7 +1,7 @@
 # Origen del artista: AR = Argentina, LA = resto de Latinoamérica, ES = España, PT = Portugal, X = resto del mundo (no entra al ranking), ? = dudoso (entra hasta que se confirme)
 $lum & xorevenge || LA
 091 || ES
-22Ruzz || ?
+22Ruzz || LA
 28lexxx || LA
 2hollis || X
 Abelocain || LA
@@ -35,8 +35,8 @@ Altertango || AR
 American Football || X
 Ana Milagros || LA
 Ana Tijoux & DJ Dacel || LA
-Anaïs Sylla || ?
-Anderson Mário || ?
+Anaïs Sylla || X
+Anderson Mário || X
 Andrea Bejar || LA
 Anelis Assumpção || LA
 Ania Ivania || LA
@@ -58,21 +58,21 @@ Atilio || LA
 Atomic Aggressor || LA
 Audio Solenoide || LA
 Auka || LA
-Aure || ?
+Aure || X
 Austin TV || LA
 Aya Ibeji || LA
-Aïtawa || ?
+Aïtawa || LA
 Babidi || LA
 Bac || LA
 Bad Gyal || ES
 Baja Killa || AR
-Balta || ?
+Balta || LA
 Bastro || AR
 BATOPILAS || LA
-Battle of the Drums || ?
+Battle of the Drums || LA
 BB Asul || AR
 Bebé || LA
-Becky G || ?
+Becky G || X
 Belén Natalí || LA
 Bemti || LA
 Benjamín Walker || LA
@@ -94,7 +94,7 @@ Buhr || LA
 Bunbury || ES
 By Storm || X
 CA7RIEL & Paco Amoroso || AR
-Caibo || ?
+Caibo || LA
 Cain Culto || LA
 Califato 3/4 || ES
 Caliope Family || AR
@@ -212,11 +212,11 @@ Eladio Carrión || LA
 Elaiyah || LA
 Electrochongo || AR
 Elena || AR
-Elif Sanchez, O Kwarteto || ?
+Elif Sanchez, O Kwarteto || ES
 Elio Toffana || ES
 Emak Bakia || ES
 EMJAY || LA
-Empress Of || ?
+Empress Of || LA
 Encarta 98 || LA
 Enjambre || LA
 Enjoy Canoa & Lost Twin || LA
@@ -291,12 +291,12 @@ Guille Galván || ES
 Guttman Tango Quintet || AR
 H de Perra & Cerounno || AR
 Hanna Hasen & NetoPro 2-11 || LA
-Hashi Duo || ?
+Hashi Duo || LA
 Hateclash || LA
 heavensouls || X
 Helado Tropical || LA
 Hermanos Espinoza || LA
-Hermanos Gutiérrez || ?
+Hermanos Gutiérrez || LA
 Hernán Possetti || AR
 Hernán Reinaudo || AR
 Hesse Kassel || LA
@@ -306,7 +306,7 @@ Hojas por el Barrio || AR
 Holanda, Pipo Pardellas || LA
 Honey Dijon || X
 Hostia Pedagógica || ES
-Hélio Batalha || ?
+Hélio Batalha || X
 III Puñales || ES
 Incluso Si Es Un Susurro Soviético || LA
 Ine Güemes || AR
@@ -329,7 +329,7 @@ Javier Jara || LA
 Jeke Mamoneos & Esse Delgado || ES
 Jerdin Lucas || LA
 JEREMIAS || X
-Jessie Reyez || ?
+Jessie Reyez || X
 Jill Scott || X
 Joaquina || LA
 Johnny Doc & Allan Parrish || LA
@@ -373,10 +373,10 @@ Knats || X
 Kneecap || X
 La Brígida Orquesta || LA
 La Ciudá nel Mar || LA
-La Doña || ?
+La Doña || X
 La Estrategia del Caracol & Cámara Chilena de la Destrucción || LA
 La Memoria de Funes || AR
-La Prima & Canter Beat || ?
+La Prima & Canter Beat || AR
 La Real Academia || AR
 La Vida Secular || AR
 Lalah Hathaway || X
@@ -391,7 +391,7 @@ Leo Middea || LA
 Lichi || AR
 Lido Pimienta || LA
 Like || X
-Lila Ragun || ?
+Lila Ragun || LA
 Lisa María || AR
 Little Boogie & Stereo || LA
 Lokesea mariano || LA
@@ -416,7 +416,7 @@ luci le || LA
 Ludovic || LA
 Luis7Lunes & Kid Sánchez || ES
 Luiz Barata || LA
-Lumtz || ?
+Lumtz || AR
 Luna Roja y las Guitarras Negras || AR
 Lô Borges || LA
 Løse || ES
@@ -451,7 +451,7 @@ Maui || LA
 Maurício Pereira || LA
 Maxikiosco, Pagano || AR
 Maximiliano Calvo || LA
-Maze 2k || ?
+Maze 2k || AR
 MC Ari & Mctemático || LA
 Melanie Santiler || LA
 Melissa Aldana || LA
@@ -494,7 +494,7 @@ Neokira || AR
 Neva Pray || LA
 Nia Archives || X
 nigeria futebol clube || LA
-Nilza Costa || ?
+Nilza Costa || LA
 Nirosta Steel || LA
 Niños del Cerro || LA
 Noelia José || AR
@@ -512,7 +512,7 @@ Ok Pirámides || AR
 Olivia Rodrigo || X
 Omar Courtz || LA
 Onemillonkisses y Freddy Moreno || LA
-OP3RADOR || ?
+OP3RADOR || LA
 Original Juan || LA
 Orion XL || AR
 Orquesta Akokán || LA
@@ -553,7 +553,7 @@ Piraña || AR
 PISS || X
 Pizza || AR
 Planes para una fuga || AR
-PNO & AL || ?
+PNO & AL || LA
 Portland || AR
 Posguerra || AR
 Possanti || LA
@@ -649,7 +649,7 @@ Soprü || LA
 sorosoro || LA
 Sotomayor || LA
 Soui Uno || ES
-Sparklmami || ?
+Sparklmami || X
 Sr. Chinarro || ES
 Stampida || LA
 sueter7 || AR
@@ -663,7 +663,7 @@ Taliska || LA
 Tangolo Mangos || LA
 Tangorra || AR
 Tangorra Orquesta Atípica || AR
-Tayob J. || ?
+Tayob J. || PT
 Teo6s || LA
 Teodioteodio || LA
 Teolucadamo || LA
@@ -675,7 +675,7 @@ The Warning || LA
 The Womack Sisters || X
 Thiago Elniño || LA
 Tietê || LA
-Tiffany Day || ?
+Tiffany Day || X
 Tinashe || X
 Tipa Tipo || LA
 Tito Double P || LA
