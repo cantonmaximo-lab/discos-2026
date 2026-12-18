@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Lee data/listas/*.txt, suma puntos y escribe data/ranking.json.
+
+Formato de cada lista:
+  # medio: ...   # titulo: ...   # region: ...   # url: ...   # tipo: ranked|unranked
+  N. Artista - Disco || Sello (sello opcional)        (ranked)
+  Artista - Disco || Sello                            (unranked)
+"""
+import json, re, sys, unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+
+def puntos_ranked(pos):
+    if pos == 1: return 10
+    if pos <= 5: return 5
+    if pos <= 10: return 2
+    return 1
+
+def puntos_unranked(n):
+    return 3 if n <= 25 else 1
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", s)          # quita (Vol. I y II), (Deluxe)...
+    s = re.sub(r"\s*(&|\+|\by\b|\band\b|\bx\b|\bvs\.?\b|,)\s*", " y ", s)
+    s = re.sub(r"[^\w\s]", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+def key(artist, album):
+    return norm(artist) + "|" + norm(album)
+
+def split_entry(text):
+    sello = ""
+    if "||" in text:
+        text, sello = [t.strip() for t in text.split("||", 1)]
+    # separador artista - disco: el primer " - " (o " – ")
+    m = re.split(r"\s+[-–]\s+", text, maxsplit=1)
+    if len(m) != 2:
+        sys.exit(f"No puedo separar artista y disco: {text!r}")
+    return m[0].strip(), m[1].strip(), sello
+
+def load_alias():
+    alias = {}
+    p = DATA / "alias.txt"
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                a, b = [t.strip() for t in line.split("=>")]
+                alias[key(*split_entry(a)[:2])] = split_entry(b)[:2]
+    return alias
+
+def load_generos_fuente():
+    g = {}
+    p = DATA / "generos-fuente.txt"
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                a, genero = [t.strip() for t in line.split("||")]
+                artist, album, _ = split_entry(a)
+                g[key(artist, album)] = genero
+    return g
+
+def load_meta():
+    """data/discos.txt: 'Artista - Disco || género || sello' para completar lo que las listas no dicen."""
+    meta = {}
+    p = DATA / "discos.txt"
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                parts = [t.strip() for t in line.split("||")]
+                artist, album, _ = split_entry(parts[0])
+                meta[key(artist, album)] = {"genero": parts[1] if len(parts) > 1 else "",
+                                            "sello": parts[2] if len(parts) > 2 else ""}
+    return meta
+
+def is_shouty(s):
+    letters = [c for c in s if c.isalpha()]
+    return letters and sum(c.isupper() for c in letters) / len(letters) > 0.8
+
+def pick_name(variants):
+    """La grafía más repetida, prefiriendo las que no están todas en mayúsculas ni en Title Case forzado."""
+    from collections import Counter
+    def score(v):
+        words = [w for w in v.split() if w[:1].isalpha()]
+        forced_title = len(words) > 3 and all(w[0].isupper() for w in words)
+        return (not is_shouty(v), not forced_title, c[v])
+    c = Counter(variants)
+    return max(c, key=score)
+
+def main():
+    alias, meta, gfuente = load_alias(), load_meta(), load_generos_fuente()
+    listas, discos = [], {}
+    for f in sorted((DATA / "listas").glob("*.txt")):
+        head, items = {}, []
+        for line in f.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line: continue
+            if line.startswith("#"):
+                k, _, v = line[1:].partition(":"); head[k.strip()] = v.strip(); continue
+            m = re.match(r"^(\d+)[\.\)]\s+(.*)$", line)
+            pos, text = (int(m.group(1)), m.group(2)) if m else (None, line)
+            items.append((pos, *split_entry(text)))
+        tipo = head.get("tipo", "ranked")
+        genero_lista = head.get("genero", "")
+        lista = {"id": f.stem, "medio": head.get("medio", f.stem), "titulo": head.get("titulo", ""),
+                 "region": head.get("region", ""), "url": head.get("url", ""), "tipo": tipo, "n": len(items)}
+        listas.append(lista)
+        for pos, artist, album, sello in items:
+            k = key(artist, album)
+            if k in alias:
+                artist, album = alias[k]; k = key(artist, album)
+            # en una lista sin orden, un disco con número explícito (p. ej. el destacado como 1°) suma como puesto
+            pts = puntos_ranked(pos) if (tipo == "ranked" or pos) else puntos_unranked(len(items))
+            if any(f["lista"] == lista["id"] for f in discos.get(k, {}).get("fuentes", [])):
+                continue  # el mismo disco repetido dentro de una lista cuenta una vez
+            d = discos.setdefault(k, {"artista": artist, "disco": album, "sello": "", "genero": "", "fuentes": []})
+            d.setdefault("_a", []).append(artist); d.setdefault("_d", []).append(album)
+            if sello and not d["sello"]: d["sello"] = sello
+            if genero_lista and not d["genero"]: d["genero"] = genero_lista
+            d["fuentes"].append({"lista": lista["id"], "pos": pos, "pts": pts})
+    for k, d in discos.items():
+        d["artista"], d["disco"] = pick_name(d.pop("_a")), pick_name(d.pop("_d"))
+        if k in gfuente: d["genero"] = gfuente[k]
+        if k in meta:
+            d["genero"] = meta[k]["genero"] or d["genero"]
+            d["sello"] = meta[k]["sello"] or d["sello"]
+        d["puntos"] = sum(s["pts"] for s in d["fuentes"])
+        d["listas"] = len(d["fuentes"])
+        d["primeros"] = sum(1 for s in d["fuentes"] if s["pos"] == 1)
+        d["fuentes"].sort(key=lambda s: (-s["pts"], s["pos"] or 999))
+    ranking = sorted(discos.values(), key=lambda d: (-d["puntos"], -d["listas"], -d["primeros"], norm(d["artista"])))
+    rank = 0
+    for i, d in enumerate(ranking):
+        prev = ranking[i - 1] if i else None
+        if not prev or (prev["puntos"], prev["listas"], prev["primeros"]) != (d["puntos"], d["listas"], d["primeros"]):
+            rank = i + 1
+        d["rank"] = rank
+    import datetime
+    out = {"actualizado": datetime.date.today().strftime("%d/%m/%Y"), "listas": listas, "discos": ranking}
+    (DATA / "ranking.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(listas)} listas, {len(ranking)} discos")
+    for d in ranking[:25]:
+        print(d["rank"], d["puntos"], d["listas"], d["artista"], "—", d["disco"])
+
+if __name__ == "__main__":
+    main()

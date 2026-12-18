@@ -1,0 +1,11774 @@
+{
+ "actualizado": "18/12/2026",
+ "listas": [
+  {
+   "id": "citylab",
+   "medio": "Citylab (Esenciales)",
+   "titulo": "Los 25 mejores discos chilenos de 2026",
+   "region": "Chile",
+   "url": "https://citylab.link/esenciales/mejores-discos",
+   "tipo": "ranked",
+   "n": 26
+  },
+  {
+   "id": "consequence-latin",
+   "medio": "Consequence",
+   "titulo": "The 10 Best Latin Albums of 2026",
+   "region": "Latinoamérica",
+   "url": "https://consequence.net/list/best-latin-albums-of-2026/",
+   "tipo": "unranked",
+   "n": 10
+  },
+  {
+   "id": "ejez",
+   "medio": "Eje Z (Dante Sabatto)",
+   "titulo": "Los mejores discos de 2026",
+   "region": "General",
+   "url": "https://dantesabatto.substack.com/p/los-mejores-discos-de-2026",
+   "tipo": "ranked",
+   "n": 30
+  },
+  {
+   "id": "elenemigo-colombia",
+   "medio": "El Enemigo (YouTube)",
+   "titulo": "Los 25 mejores álbumes colombianos del 2026",
+   "region": "Colombia",
+   "url": "https://youtu.be/rCO0iXUee8c",
+   "tipo": "ranked",
+   "n": 25
+  },
+  {
+   "id": "elmundo",
+   "medio": "El Mundo (La Lectura)",
+   "titulo": "Los mejores discos españoles de 2026",
+   "region": "España",
+   "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
+   "tipo": "ranked",
+   "n": 10
+  },
+  {
+   "id": "florviva",
+   "medio": "Flor Viva (Substack)",
+   "titulo": "Mis 50 discos del 2026",
+   "region": "General",
+   "url": "https://florviva.substack.com/p/mis-50-discos-del-2026",
+   "tipo": "unranked",
+   "n": 51
+  },
+  {
+   "id": "fracturaexpuesta",
+   "medio": "Fractura Expuesta + Doble A",
+   "titulo": "50 nuevos álbumes de tango que definieron 2026",
+   "region": "Tango",
+   "url": "https://www.fracturaexpuesta.com.ar/gotan/50-nuevos-albumes-de-tango-que-definieron-2026/",
+   "tipo": "unranked",
+   "n": 50
+  },
+  {
+   "id": "indieclub",
+   "medio": "Indie Club Argentina",
+   "titulo": "Los 20 discos del 2026",
+   "region": "Argentina",
+   "url": "https://indieclubargentina.com/los-20-discos-del-2026/",
+   "tipo": "ranked",
+   "n": 20
+  },
+  {
+   "id": "indiehoy",
+   "medio": "Indie Hoy",
+   "titulo": "Los 50 mejores discos de 2026",
+   "region": "General",
+   "url": "https://indiehoy.com/listas/los-50-mejores-discos-de-2026/",
+   "tipo": "ranked",
+   "n": 50
+  },
+  {
+   "id": "interzine",
+   "medio": "Interzine (IZ)",
+   "titulo": "Mejores álbumes argentinos del 2026",
+   "region": "Argentina",
+   "url": "https://www.instagram.com/p/DgnOEflpYld/",
+   "tipo": "unranked",
+   "n": 81
+  },
+  {
+   "id": "mehaceruido",
+   "medio": "Me Hace Ruido",
+   "titulo": "Los 35 mejores discos en español 2026",
+   "region": "En español",
+   "url": "https://www.mehaceruido.com/2026/12/los-35-mejores-discos-en-espanol-2026-segun-mhr/",
+   "tipo": "ranked",
+   "n": 35
+  },
+  {
+   "id": "minutoindie",
+   "medio": "Minuto Indie",
+   "titulo": "50 Melhores Discos BR lançados em 2026",
+   "region": "Brasil",
+   "url": "https://minutoindie.com/50-melhores-discos-br-lancados-em-2026/",
+   "tipo": "unranked",
+   "n": 50
+  },
+  {
+   "id": "musicainstantanea",
+   "medio": "Música Instantânea",
+   "titulo": "Os 50 melhores discos brasileiros de 2026",
+   "region": "Brasil",
+   "url": "https://musicainstantanea.com.br/os-50-melhores-discos-brasileiros-de-2026/",
+   "tipo": "ranked",
+   "n": 50
+  },
+  {
+   "id": "nuevovoltaje",
+   "medio": "Nuevo Voltaje",
+   "titulo": "Mis mejores EP's peruanos del 2026",
+   "region": "Perú",
+   "url": "https://www.instagram.com/p/Dg-NJupAVh0/",
+   "tipo": "ranked",
+   "n": 5
+  },
+  {
+   "id": "pelacritica",
+   "medio": "Pela Crítica",
+   "titulo": "Os melhores discos de 2026 segundo a crítica brasileira",
+   "region": "Brasil",
+   "url": "https://pelacritica.com.br/melhores-de-2026",
+   "tipo": "ranked",
+   "n": 45
+  },
+  {
+   "id": "posdata",
+   "medio": "Posdata",
+   "titulo": "20 discos de Iberoamérica para recordar en el 2026",
+   "region": "Iberoamérica",
+   "url": "https://revistaposdata.com/20-discos-de-iberoamerica-para-recordar-en-el-2026/",
+   "tipo": "ranked",
+   "n": 20
+  },
+  {
+   "id": "rap-sin-cuenta",
+   "medio": "El Enemigo (Rap Sin Cuenta)",
+   "titulo": "Rap Sin Cuenta 2026",
+   "region": "Hip hop en español",
+   "url": "https://elenemigo.substack.com/p/rap-sin-cuenta-2026",
+   "tipo": "unranked",
+   "n": 46
+  },
+  {
+   "id": "rollingstone-es",
+   "medio": "Rolling Stone en Español",
+   "titulo": "50 grandes álbumes de 2026",
+   "region": "Iberoamérica",
+   "url": "https://es.rollingstone.com/50-grandes-albumes-de-2026/",
+   "tipo": "ranked",
+   "n": 50
+  },
+  {
+   "id": "synicalclub",
+   "medio": "SynicalClub",
+   "titulo": "Recomendaciones 2026",
+   "region": "Chile",
+   "url": "https://www.instagram.com/p/DhEGL7tGkhC/",
+   "tipo": "unranked",
+   "n": 63
+  },
+  {
+   "id": "visiones-incomunicadas",
+   "medio": "Visiones Incomunicadas",
+   "titulo": "Discos favoritos de 2026 (Iberoamericanos)",
+   "region": "Iberoamérica",
+   "url": "https://visionesincomunicadas.substack.com/p/discos-favoritos-de-2026-iberoamericanos",
+   "tipo": "ranked",
+   "n": 25
+  },
+  {
+   "id": "zambombazo",
+   "medio": "Zambombazo (Zachary & Betsy Jones)",
+   "titulo": "Mejores discos de 2026",
+   "region": "General",
+   "url": "https://zachary-jones.com/zambombazo/mejores-discos-2026/",
+   "tipo": "unranked",
+   "n": 100
+  }
+ ],
+ "discos": [
+  {
+   "artista": "Feli Colina",
+   "disco": "La otra mejilla",
+   "sello": "Independiente",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "interzine",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "posdata",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 23,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 24,
+   "listas": 6,
+   "primeros": 1,
+   "rank": 1
+  },
+  {
+   "artista": "Chuwi",
+   "disco": "Libertad",
+   "sello": "",
+   "genero": "pop, electrónica, música tradicional puertorriqueña",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 41,
+     "pts": 1
+    }
+   ],
+   "puntos": 21,
+   "listas": 3,
+   "primeros": 2,
+   "rank": 2
+  },
+  {
+   "artista": "Dillom",
+   "disco": "La nueva violencia",
+   "sello": "Bohemian Groove",
+   "genero": "rap, rock",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "indieclub",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 47,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 20,
+   "listas": 6,
+   "primeros": 1,
+   "rank": 3
+  },
+  {
+   "artista": "sueter7",
+   "disco": "Todo salió bien en la sencilla Villa Quién",
+   "sello": "1/4 Compañía Discográfica",
+   "genero": "indie, lo-fi",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "ejez",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 32,
+     "pts": 1
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 35,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 19,
+   "listas": 6,
+   "primeros": 1,
+   "rank": 4
+  },
+  {
+   "artista": "Inundaremos",
+   "disco": "Tanquemante",
+   "sello": "",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "posdata",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 19,
+   "listas": 5,
+   "primeros": 1,
+   "rank": 5
+  },
+  {
+   "artista": "AKRIILA",
+   "disco": "lucy miró al mundo y notó que está girando",
+   "sello": "",
+   "genero": "pop experimental",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 25,
+     "pts": 1
+    },
+    {
+     "lista": "ejez",
+     "pos": 28,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 39,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 17,
+   "listas": 6,
+   "primeros": 1,
+   "rank": 6
+  },
+  {
+   "artista": "Antropoceno",
+   "disco": "No ritmo da Terra",
+   "sello": "Longinus",
+   "genero": "post rock, metal, afoxé",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "posdata",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "ejez",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 24,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 16,
+   "listas": 6,
+   "primeros": 1,
+   "rank": 7
+  },
+  {
+   "artista": "Faenna",
+   "disco": "Hasta mañanita si Dios quiere",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "elmundo",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 16,
+   "listas": 3,
+   "primeros": 1,
+   "rank": 8
+  },
+  {
+   "artista": "AgusFortnite2008 & Stiffy",
+   "disco": "Perdiendo rasgos adolescentes",
+   "sello": "Dale Play Records",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "ejez",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "interzine",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 24,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 50,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 13,
+   "listas": 7,
+   "primeros": 0,
+   "rank": 9
+  },
+  {
+   "artista": "Broke Carrey",
+   "disco": "Hijo del país",
+   "sello": "Bohemian Groove",
+   "genero": "rap, música tradicional argentina",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "indieclub",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "ejez",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 36,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 13,
+   "listas": 7,
+   "primeros": 0,
+   "rank": 9
+  },
+  {
+   "artista": "Buenos Vampiros",
+   "disco": "El último disparo",
+   "sello": "Casa del Puente Discos",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "interzine",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 46,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 12,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 11
+  },
+  {
+   "artista": "Álvaro Díaz",
+   "disco": "OMAKASE",
+   "sello": "",
+   "genero": "reggaetón, rap",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 12,
+   "listas": 3,
+   "primeros": 1,
+   "rank": 12
+  },
+  {
+   "artista": "Bia Soull",
+   "disco": "Pornografia Auditiva",
+   "sello": "Warner",
+   "genero": "funk, rap",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 41,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 12,
+   "listas": 3,
+   "primeros": 1,
+   "rank": 12
+  },
+  {
+   "artista": "CA7RIEL & Paco Amoroso",
+   "disco": "Free Spirits",
+   "sello": "",
+   "genero": "pop, funk",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "indieclub",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 12,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 14
+  },
+  {
+   "artista": "Phoebe Bridgers",
+   "disco": "Lost Weekend",
+   "sello": "Dead Oceans",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 12,
+   "listas": 2,
+   "primeros": 1,
+   "rank": 15
+  },
+  {
+   "artista": "El Príncipe Idiota",
+   "disco": "Carisma secreto",
+   "sello": "Geiser Discos",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 11,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 16
+  },
+  {
+   "artista": "Juliana Linhares",
+   "disco": "Até Cansar o Cansaço",
+   "sello": "Independente",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 11,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 16
+  },
+  {
+   "artista": "Os Garotin",
+   "disco": "Força da Juventude",
+   "sello": "",
+   "genero": "R&B",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 1,
+     "pts": 10
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 11,
+   "listas": 2,
+   "primeros": 1,
+   "rank": 18
+  },
+  {
+   "artista": "Juliana Quédate Otro Día",
+   "disco": "El Último Festivo I",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 1,
+     "pts": 10
+    }
+   ],
+   "puntos": 10,
+   "listas": 1,
+   "primeros": 1,
+   "rank": 19
+  },
+  {
+   "artista": "Kiera Quispe",
+   "disco": "Pura Vanidad",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "nuevovoltaje",
+     "pos": 1,
+     "pts": 10
+    }
+   ],
+   "puntos": 10,
+   "listas": 1,
+   "primeros": 1,
+   "rank": 19
+  },
+  {
+   "artista": "Perra Brava",
+   "disco": "¡Tenga pa' que se entretenga!",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 1,
+     "pts": 10
+    }
+   ],
+   "puntos": 10,
+   "listas": 1,
+   "primeros": 1,
+   "rank": 19
+  },
+  {
+   "artista": "Triángulo de Amor Bizarro",
+   "disco": "Mi catedral",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 1,
+     "pts": 10
+    }
+   ],
+   "puntos": 10,
+   "listas": 1,
+   "primeros": 1,
+   "rank": 19
+  },
+  {
+   "artista": "Guazuncho",
+   "disco": "Forraje",
+   "sello": "Fuego Amigo Discos",
+   "genero": "folk, pop psicodélico",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "ejez",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 28,
+     "pts": 1
+    }
+   ],
+   "puntos": 8,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 23
+  },
+  {
+   "artista": "Promo X Cierre",
+   "disco": "Cómo conseguir wachas",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 8,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 24
+  },
+  {
+   "artista": "Fred again.. & LATIN MAFIA",
+   "disco": "9 months & 50 hours",
+   "sello": "",
+   "genero": "electrónica",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 32,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 25
+  },
+  {
+   "artista": "Jorge Drexler",
+   "disco": "Taracá",
+   "sello": "",
+   "genero": "cantautor, candombe",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "posdata",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 25
+  },
+  {
+   "artista": "Bestia Bebé",
+   "disco": "Yendo rápido a ningún lugar",
+   "sello": "Primavera Labels / Laptra",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 27
+  },
+  {
+   "artista": "Charli XCX",
+   "disco": "Music, Fashion, Film",
+   "sello": "Atlantic Records",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 27
+  },
+  {
+   "artista": "DJ Ramon Sucesso",
+   "disco": "Sexta dos Crias 2.0",
+   "sello": "Lugar Alto",
+   "genero": "funk, electrónica",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 48,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 27
+  },
+  {
+   "artista": "Magallanes",
+   "disco": "El Árbol de los Esfuerzos",
+   "sello": "",
+   "genero": "electrónica, música popular colombiana",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "posdata",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 16,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 27
+  },
+  {
+   "artista": "Mon Laferte",
+   "disco": "Femme fatale vol. 2",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 7,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 27
+  },
+  {
+   "artista": "Nsqk",
+   "disco": "Mosca",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 8,
+     "pts": 2
+    }
+   ],
+   "puntos": 7,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 32
+  },
+  {
+   "artista": "Camionero",
+   "disco": "Pruebas de Contacto",
+   "sello": "El Patio / Tradición Records",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 33
+  },
+  {
+   "artista": "Fontaines D.C.",
+   "disco": "Dopamine Chamber",
+   "sello": "XL",
+   "genero": "post-punk",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "ejez",
+     "pos": 11,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Francisca Valenzuela",
+   "disco": "Maldita",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Guerrita, Manu Beats",
+   "disco": "Le Salon des Refusés",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Joystick",
+   "disco": "Diarios de humo",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "indieclub",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Madonna",
+   "disco": "Confessions II",
+   "sello": "Warner",
+   "genero": "pop, dance",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Maria Arnal",
+   "disco": "AMA",
+   "sello": "",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "posdata",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Maxikiosco, Pagano",
+   "disco": "VENDEHUMO",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 4,
+     "pts": 5
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Melissa Aldana",
+   "disco": "Filin",
+   "sello": "",
+   "genero": "jazz",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "nigeria futebol clube",
+   "disco": "Ambiente Jazz",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Quevedo",
+   "disco": "El Baifo",
+   "sello": "",
+   "genero": "pop urbano",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 2,
+     "pts": 5
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 31,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Usted Señalemelo",
+   "disco": "Términos & condiciones",
+   "sello": "5020 Records / Sony Music Entertainment",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 3,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Víctimas de Vértigo",
+   "disco": "Sueño eterno",
+   "sello": "G Music",
+   "genero": "rock alternativo, electrónica",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 5,
+     "pts": 5
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 48,
+     "pts": 1
+    }
+   ],
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 34
+  },
+  {
+   "artista": "Hesse Kassel",
+   "disco": "Morir saltando",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "citylab",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 46
+  },
+  {
+   "artista": "Kiko Dinucci",
+   "disco": "Medusa",
+   "sello": "Risco",
+   "genero": "rock alternativo",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 15,
+     "pts": 1
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 46
+  },
+  {
+   "artista": "Little Boogie & Stereo",
+   "disco": "El que compró perdió",
+   "sello": "Gil",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 19,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 42,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 46
+  },
+  {
+   "artista": "Six Sex",
+   "disco": "Ultra",
+   "sello": "Dale Play Records",
+   "genero": "electropop",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "ejez",
+     "pos": 30,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 4,
+   "primeros": 0,
+   "rank": 46
+  },
+  {
+   "artista": "Papangu",
+   "disco": "Celestial",
+   "sello": "DeckDisc",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 50
+  },
+  {
+   "artista": "RaiNao",
+   "disco": "Marcriá",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 24,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 36,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 50
+  },
+  {
+   "artista": "Trueno",
+   "disco": "TURR4ZO",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 5,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 50
+  },
+  {
+   "artista": "Rawayana",
+   "disco": "¿Dónde es el after?",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 5,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 53
+  },
+  {
+   "artista": "Afrodite BXD",
+   "disco": "O Começo de Algo Novo",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Araña",
+   "disco": "Araña",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Audio Solenoide",
+   "disco": "Luz y Estrellas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "nuevovoltaje",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Bemti",
+   "disco": "Adeus Atlântico",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Black Pantera",
+   "disco": "Continental",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Califato 3/4",
+   "disco": "Compañera del alma",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Cósmica Pop",
+   "disco": "Cielo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "nuevovoltaje",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Eladio Carrión",
+   "disco": "Corsa",
+   "sello": "",
+   "genero": "trap",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Encarta 98",
+   "disco": "lucero",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Kaatayra",
+   "disco": "Caminhos de Água",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Kany García",
+   "disco": "Puerta Abierta",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Lila Ragun",
+   "disco": "Vitauva Mixtape",
+   "sello": "",
+   "genero": "sierreño, rap",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Los Esteroides",
+   "disco": "Ciudad elefante",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Luis7Lunes & Kid Sánchez",
+   "disco": "V Sabor",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 5,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Marcelinho MeteBala",
+   "disco": "Quebradeira Pura, Computaria Soundsystem",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Marchitorial",
+   "disco": "Loosh!",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "María y Los Templos",
+   "disco": "Fiebre",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Marina Herlop",
+   "disco": "Dja Dja",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 4,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Promo x Cierre",
+   "disco": "Promo x Cierre",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Razones para el Olvido",
+   "disco": "Razones para el Olvido",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "nuevovoltaje",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Rubio",
+   "disco": "Espero podamos ver un ovni juntos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 2,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "SD Kong & C. Spaulding",
+   "disco": "Savoir Faire 3",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Slayyyter",
+   "disco": "WOR$T GIRL IN AMERICA",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Supertarde",
+   "disco": "Supertarde",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "nuevovoltaje",
+     "pos": 3,
+     "pts": 5
+    }
+   ],
+   "puntos": 5,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 54
+  },
+  {
+   "artista": "Alcalá Norte",
+   "disco": "Dejémoslo como estaba",
+   "sello": "Balaunka",
+   "genero": "post-punk, rock",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 39,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 44,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Buhr",
+   "disco": "Feixe de Fogo",
+   "sello": "Sound Department",
+   "genero": "alternativo",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "EL DOSCIENTOSIETE",
+   "disco": "HABLO SOLO",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "ejez",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Julieta Venegas",
+   "disco": "Norteña",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 29,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "La Vida Secular",
+   "disco": "Un plato en la mesa",
+   "sello": "Senda Discos",
+   "genero": "folk, rock psicodélico",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "ejez",
+     "pos": 23,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 41,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Ludovic",
+   "disco": "Ludovic",
+   "sello": "Balaclava Records",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Tangolo Mangos",
+   "disco": "Pedagios Y Caronas",
+   "sello": "DeckDisc",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Zé Pequeña",
+   "disco": "A todo ritmo",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "posdata",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 78
+  },
+  {
+   "artista": "Anitta",
+   "disco": "EQUILIBRIVM (I and II)",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 40,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 86
+  },
+  {
+   "artista": "Karol G",
+   "disco": "No Me Arrepiento de Sentir Tanto",
+   "sello": "",
+   "genero": "reggaetón",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 35,
+     "pts": 1
+    }
+   ],
+   "puntos": 4,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 86
+  },
+  {
+   "artista": "Rincon Sapiência",
+   "disco": "Um Corpo Preto",
+   "sello": "MGoma",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 4,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 86
+  },
+  {
+   "artista": "Ana Milagros",
+   "disco": "INSIDE DESIGN",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "BB Asul",
+   "disco": "Miss Universo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Boards of Canada",
+   "disco": "Inferno",
+   "sello": "Warp Records",
+   "genero": "electrónica",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 19,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 40,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "BOM (Miranda!, Lali)",
+   "disco": "Bailar o morir",
+   "sello": "Sony Music Entertainment Argentina",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "CESRV, Febem, Fleezus",
+   "disco": "BRIME!!!",
+   "sello": "Beatwise Recordings / Empire",
+   "genero": "rap, funk",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 27,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 36,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Cidadão Instigado",
+   "disco": "Cidadão Instigado",
+   "sello": "Risco / Nublu Records",
+   "genero": "rock alternativo",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Clau Aniz",
+   "disco": "Mácula",
+   "sello": "Mercúrio Música",
+   "genero": "MPB alternativa",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 26,
+     "pts": 1
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 39,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Como Asesinar a Felipes",
+   "disco": "Umbral",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Crise",
+   "disco": "Por favor, me perdoe. As más notícias finalmente chegaram",
+   "sello": "Lastro Musical",
+   "genero": "rock alternativo",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 32,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 49,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Edgar & Os Fita",
+   "disco": "Faz Frio Mas É Verão",
+   "sello": "Outra Música",
+   "genero": "rap, electrónica",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 34,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 35,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Isla Mujeres",
+   "disco": "Viaje inaugural",
+   "sello": "Toto Records",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 15,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 27,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Iza Tkm",
+   "disco": "i music listen",
+   "sello": "",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Juçara Marçal & Thais Nicodemo",
+   "disco": "Dessemelhantes",
+   "sello": "YB Music",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 37,
+     "pts": 1
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 38,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Maglore",
+   "disco": "Fluxo Natural",
+   "sello": "Loco Records",
+   "genero": "rock, MPB",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 18,
+     "pts": 1
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 25,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Mugre",
+   "disco": "Mugre",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 27,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Mujer Cebra",
+   "disco": "Inhibidor",
+   "sello": "Sony Music Entertainment Argentina",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 20,
+     "pts": 1
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 34,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "OGermano",
+   "disco": "VIRADA DE CHAVE",
+   "sello": "Ogef",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Ottopapi",
+   "disco": "Bala de Banana",
+   "sello": "Seloki Records",
+   "genero": "alternativo",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 27,
+     "pts": 1
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 30,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Pupillo",
+   "disco": "Pupillo",
+   "sello": "Amor In Sound",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 38,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "QuedaLivre",
+   "disco": "Seres Urbanos",
+   "sello": "DeckDisc",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "pelacritica",
+     "pos": 14,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Varanda",
+   "disco": "às vezes um sonho…",
+   "sello": "Selo Sesc Minas Musical",
+   "genero": "rock, MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 19,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 3,
+   "primeros": 0,
+   "rank": 89
+  },
+  {
+   "artista": "Aiko el Grupo",
+   "disco": "Señales brutales",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Chechi de Marcos",
+   "disco": "Ey, no molestes",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Criolo, Dino D'Santiago e Amaro Freitas",
+   "disco": "CRIOLO, AMARO E DINO",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Electrochongo",
+   "disco": "Generoso",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Fabiano do Nascimento",
+   "disco": "Vila",
+   "sello": "",
+   "genero": "clásica, jazz",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Las Áñez",
+   "disco": "Dualismo Mágico",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 6,
+     "pts": 2
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Lido Pimienta",
+   "disco": "Caribenya",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Olivia Rodrigo",
+   "disco": "you seem pretty sad for a girl so in love",
+   "sello": "Geffen Records",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 10,
+     "pts": 2
+    },
+    {
+     "lista": "ejez",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Sa!koro",
+   "disco": "una carta de amor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 8,
+     "pts": 2
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Tinashe",
+   "disco": "Popstar",
+   "sello": "A Nice Life / Atlantic Records",
+   "genero": "R&B, pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 9,
+     "pts": 2
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Zábaz",
+   "disco": "Flaneur",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 7,
+     "pts": 2
+    },
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 3,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 110
+  },
+  {
+   "artista": "Cain Culto",
+   "disco": "CULTO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "puntos": 3,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 121
+  },
+  {
+   "artista": "Daddy Yankee",
+   "disco": "La Postal",
+   "sello": "",
+   "genero": "reggaetón",
+   "fuentes": [
+    {
+     "lista": "consequence-latin",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "puntos": 3,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 121
+  },
+  {
+   "artista": "Arca",
+   "disco": "XXXXX",
+   "sello": "",
+   "genero": "electrónica experimental",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 33,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Asia Menor",
+   "disco": "Vaho",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 18,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Caliope Family",
+   "disco": "Emblema",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Cidade Dormitório",
+   "disco": "Cinema Bélico?",
+   "sello": "Matraca Records / YB Music",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 47,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "DEAFKIDS",
+   "disco": "CICATRIZES DO FUTURO",
+   "sello": "Neurot Recordings",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 46,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Diles Que No Me Maten",
+   "disco": "Escrito en agua",
+   "sello": "Moonlight Activities",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 15,
+     "pts": 1
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 22,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Draco Rosa",
+   "disco": "Olas de Luz",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 15,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Ed Maverick",
+   "disco": "Sin Agua Es Ruta Yerma (Vol. I y II)",
+   "sello": "",
+   "genero": "indie folk",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 30,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 49,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Erykah Badu, The Alchemist",
+   "disco": "Before The World Blows",
+   "sello": "",
+   "genero": "R&B, rap",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 16,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Exclusive Os Cabides",
+   "disco": "Feliz e Triste ao Mesmo Tempo",
+   "sello": "Independente",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 44,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "fasciolo",
+   "disco": "fasciolofía",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "FBC e BAKA",
+   "disco": "TAMBORES, CAFEZAIS, FUZIS, GUARANAS E OUTRAS BRASILIDADES",
+   "sello": "",
+   "genero": "rap, rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 26,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Isla de Caras",
+   "disco": "Cosquilla",
+   "sello": "Rock City",
+   "genero": "indie pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 37,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Ítallo",
+   "disco": "Catatau",
+   "sello": "Esfera / Loco Records",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 40,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "IZA",
+   "disco": "ZAZA",
+   "sello": "",
+   "genero": "pop, reggae",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 45,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Kidd Voodoo",
+   "disco": "Euforia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 17,
+     "pts": 1
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 40,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "La Estrategia del Caracol + Cámara Chilena de la Destrucción",
+   "disco": "El hambre y las ganas de comer",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 20,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Lisa María",
+   "disco": "Lisa María",
+   "sello": "Hora Cero Records",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 33,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "luci le",
+   "disco": "Niña Flor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Luiz Barata",
+   "disco": "Eterno Menino Levado",
+   "sello": "Torcicolo",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Nação Zumbi",
+   "disco": "Outro Carnaval",
+   "sello": "Babel",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 42,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Nirosta Steel",
+   "disco": "My Skyscraper",
+   "sello": "Ulyssa",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "ejez",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Oblomov",
+   "disco": "Questão de Fogo",
+   "sello": "Honey Bomb Records",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 21,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Ok Pirámides",
+   "disco": "Te llamamos",
+   "sello": "Indie Folks",
+   "genero": "indie, psicodelia",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 44,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Pedro Lanches",
+   "disco": "PEPO",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 19,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Pizza",
+   "disco": "Así es como se hace",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 18,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Roce de Mente",
+   "disco": "Vertientes, caminos, serpientes",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Ryan Fidelis",
+   "disco": "Tons de Marrom",
+   "sello": "Cuervo Musica",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 23,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Saramalacara",
+   "disco": "Mataderos",
+   "sello": "Interscope",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 19,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Seu Jorge",
+   "disco": "The Other Side",
+   "sello": "Amor in Sound / Black Service",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 24,
+     "pts": 1
+    },
+    {
+     "lista": "musicainstantanea",
+     "pos": 31,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Siempre No",
+   "disco": "El campamento de futbol y actuación del rey pelé",
+   "sello": "",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 11,
+     "pts": 1
+    },
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Teodioteodio",
+   "disco": "Echaremos el cielo abajo a patadas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 13,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Tiffany Day",
+   "disco": "HALO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 15,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Tomasito",
+   "disco": "Los Laureles",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 22,
+     "pts": 1
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "underscores",
+   "disco": "U",
+   "sello": "",
+   "genero": "pop, hyperpop",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 26,
+     "pts": 1
+    },
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Vera Fischer Era Clubber",
+   "disco": "VERAS II",
+   "sello": "",
+   "genero": "electrónica",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 37,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Vitor Araújo",
+   "disco": "Toró",
+   "sello": "Risco",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 30,
+     "pts": 1
+    },
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Viuda Federal",
+   "disco": "Gloria Morir",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Winona Riders",
+   "disco": "0%",
+   "sello": "Indie Folks",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 12,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Wrrn",
+   "disco": "Degradarse",
+   "sello": "Inerme Discos",
+   "genero": "emo",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 31,
+     "pts": 1
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 2,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 123
+  },
+  {
+   "artista": "Adios Adios",
+   "disco": "La cuchara caliente, la sopa fría",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "American Football",
+   "disco": "American Football (LP4)",
+   "sello": "Polyvinyl",
+   "genero": "emo",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 7,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Ana Tijoux & DJ Dacel",
+   "disco": "97 (EP)",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 8,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Austin TV",
+   "disco": "MA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Benjamín Walker",
+   "disco": "Presente (en Vivo)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Bruno Pernadas",
+   "disco": "Unlikely, maybe",
+   "sello": "",
+   "genero": "jazz, pop psicodélico",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 8,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Catalina y las Bordonas de Oro",
+   "disco": "La alegría de los que lloran",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Comevidrio",
+   "disco": "LOBOTOMÍA GRATIS",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 7,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Dano, Mir Nicolás, H de Perra & Cerounno",
+   "disco": "Tierras raras",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Error Vanessa",
+   "disco": "Indomable",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": 8,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "F600 y Leonino",
+   "disco": "Cobijo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 7,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Hidrogenesse",
+   "disco": "Variaciones Pombo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Índio da Cuíca",
+   "disco": "Zing Zing",
+   "sello": "QTV",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 8,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Kase.O",
+   "disco": "Camisa de Fuerza",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 7,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Kevin Morby",
+   "disco": "Little Wide Open",
+   "sello": "",
+   "genero": "indie folk",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Los Tres",
+   "disco": "XCLNT",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Mala Gestión",
+   "disco": "Hacemos lo que podemos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Manuela Ocampo",
+   "disco": "Ocasos y Albas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Mora Navarro",
+   "disco": "Revolución humana",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "My New Band Believe",
+   "disco": "My New Band Believe",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Pink Pablo",
+   "disco": "PINK LEMONADE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Raül Refree",
+   "disco": "La bola negra: Deluxe Edition",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 10,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Rodrigo Cuevas",
+   "disco": "Manual de belleza",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elmundo",
+     "pos": 7,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Sa!koro",
+   "disco": "Malabarista",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 9,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "Vic Deal",
+   "disco": "La senda de Hakim, vol. 1",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 6,
+     "pts": 2
+    }
+   ],
+   "puntos": 2,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 163
+  },
+  {
+   "artista": "28lexxx",
+   "disco": "28€",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "2hollis",
+   "disco": "Piruette",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Abelocain",
+   "disco": "Santiago no espera",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Abhir",
+   "disco": "Ultraswan",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Adam Tully",
+   "disco": "Cuartetos guitarreros II",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Adame DJ",
+   "disco": "Músicas Para Ouvir No After",
+   "sello": "Ones and Zeros",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 39,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Afrodisíaco",
+   "disco": "Palenque afrodisíaco",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Aïtawa",
+   "disco": "Pasaje",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alaíde Costa",
+   "disco": "Meu Vício na Dor de Amar Demais",
+   "sello": "Samba Rock",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 29,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alani",
+   "disco": "Brazylife",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alejandro Bordas",
+   "disco": "Mudanza",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alejandro Guyot",
+   "disco": "Gualicho de tango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alewya",
+   "disco": "Zero",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alice Caymmi",
+   "disco": "Caymmi",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 33,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Allegro",
+   "disco": "Unidades de medida",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Alles Club",
+   "disco": "O Disco do Luto (The Grief Album)",
+   "sello": "",
+   "genero": "rock instrumental",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Altertango",
+   "disco": "La saga de los márgenes",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "ÁMBAR",
+   "disco": "MARIPOSA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Anaïs Sylla",
+   "disco": "Exil",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Anderson Mário",
+   "disco": "Cicatrizes em beijos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Andrea Bejar",
+   "disco": "In bloom",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Anelis Assumpção",
+   "disco": "Anelis e o Favo Favorito",
+   "sello": "Taurina",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 28,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ángel Fernández",
+   "disco": "La misma canción, vol. I",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ania Ivania",
+   "disco": "Nubada",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 16,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Aníbal Berraute",
+   "disco": "Neopía",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Anitta",
+   "disco": "EQUILIBRIVM II",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Aq & Otta",
+   "disco": "Cocina por peso$",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 21,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Arde Bogotá",
+   "disco": "Manufacturas del Club de la Gente Sola",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 50,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Armand Hammer",
+   "disco": "Snakes & Ladders",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "ARPAK e Vici",
+   "disco": "TODO DURO VS HOLYFIELD",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Atilio",
+   "disco": "Tránsito",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Aure",
+   "disco": "Printemps",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Aya Ibeji",
+   "disco": "Ativação Travesty",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 41,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Babidi",
+   "disco": "Tape do Azulão",
+   "sello": "Sujoground",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 45,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bac",
+   "disco": "Blondie",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bad Gyal",
+   "disco": "Más cara",
+   "sello": "",
+   "genero": "reggaetón, dancehall",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 38,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Baja Killa",
+   "disco": "Rompecabezas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Balta",
+   "disco": "Ayer dijiste mañana",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bastro",
+   "disco": "Anónima Sociedad",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "BATOPILAS",
+   "disco": "CREMA DE SUEÑOS",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 34,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Battle of the Drums",
+   "disco": "Hamalali Wanigu",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bebé",
+   "disco": "Dissolução",
+   "sello": "Loco Records",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Belén Natalí",
+   "disco": "RÏO",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bianca y los cortados",
+   "disco": "También es tango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bic",
+   "disco": "Liminal",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Bill Orcutt, Mabe Fratti",
+   "disco": "Almost waking",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "By Storm",
+   "disco": "My Ghosts Go Ghost",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Caibo",
+   "disco": "La del sol amada",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Calle Cortada",
+   "disco": "Otro Espejismo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Canales Nacionales",
+   "disco": "Ruidos Modernos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Capricho",
+   "disco": "Losnene",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carín León",
+   "disco": "MUDA",
+   "sello": "",
+   "genero": "regional mexicano",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 12,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carlos Cabezas",
+   "disco": "Mil Cabezas (en vivo)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carlos Méndez",
+   "disco": "Parafernalia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carlos Rizzi",
+   "disco": "Todo objeto es ruina",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 13,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carlos Vives",
+   "disco": "El último disco Vol. 1",
+   "sello": "",
+   "genero": "vallenato, pop",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carmen Aciar",
+   "disco": "De amores y miedos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Carolina Minella",
+   "disco": "Besaré la memoria",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Catalina Ammaturo",
+   "disco": "I Just Wanna Make My Daddy Proud",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Cero",
+   "disco": "Yo Pray",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "César Angeleri, Nicolás Peyrat & Diego Aubía",
+   "disco": "París: Punto de partida",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Chococorn And The Sugarcanes",
+   "disco": "Todos Os Cães Merecem o Céu",
+   "sello": "+Um Hits",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Chu Chi Cha",
+   "disco": "Baila libre!",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Chúpame el Dedo",
+   "disco": "Nos Vemos el Próximo Año",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ciarán",
+   "disco": "Róisín",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ciegossordomudos",
+   "disco": "PILOTOAUTOMÁTICO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Clamor",
+   "disco": "Colisiones",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Clúster",
+   "disco": "Entre el progreso y el caboverdiano",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Cocanha",
+   "disco": "Flame Folclòre",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Coghlan",
+   "disco": "Hiper Coghlan",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Columpios al Suelo",
+   "disco": "Desarme en el aire",
+   "sello": "Sello Fisura",
+   "genero": "shoegaze, noise",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 26,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Conejo Esquizoide",
+   "disco": "Herbario (EP)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Congreso",
+   "disco": "Congreso Invita",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 21,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Cremilda Medina",
+   "disco": "Lágrima",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "crybaby!!",
+   "disco": "nadie que escuche crybaby!! merece respeto",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Cult of the Damned",
+   "disco": "SIMONY",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Cyano",
+   "disco": "reducción de daño",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 27,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dagmar Zuniga",
+   "disco": "In Filth Your Mystery Is Kingdom / Far Smile Peasant in Yellow Music",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dahi",
+   "disco": "Black Boy (Alternative)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Daniela Andrade",
+   "disco": "Oda",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Danny Ocean",
+   "disco": "babylona blue",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 27,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dante Spinetta",
+   "disco": "Día 3",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 11,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dayvan",
+   "disco": "antiespasmódico",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "De Mar & Río",
+   "disco": "Cantaré",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Deprisa",
+   "disco": "De haber sabido",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Desalmar",
+   "disco": "Desde la escollera",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Diego Jaar",
+   "disco": "Dominismo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Diiv",
+   "disco": "Zirp!",
+   "sello": "Fantasy Records",
+   "genero": "shoegaze",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dinner Party",
+   "disco": "Whatchu Bringing?",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "DJ URUTAU",
+   "disco": "Ornitofagia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Doctor Nativo",
+   "disco": "BarrioKandela",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dolores Solá",
+   "disco": "Corazón de perro",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Donny Graff",
+   "disco": "Muchas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Doppel Gangs",
+   "disco": "ZZZimón",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dry Cleaning",
+   "disco": "Secret Love",
+   "sello": "4AD",
+   "genero": "post-punk",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 43,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Dúo Ranas y Chino Laborde",
+   "disco": "Tangos redondos",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Duratierra",
+   "disco": "La Patria Viva: El folklórico vol. 2",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Easykid",
+   "disco": "Soy un fatalista",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Eazy Nolan",
+   "disco": "Bluemoon",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Eclipse Sonar",
+   "disco": "Antagonista",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Eddy Marcano y Jesús “Pingüino” González",
+   "disco": "Laguneando",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El Arkeólogo",
+   "disco": "Ventanas",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El Audaz Golpe",
+   "disco": "Piña Beso",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El Búho",
+   "disco": "Hogar",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El daño ya está hecho",
+   "disco": "Solo una vez",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El David Aguilar",
+   "disco": "VIGENTE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 28,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El Kuelgue",
+   "disco": "Díscolo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 13,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "El Maquinista",
+   "disco": "Florecer & Destruir",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 11,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Elaiyah",
+   "disco": "Por otra punta",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Elena",
+   "disco": "Nuevos Años Locos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Elif Sanchez, O Kwarteto",
+   "disco": "Así pues…",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "EMJAY",
+   "disco": "Pop pesado",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 46,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Enjoy Canoa & Lost Twin",
+   "disco": "Casi infinito",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Enzocerobulto",
+   "disco": "De vuelta solo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Erick Hervé",
+   "disco": "Un poco de odio",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Erik Urano",
+   "disco": "Stalker",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Espirl",
+   "disco": "luz azul",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 12,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Estela Ríos",
+   "disco": "Estela Ríos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Esterea",
+   "disco": "Cuando Amanezca",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Estoy Bien",
+   "disco": "A la distancia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Expektral",
+   "disco": "ELECTROMANIáTIKA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "f18",
+   "disco": "Quizás las horas suman meses",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Feid",
+   "disco": "EL GREEN PRINT: la saga (DISC 1) – FEID VS FERXXO",
+   "sello": "",
+   "genero": "reggaetón",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Felix Mul Yac FAMY",
+   "disco": "Sonidos y palabras del ayer",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fermín",
+   "disco": "El pacto con el diablo son las cosas que dejamos en el camino",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fernando Otero",
+   "disco": "Portal",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fillas de Cassandra",
+   "disco": "Tertúlia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fito Páez",
+   "disco": "Shine",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 13,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Flavio Rodríguez",
+   "disco": "Tornado",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "FLVCKKA",
+   "disco": "Hypercorridos Vol. 1",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fonso y las Paritarias",
+   "disco": "América del Futuro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fortuna",
+   "disco": "Corre la luna",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fossilization",
+   "disco": "Advent of Wounds",
+   "sello": "Everlasting Spew",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fother Muckers",
+   "disco": "Así se hace",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 22,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fotos Viejas",
+   "disco": "speranza peak",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fresno",
+   "disco": "Carta de Adeus",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 35,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fro!",
+   "disco": "#BIGSTEPPA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Froid",
+   "disco": "Humor Negro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "from",
+   "disco": "Furar hondo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Fundación Sonar y OSN",
+   "disco": "Caribe sinfónico",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gabriella Olivo",
+   "disco": "Reflexiones",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gallo Armado",
+   "disco": "La ciudad es nuestra",
+   "sello": "",
+   "genero": "sierreño",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Garúa",
+   "disco": "Bien pulenta",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gato 'e Monte",
+   "disco": "Perder la Casa en la Bolirana",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 21,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Genesis Owusu",
+   "disco": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gente Conversando",
+   "disco": "Suerte con eso",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gepe",
+   "disco": "ORO",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Getúlio Abelha",
+   "disco": "Autópsia+",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ghetto Kumbé",
+   "disco": "Cardones",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Girl Ultra",
+   "disco": "RRRomeo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 45,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gisela Magri",
+   "disco": "Viejo puente",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Gorillaz",
+   "disco": "The Mountain",
+   "sello": "Kong",
+   "genero": "pop alternativo",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Greg Freeman",
+   "disco": "All Set The Bone",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 13,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Grégory Privat",
+   "disco": "Darling",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Greta y las Voces",
+   "disco": "No Volver a Perder",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "guandu",
+   "disco": "Turvo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "gueersh",
+   "disco": "Macarrão de Guerrilha",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Guilherme Arantes",
+   "disco": "Interdimensional",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 16,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Guttman Tango Quintet",
+   "disco": "From another world",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "H de Perra & Cerounno",
+   "disco": "Superlativo",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hanna Hasen & NetoPro 2-11",
+   "disco": "Coraza",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hashi Duo",
+   "disco": "International waters",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "heavensouls",
+   "disco": "westside trapped",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 29,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Helado Tropical",
+   "disco": "Helado Tropical",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 13,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hélio Batalha",
+   "disco": "Testamentu",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hermanos Gutiérrez",
+   "disco": "Los ojos del cóndor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hernán Possetti",
+   "disco": "Presente",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hide Tyson",
+   "disco": "Presión charnega",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Hojas por el Barrio",
+   "disco": "Aún Que Sea",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Holanda, Pipo Pardellas",
+   "disco": "Sol Joven",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Honey Dijon",
+   "disco": "The Night Life",
+   "sello": "",
+   "genero": "house",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "III Puñales",
+   "disco": "Caldo cabezas",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Incluso Si Es Un Susurro Soviético",
+   "disco": "Uruguayan Sadness",
+   "sello": "Little Butterfly Records",
+   "genero": "post-punk",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Infinito Latente",
+   "disco": "Sem Início Nem Fim",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Inflorescencia",
+   "disco": "Inflorescencia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Insika",
+   "disco": "Toxic",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Isla Dorada",
+   "disco": "Te veo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Isma",
+   "disco": "Made In Cohab",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 50,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ismael Grossman",
+   "disco": "Tercera persona",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jaime Guevara",
+   "disco": "Versos inéditos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jara Bta",
+   "disco": "Jazz Substance",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Javier \"Cardenal\" Domínguez y Hernán Reinaudo",
+   "disco": "Engardelados",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Javier Jara",
+   "disco": "Our rhythms, our voices",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jeke Mamoneos & Esse Delgado",
+   "disco": "El precio del hachís en Estocolmo",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jerdin Lucas",
+   "disco": "Mosu wagiribudu",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "JEREMIAS",
+   "disco": "Notes from LATAM",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jessie Reyez",
+   "disco": "A LITTLE VENGEANCE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "João Gomes",
+   "disco": "Dominguinho Vol. 2",
+   "sello": "",
+   "genero": "piseiro",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 42,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Joaquina",
+   "disco": "Al romper la burbuja 2",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 26,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Johnny Doc & Allan Parrish",
+   "disco": "Otro cliente satisfecho",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Jovem Dionisio",
+   "disco": "Migalhas",
+   "sello": "",
+   "genero": "pop, rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 31,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juan Pablo Jofre",
+   "disco": "Tangofonus",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juan Penas",
+   "disco": "Festival de anécdotas",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juan Sebastián Delgado",
+   "disco": "Tangos imaginarios",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juan Villareal y Emiliano Messiez",
+   "disco": "Cruce",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juane Pellegrin",
+   "disco": "elige vida",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juanes",
+   "disco": "JuanesTeban",
+   "sello": "",
+   "genero": "pop rock",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 29,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Juicynise",
+   "disco": "El trap no es música",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Julieta Laso",
+   "disco": "Fabriquera",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "KAMARADA",
+   "disco": "DEFRENTEMAL",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Kane",
+   "disco": "Mientras miro las nubes muchos me leen sus cuentos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Kei Linch",
+   "disco": "La nena tiene una estrella",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Kelela",
+   "disco": "New Avatar",
+   "sello": "Warp Records",
+   "genero": "R&B, electrónica",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 22,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Kironimia",
+   "disco": "Cuando Las Manos Cantan",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Knats",
+   "disco": "A Great Day In Newcastle",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Kneecap",
+   "disco": "Fenian",
+   "sello": "Heavenly Recordings / PIAS",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Brígida Orquesta",
+   "disco": "CIUDAD DE PIEDRA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Ciudá nel Mar",
+   "disco": "Les lluces primeres",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Doña",
+   "disco": "Corrientes",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Memoria de Funes",
+   "disco": "Una Jugada",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Prima & Canter Beat",
+   "disco": "Victoria Boicot",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Prima, Canterbeat",
+   "disco": "VICTORIA BOICOT",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "La Real Academia",
+   "disco": "Odio Absoluto",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lalah Hathaway",
+   "disco": "Made In Chicago",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Larry June",
+   "disco": "Who Coppin",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Las Nietas del Charli",
+   "disco": "Un sol dentro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Latanya Alberto",
+   "disco": "Seen",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lello Bezerra",
+   "disco": "Matéria e Memória",
+   "sello": "Babel",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 34,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Leo Middea",
+   "disco": "Notícias de Puglia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lichi",
+   "disco": "Escuchen los sonidos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Like",
+   "disco": "Today Sounds Good",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lô Borges",
+   "disco": "A Estrada",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 43,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lorena Bracamonte",
+   "disco": "Pasaje",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Los Magos",
+   "disco": "1",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Los Nenez del Mixxxeo",
+   "disco": "Chuleria Mixxx",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Los Setas",
+   "disco": "ABAJO DE TODO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Los Skeepers",
+   "disco": "Algo va a pasar",
+   "sello": "",
+   "genero": "pop, electrónica",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Los Subtítulos",
+   "disco": "El Festival de Argumento",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Losa Radiante",
+   "disco": "Las piezas de mi dispositivo infinito",
+   "sello": "Anomalía Ediciones",
+   "genero": "math rock",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 49,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lourenço Rebetez",
+   "disco": "Língua Geral",
+   "sello": "",
+   "genero": "jazz",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 12,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lu Glass",
+   "disco": "En la ribera de la noche plutónica",
+   "sello": "Puddle Label",
+   "genero": "dream pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 38,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "$lum",
+   "disco": "Relatos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "$lum & xorevenge",
+   "disco": "RELATOS",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Lumtz",
+   "disco": "Tesoros",
+   "sello": "We All Speak in Poems",
+   "genero": "electrónica, ambient",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 45,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Luna Roja y las Guitarras Negras",
+   "disco": "Creyente",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Macha y el Bloque Depresivo",
+   "disco": "Bronceado de Cantina",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 12,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "M.A.D Fellaz",
+   "disco": "Tabogo Zoo",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maffliora",
+   "disco": "NUESTRA SEÑORA DE LOS NARANJOS",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 16,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Malena Rossi y Leo Chaura",
+   "disco": "Los mejores tangos del mundo",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maluma",
+   "disco": "Loco x Volver",
+   "sello": "",
+   "genero": "reggaetón",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 30,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maniobras",
+   "disco": "Paraficciones",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Mar Pujol",
+   "disco": "D’aquesta aigua no en beuré",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Marcelo Criminal",
+   "disco": "Falto de Consuelo y Oro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Mari Herzer",
+   "disco": "Rainbow Flick",
+   "sello": "Independente",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 32,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Marina Fages",
+   "disco": "Atalaya avalancha",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "indieclub",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Marina Mole",
+   "disco": "Azucrim",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Martín Delgado y Adrián Abonizio",
+   "disco": "Tangomorfosis",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Matias Aguayo",
+   "disco": "Anenoa",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 31,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maui",
+   "disco": "Muito Romântico",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maurício Pereira",
+   "disco": "O Dia da Girafa",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 29,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Maze 2k",
+   "disco": "Dicen que el patrón no volvió del ingenio",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "MC Ari & Mctemático",
+   "disco": "COMIDA PARA OVEJAS",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Melanie Santiler",
+   "disco": "Los cisnes",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Melly",
+   "disco": "Mais Forte Que a Dúvida",
+   "sello": "Slap",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Meridian Brothers, IMS",
+   "disco": "Ruido Tovar",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 17,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Metrika",
+   "disco": "Jane Doe in the dream house",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Mia Zeta",
+   "disco": "Donde Salir a Buscar",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Milagros Amud",
+   "disco": "Destino de tango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Milo J",
+   "disco": "La Jangada",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 21,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "MINTTT do Grelão",
+   "disco": "Mixtape de Prensa Hidráulica",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 11,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Minyo Crusaders",
+   "disco": "From Japan with love",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Modesto Cepeda",
+   "disco": "Cantos Kínder Bomba",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "mono guitarra",
+   "disco": "Canciones que no cuestan nada",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Monsieur Periné",
+   "disco": "Instrucciones para ser feliz",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 34,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ms Banks",
+   "disco": "SOUTH LDN LOVER GIRL",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Mujeres 3",
+   "disco": "A Buenos Aires",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Naimaculada",
+   "disco": "Acromatopsia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Naldo Ferrán",
+   "disco": "Herencia sin papeles",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nando García",
+   "disco": "Lover Man",
+   "sello": "",
+   "genero": "cantautor, indie folk",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nano Ferioli",
+   "disco": "Insolencia Tanguera",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nat Mendoza",
+   "disco": "Karakú",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nathy Peluso",
+   "disco": "CLUB GRASA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 37,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ñawpa Ñan",
+   "disco": "Tupay",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Negro Rudhy, Beli Remour y Makalister",
+   "disco": "No mesmo gueto que você me esqueceu",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Neokira",
+   "disco": "Bien, Gracias ¿Y Usted?",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Neva Pray",
+   "disco": "Los peores éxitos de Neva Pray el wn más pixulon",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nia Archives",
+   "disco": "Emotional Junglist",
+   "sello": "",
+   "genero": "jungle",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nilza Costa",
+   "disco": "Cantigas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Niños del Cerro",
+   "disco": "Algunos apuntes sobre la sociedad pastoril (EP)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Noelia José",
+   "disco": "Sin licencia",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Noelia Llorens “Titana”",
+   "disco": "Llum",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nu Genea",
+   "disco": "People of the moon",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Nuevos Ríos",
+   "disco": "Nuevos Ríos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Oblivion's Mighty Trash, Mañas Ru-fino",
+   "disco": "Mulatos & Mestizos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ocaso",
+   "disco": "Cándido",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Odisea Tango XXII",
+   "disco": "Y nosotros lo hemos matado",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ofilio Picón",
+   "disco": "El pan y la sal de la poesía",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Omar Courtz",
+   "disco": "Por si mañana no estoy",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Onemillonkisses y Freddy Moreno",
+   "disco": "Crónicas del Chugg",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "posdata",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "OP3RADOR",
+   "disco": "De Bermejo a Nueva Esperanza",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Orquesta Akokán",
+   "disco": "América!",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Orquesta Escuela Emilio Balcarce",
+   "disco": "25 años",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Orquesta Invisible",
+   "disco": "Huella",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Orquesta Típica Di Pasquale",
+   "disco": "¿Qué pasa con la música popular, hoy?",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Os Amantes",
+   "disco": "Amar, AMOR!",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Oscar Fernández",
+   "disco": "Libre soñador",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pablo Gignoli",
+   "disco": "Cosmopolitango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pablo Jaurena",
+   "disco": "Fueyerías",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pablo y Los Ciervos Dorados",
+   "disco": "Vino",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 12,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pachu",
+   "disco": "Daniel",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Paloma Morphy",
+   "disco": "Morphys",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Paul Beaubrun",
+   "disco": "Vertières",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Paula Prieto",
+   "disco": "TEMPORAL, LP",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pedro Capó",
+   "disco": "Fulanito",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 16,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pedro Mizutani",
+   "disco": "Nova bossa: aquele abraço aos ratos vivos",
+   "sello": "Nice Guys / Délicieuse Records",
+   "genero": "MPB, indie pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 35,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Penyair",
+   "disco": "Desde abajo",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pezcuis",
+   "disco": "Todavía Puedo Salvar el Mundo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Phuyu y la Fantasma",
+   "disco": "Anticuecas subterráneas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Piba",
+   "disco": "Sistemático",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pielroja & Alka Produce",
+   "disco": "Brujería",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Piraña",
+   "disco": "Una ventana donde respirar",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "PISS",
+   "disco": "you made me / skin on linen",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Planes para una fuga",
+   "disco": "Elegía",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Portland",
+   "disco": "Arte Trágico",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Posguerra",
+   "disco": "Todos Extraños",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Possanti",
+   "disco": "PULGA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Pretoria",
+   "disco": "Tristeza Criolla",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Princesa Alba",
+   "disco": "Malagradecida",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Proyecto Deep Theo",
+   "disco": "Sesenta metros bajo tierra",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Puterrier",
+   "disco": "Putaria É Quase Amor",
+   "sello": "MSTT Records",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 33,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "QMAR",
+   "disco": "Orações Oferecidas a Estranhos",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Que Mal Te Sale Vivir",
+   "disco": "QUE MAL TE SALE VIVIR",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Quinteto Astor Piazzolla",
+   "disco": "Le Grand Tango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Quinteto Revolucionario + Silvio Zalambani",
+   "disco": "Piazzolla y más allá",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Racionais MC's",
+   "disco": "terradeninguem.com",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 44,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ralph Beaubrun",
+   "disco": "Identité(s)",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ramiro Boero Orquesta",
+   "disco": "La victoria del tango",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rancore",
+   "disco": "BRIO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rapsody",
+   "disco": "God Gotta Afro & Gold Hoops",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Raquel Dimantas",
+   "disco": "Cosmo Dorme",
+   "sello": "Coala Records",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "musicainstantanea",
+     "pos": 43,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "RAYE",
+   "disco": "THIS MUSIC MAY CONTAIN HOPE.",
+   "sello": "",
+   "genero": "pop, soul",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rebe",
+   "disco": "Tras el arcoíris",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rebelot",
+   "disco": "El oficio de morir y renacer",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rels B",
+   "disco": "love love FLAKK",
+   "sello": "",
+   "genero": "pop urbano",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 14,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rey Bichito",
+   "disco": "Bichophrenia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "ejez",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ricacosa",
+   "disco": "Mediavida",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rita Payés y Lucía Fumero",
+   "disco": "Rueda eterna",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ritorito",
+   "disco": "Tekkandan bby",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "ritorito, STEVIE LAFLAMA",
+   "disco": "TEkkADAN Bby",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Roc Marciano",
+   "disco": "Mount Marci II",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rod Roche",
+   "disco": "Síndrome del impostor",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Roël Calister",
+   "disco": "The work of songs",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Roman Roberts",
+   "disco": "Vos no llorás, SOLO PENSÁS EN AUTOS",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Romulo Fróes",
+   "disco": "Boneca Russa",
+   "sello": "",
+   "genero": "MPB",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 36,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rubén Blades",
+   "disco": "País portátil",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ruben Ramos",
+   "disco": "Los días de calor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Rxnde Akozta & Delle Digga",
+   "disco": "CREAMINAL",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ryan",
+   "disco": "Zafarrancho",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ryan Castro y J Balvin",
+   "disco": "OMERTA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 25,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "RØZ",
+   "disco": "SE ESTÁ HACIENDO TARDE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 48,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Safety Trance",
+   "disco": "sacrificio",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 15,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Salas Flaco",
+   "disco": "El show debe continuar",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Samba de Coco Raízes de Arcoverde",
+   "disco": "Toadas na serra da imaginação",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sampa The Great",
+   "disco": "Nu Zamrock",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "samuelpochi",
+   "disco": "Apócrifo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "visiones-incomunicadas",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sara Hebe",
+   "disco": "NEGOCIONISMO",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sarah Negra",
+   "disco": "Amor e magia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sari Carri",
+   "disco": "Peineta de oro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Scott y Los Pelmazos",
+   "disco": "Nadie es una isla",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Se picó tango",
+   "disco": "Vol. 2",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "segundos auxilios",
+   "disco": "Magnetocolonizacioncerebraldechipserroneospormetodosubtextilconfinesdepublicidadautomotriz",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Selene & Afromak",
+   "disco": "Humor negro",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "sha ray, DJ Haram",
+   "disco": "Critical Thot",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Shogun",
+   "disco": "Perro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "citylab",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Shoosh",
+   "disco": "Gringa Gringa",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Silvia Katz",
+   "disco": "Viniendo voy",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sílvia Pérez Cruz",
+   "disco": "Oral_abisal",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Simoncito",
+   "disco": "Tirar la casa por la ventana",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sofia Rei",
+   "disco": "Antónima",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Solok.Os",
+   "disco": "Rabbit Hole",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": 11,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Son Rompe Pera",
+   "disco": "Marimbazos de oro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Soprü",
+   "disco": "Cidade do Suor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "sorosoro",
+   "disco": "Eu e Você ou Tudo o que Eu Não Quero que Você Saiba",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sotomayor",
+   "disco": "WABI SABI",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 26,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Soui Uno",
+   "disco": "PUNTO DE QUIEBRE",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Sparklmami",
+   "disco": "In this body",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Stampida",
+   "disco": "Te prohibo olvidarme",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Superí",
+   "disco": "Las Noches Largas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Supermambo",
+   "disco": "Supermambo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Susana Baca",
+   "disco": "El viaje de la lengua",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Taliska",
+   "disco": "Henkō",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tangorra",
+   "disco": "En trance",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tayob J.",
+   "disco": "A beleza do erro",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Teo6s",
+   "disco": "@ME",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Teolucadamo",
+   "disco": "London trip the mixtape",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Teresinha Landeiro",
+   "disco": "Será que lhe descobres a poesia?",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Terminal Guadalupe",
+   "disco": "Ensaio Sobre a Urgência",
+   "sello": "",
+   "genero": "rock alternativo",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 28,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "The Camarada Tango Quartet",
+   "disco": "Lifemakers",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "The Strokes",
+   "disco": "Reality Awaits",
+   "sello": "RCA Records",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 20,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "The Warning",
+   "disco": "Everything's Falling",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 42,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "The Womack Sisters",
+   "disco": "The Womack Sisters",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tietê",
+   "disco": "Tâmisa",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tipa Tipo",
+   "disco": "Arquetipas",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tobe Nwigwe",
+   "disco": "THE BRIDGE",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tokischa",
+   "disco": "AMOR & DROGA",
+   "sello": "",
+   "genero": "dembow",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 32,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tomates en Verano",
+   "disco": "El Color del Mar",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Tori Inu",
+   "disco": "Hay algo sobre el reflejo del cielo en el pavimento mojado que no me deja pensar en algo que no seas tú",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "torrente, Juan One",
+   "disco": "Plutón",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 24,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Trip Tease",
+   "disco": "Durango",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 33,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "TRISOMÍA",
+   "disco": "ANHEDONIA",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Troubless & DJ Secio",
+   "disco": "Sacrificio",
+   "sello": "",
+   "genero": "rap",
+   "fuentes": [
+    {
+     "lista": "rap-sin-cuenta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Troye Sivan",
+   "disco": "She's the Best",
+   "sello": "Interscope",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 47,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Troylo Delay",
+   "disco": "Tangos del conurbano",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Ubu Reynold",
+   "disco": "Mambo",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "elenemigo-colombia",
+     "pos": 18,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Un poroto",
+   "disco": "Un poroto +",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Unidos X La Cumbia",
+   "disco": "Unidos X La Cumbia presenta: Adelantos y clásicos... Megamix de enganchados del ayer (y hoy) 2025-2026",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Utópico Amanecer",
+   "disco": "Onirícidio",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Vadik Barrón",
+   "disco": "Apocalipsis",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Vicente Colombo",
+   "disco": "Cómo Encontrar Hogar en Casa Ajena",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Villano Antillano",
+   "disco": "Ante el umbral del peligro no siento temor",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 43,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Violeta Castillo",
+   "disco": "Que siga la música",
+   "sello": "Sello Cazador",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 30,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Violins",
+   "disco": "Aguacêro",
+   "sello": "",
+   "genero": "rock",
+   "fuentes": [
+    {
+     "lista": "pelacritica",
+     "pos": 23,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Visiones",
+   "disco": "Visiones",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Vita",
+   "disco": "Vita's House",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "minutoindie",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Viva Belgrado",
+   "disco": "Mientras el Guadalquivir fluye y fluye y fluye",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "mehaceruido",
+     "pos": 28,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Vuelve el Tango",
+   "disco": "En vivo (homenaje a Alorsa)",
+   "sello": "",
+   "genero": "tango",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Weed 420",
+   "disco": "Olivia",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Westside Cowboy",
+   "disco": "It Goes On",
+   "sello": "Island Records",
+   "genero": "indie rock",
+   "fuentes": [
+    {
+     "lista": "indiehoy",
+     "pos": 29,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Whodamanny",
+   "disco": "Onda biloba",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Xartinreligion",
+   "disco": "El imperio de un bufón errante",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Xavi",
+   "disco": "Dosis",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 22,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Xeno Fernández",
+   "disco": "Belladonna",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "synicalclub",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Yami Safdie",
+   "disco": "Bienvenida de soltera",
+   "sello": "",
+   "genero": "pop",
+   "fuentes": [
+    {
+     "lista": "rollingstone-es",
+     "pos": 19,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Yerai Cortés",
+   "disco": "Popular",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "YEИDRY",
+   "disco": "Como agua",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Zara Colombo",
+   "disco": "Lengua madre",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "zambombazo",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  },
+  {
+   "artista": "Zé Pequeña",
+   "disco": "La Favorita de Dios",
+   "sello": "",
+   "genero": "",
+   "fuentes": [
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 1
+    }
+   ],
+   "puntos": 1,
+   "listas": 1,
+   "primeros": 0,
+   "rank": 188
+  }
+ ]
+}

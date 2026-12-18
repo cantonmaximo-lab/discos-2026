@@ -1,0 +1,11 @@
+# medio: Nuevo Voltaje
+# titulo: Mis mejores EP's peruanos del 2026
+# region: Perú
+# url: https://www.instagram.com/p/Dg-NJupAVh0/
+# tipo: ranked
+# nota: el posteo nombra a los artistas por su usuario de Instagram; "Homónimo" y "ST" se cargan con el nombre del artista
+1. Kiera Quispe - Pura Vanidad
+2. Razones para el Olvido - Razones para el Olvido
+3. Supertarde - Supertarde
+4. Audio Solenoide - Luz y Estrellas
+5. Cósmica Pop - Cielo
