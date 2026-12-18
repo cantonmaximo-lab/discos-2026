@@ -274,7 +274,7 @@ Matias Aguayo || CL
 Mau y Ricky || VE
 Maui || BR
 Maurício Pereira || BR
-MC Ari & Mctemático || CO
+MC Ari & Mctemático || CO,VE
 Melanie Santiler || CU
 Melly || BR
 Meridian Brothers, IMS || CO
@@ -328,7 +328,7 @@ samuelpochi || VE
 Sari Carri || PY
 Scott y Los Pelmazos || CL
 segundos auxilios || MX
-Selene & Afromak || CO
+Selene & Afromak || CO,VE
 Shogun || CL
 Siddhartha || MX
 Simoncito || CL
@@ -351,7 +351,7 @@ Trip Tease || MX
 Ubu Reynold || CO
 Unidos X La Cumbia || CL
 Vadik Barrón || BO
-Violeta Castillo || CL
+Violeta Castillo || CL,AR
 Violins || BR
 Vita || BR
 Weed 420 || CL
@@ -366,7 +366,7 @@ Cuando el Problema No Existe || CL
 Deadkings || CL
 Deathwards || CL
 Delatores || CL
-Geassassin, Solo Cadáver & Drama Theme || MX
+Geassassin, Solo Cadáver & Drama Theme || MX,VE
 Hateclash || CL
 Hermanos Espinoza || MX
 Los Peores de Chile || CL

@@ -12470,7 +12470,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "CO",
+   "pais": "CO,VE",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -14162,7 +14162,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "CO",
+   "pais": "CO,VE",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -14990,7 +14990,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "CL,AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -15396,7 +15396,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "MX",
+   "pais": "MX,VE",
    "puntos": 2,
    "listas": 1,
    "primeros": 0,

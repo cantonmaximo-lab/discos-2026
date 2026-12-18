@@ -234,7 +234,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     const P = new URLSearchParams(location.search);
     const pick = (v, ok, d) => ok.includes(v) ? v : d;
     const PAISES = {AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
-    const cuenta = {}; D.forEach(d => { if (d.pais) cuenta[d.pais] = (cuenta[d.pais] || 0) + 1; });
+    const cuenta = {}; D.forEach(d => { (d.pais || "").split(",").filter(Boolean).forEach(c => { cuenta[c] = (cuenta[c] || 0) + 1; }); });
     const sel = document.getElementById("pais");
     Object.keys(cuenta).filter(c => c !== "AR" && PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${cuenta[c]})`; sel.appendChild(o); });
     const dv = (P.get("disco") || "").toLowerCase();
@@ -257,7 +257,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     function view() {
       const rows = [];
       for (const d of D) {
-        if (state.disco === "todos" || state.disco === "la" ? !inScope(d.origen, state.disco) : d.pais !== state.disco.toUpperCase()) continue;
+        if (state.disco === "todos" || state.disco === "la" ? !inScope(d.origen, state.disco) : !(d.pais || "").split(",").includes(state.disco.toUpperCase())) continue;
         const f = d.fuentes.filter(s => inScope(L[s.lista].origen, state.listas));
         if (!f.length) continue;
         rows.push({ ...d, fuentes: f, puntos: f.reduce((t, s) => t + s.pts, 0), listas: f.length, primeros: f.filter(s => s.pos === 1).length });
