@@ -42,3 +42,8 @@ https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html || elpa
 https://www.binaural.es/destacados/50-mejores-discos-de-2026/ || binaural
 https://culturainquieta.com/musica/nuestros-30-discos-favoritos-de-2026/ || culturainquieta
 https://consequence.net/list/50-best-albums-of-2026/robyn-sexistential/ || consequence-general
+https://musicainstantanea.com.br/os-50-melhores-discos-internacionais-de-2026/ || musicainstantanea-intl
+https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026 || bandcamp-latin
+https://noiselessmusic.wordpress.com/2026/12/18/melhores-albuns-nacionais-de-2026/ || noiseless
+https://www.noize.com.br/50-discos-nacionais-2026 || noize
+https://www.nme.com/lists/end-of-year/best-albums-2026-3979017 || nme

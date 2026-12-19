@@ -1,0 +1,10 @@
+# medio: Música Instantânea
+# titulo: Os 50 Melhores Discos Internacionais de 2026 (solo discos iberoamericanos)
+# region: Brasil
+# url: https://musicainstantanea.com.br/os-50-melhores-discos-internacionais-de-2026/
+# tipo: ranked
+# origen: LA
+# total: 50
+14. Sueter7 - Todo Salió Bien En La Sencilla Villa Quién
+17. Inundaremos - Tanquemante
+33. Marina Herlop - Dja Dja
