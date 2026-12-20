@@ -249,7 +249,7 @@ footer .mark{color:#fff;justify-content:flex-start}
     const dv = (P.get("disco") || "").toLowerCase(), lv = (P.get("listas") || "").toLowerCase();
     const state = { disco: dv.length === 2 && cuenta[dv.toUpperCase()] ? dv : "todos",
       listas: lv === "ibero" || lv === "la" ? "ibero" : (lv.length === 2 && lcuenta[lv.toUpperCase()] ? lv : "todas") };
-    const PASO = 50; let lim = PASO;
+    const PASO = 25; let lim = PASO;
     q.value = (P.get("q") || "").slice(0, 100);
     document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === state[g.dataset.k]))));
     const syncSel = () => {
@@ -306,7 +306,7 @@ footer .mark{color:#fff;justify-content:flex-start}
       for (const r of rows) { const ok = terms.every(t => r.dataset.q.includes(t)); r.classList.toggle("off", !ok); if (ok) n++; r.classList.toggle("cut", ok && !terms.length && n > lim); }
       rankEl.querySelector(".empty").hidden = n > 0;
       const resto = terms.length ? 0 : n - lim, mb = document.getElementById("more");
-      mb.hidden = resto <= 0; if (resto > 0) mb.textContent = resto > PASO ? `Ver 50 discos más (quedan ${resto})` : `Ver los ${resto} discos que faltan`;
+      mb.hidden = resto <= 0; if (resto > 0) mb.textContent = resto > PASO ? `Ver ${PASO} discos más (quedan ${resto})` : `Ver los ${resto} discos que faltan`;
       qn.textContent = `${n} ${n === 1 ? "disco" : "discos"}`;
     }
     q.addEventListener("input", () => { filter(); syncUrl(); });
