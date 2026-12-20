@@ -10,13 +10,13 @@
 <meta property="og:title" content="Metalista 2026: los discos iberoamericanos del año según la crítica">
 <meta property="og:description" content="Las listas de fin de año de 2026 sumadas en un solo ranking de discos de Latinoamérica, España y Portugal, con el desglose de cada disco por lista.">
 <meta property="og:url" content="https://metalista.vercel.app/">
-<meta property="og:image" content="https://metalista.vercel.app/og.png?v=3">
+<meta property="og:image" content="https://metalista.vercel.app/og.png?v=4">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Metalista 2026, con las tapas de los tres primeros discos">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#B5DCC0">
+<meta name="theme-color" content="#1631B5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml"><link rel="icon" href="favicon.png?v=1" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
 <style>
 :root{color-scheme:light dark;
@@ -157,6 +157,91 @@ footer .mark{color:#fff;justify-content:flex-start}
   .bento{grid-template-columns:1fr;gap:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+/* Propuesta B · Vinilo de noche: azul cobalto, rosa chicle, serif grande, discos que asoman de las tapas */
+:root{--ground:#1631B5;--head:#1631B5;--card:#1D3AC6;
+  --ink:#FFFFFF;--text:#E3E8FF;--dim:#AEBBF5;--pink:#FF8FC4;
+  --violet:#FF8FC4;--deep:#FFFFFF;--deep-bg:#0B1A6E;--night:#0B1A6E;
+  --rule:rgba(255,255,255,.22);--sh:6px 6px 0 0 #0B1A6E;--sh-ink:8px 8px 0 0 #0B1A6E;
+  --disp:"Instrument Serif",Georgia,serif;--body:"Geist",system-ui,sans-serif;color-scheme:dark}
+body{background:var(--ground)}
+h1,h2,h3{font-weight:400;letter-spacing:-.01em;line-height:1}
+h2{font-size:clamp(2.6rem,6vw,4.6rem)}
+h2::first-letter,h1::first-letter{font-style:italic;color:var(--pink)}
+h3{font:600 1.05rem/1.2 var(--body);letter-spacing:-.01em}
+header{background:transparent;border-bottom:1px solid var(--rule)}
+header .wrap{padding-block:16px 12px}
+.mark{color:#fff;font:400 clamp(1.8rem,3.6vw,2.4rem)/1 var(--disp);letter-spacing:0}
+.mark svg circle:nth-child(1){fill:#0B0B10}.mark svg circle:nth-child(2),.mark svg circle:nth-child(3){stroke:#3a3a46}.mark svg circle:nth-child(4){fill:var(--pink)}
+nav{font:500 14px/1 var(--body)}nav a{color:var(--text)}nav a:hover{border-color:var(--pink);color:#fff}
+.sbtn{background:rgba(255,255,255,.12);color:#fff;border-radius:999px}
+:focus-visible{outline-color:var(--pink)}
+.intro{max-width:46rem;padding-block:52px 18px}
+.intro h1{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+.intro p{color:var(--text)}
+/* top 3: tapas con el vinilo asomando, de izquierda a derecha */
+.bento{gap:clamp(28px,5vw,64px);padding:36px 60px 12px 0}
+.c{background:transparent;box-shadow:none;overflow:visible}
+.c:hover{transform:none}
+.c .img{position:relative;overflow:visible;background:transparent;z-index:0}
+.c .img::after{content:"";position:absolute;z-index:-1;top:4%;bottom:4%;aspect-ratio:1;left:30%;border-radius:50%;
+  background:radial-gradient(circle,var(--pink) 0 15%,#0B0B10 15.5% 17%,#18181f 17.5% 26%,#0B0B10 26.5% 36%,#1c1c24 36.5% 46%,#0B0B10 46.5% 100%);transition:left .4s cubic-bezier(.2,1,.3,1)}
+.c:hover .img::after{left:46%}
+.c .img img,.c .img .ph{box-shadow:var(--sh);position:relative}
+.c .tx{padding:16px 0 0}
+.c .tag{background:transparent;color:var(--pink);font:italic 400 2.6rem/1 var(--disp);padding:0}
+.c h3{font:400 clamp(1.4rem,2.4vw,1.9rem)/1.05 var(--disp);color:#fff}
+.c .by,.c.top .by{color:var(--dim)}
+.c.top{background:transparent}
+.c.top .tag{color:#fff;background:var(--pink);color:#0B1A6E;padding:4px 12px 6px;border-radius:999px;font-size:2rem}
+#ranking{padding-top:72px}
+.lead p{color:var(--text)}
+.lbl{font:500 13px/1.2 var(--body);color:var(--dim)}
+.seg button,.seg select{border:1.5px solid rgba(255,255,255,.55);color:#fff;font:500 14px/1 var(--body);border-radius:999px}
+.seg select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E")}
+.seg button[aria-pressed=true],.seg select.on{background-color:var(--pink);border-color:var(--pink);color:#0B1A6E;box-shadow:none}
+.seg select.on{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1A6E' stroke-width='2'/%3E%3C/svg%3E")}
+.find .box{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.55);border-radius:999px;box-shadow:none;padding-left:8px}
+.find input{color:#fff}.find input::placeholder{color:var(--dim)}
+.find .n{font:500 13px var(--body)}
+/* filas: filetes finos, número en serif itálica, el disco asoma detrás de cada tapa */
+ol.rank{gap:0;border-top:1px solid var(--rule)}
+.row{background:transparent;box-shadow:none;border-bottom:1px solid var(--rule);grid-template-columns:4rem 96px minmax(0,1fr) auto auto;padding:14px 0}
+.rk{font:italic 400 2.6rem/1 var(--disp);color:var(--pink);letter-spacing:0}
+.cv{position:relative;overflow:visible;width:72px;height:72px;background:transparent;z-index:0}
+.cv::after{content:"";position:absolute;z-index:-1;top:5%;width:90%;aspect-ratio:1;left:28%;border-radius:50%;background:radial-gradient(circle,var(--pink) 0 16%,#0B0B10 17% 100%)}
+.cv img,.cv .ph{box-shadow:3px 3px 0 #0B1A6E}
+.t .al{font:400 1.5rem/1.05 var(--disp);letter-spacing:0;color:#fff}
+.t .ar{color:var(--text)}.t .lab{color:var(--dim)}
+.pts b{font:400 2rem/1 var(--disp);letter-spacing:0;color:#fff}
+.pts b small{font:500 12px var(--body);color:var(--dim)}
+.bar{background:rgba(255,255,255,.18);border-radius:9px;overflow:hidden}.bar i{background:var(--pink)}
+.tog{border:1.5px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;font:500 13px/1 var(--body);padding:0 16px}
+.tog[aria-expanded=true]{background:#fff;color:#0B1A6E}
+.row.first{background:var(--pink);color:#0B1A6E;border-radius:18px;padding-inline:16px;border:0}
+.row.first .rk,.row.first .t .al,.row.first .pts b{color:#0B1A6E}
+.row.first .t .ar,.row.first .t .lab,.row.first .pts span,.row.first .pts b small{color:#2a3a8f}
+.row.first .cv::after{background:radial-gradient(circle,#fff 0 16%,#0B0B10 17% 100%)}
+.row.first .bar{background:rgba(11,26,110,.2)}.row.first .bar i{background:#0B1A6E}
+.row.first .tog{border-color:#0B1A6E;color:#0B1A6E}.row.first .tog[aria-expanded=true]{background:#0B1A6E;color:#fff}
+.row.first .det li{border-color:rgba(11,26,110,.25)}
+.det .pos,.det .p{font:italic 400 18px var(--disp)}
+.det a{color:inherit}
+.empty{background:transparent;box-shadow:none}
+.more{border-radius:999px;background:var(--pink);border-color:var(--pink);color:#0B1A6E;box-shadow:none;font:500 16px/1 var(--body)}
+.more:hover{background:#fff;border-color:#fff}
+.method{background:#F7F3EE;color:#1a1f3d;border:0;box-shadow:var(--sh-ink);border-radius:22px}
+.method h2,.method h3{color:#0B1A6E}
+.method h2::first-letter{color:#E0479A}
+.method .scale li{border-color:rgba(11,26,110,.15)}
+.method .scale b{color:#E0479A;font:italic 400 1.6rem/1 var(--disp)}
+.srcs a{color:var(--pink)}
+footer{background:var(--night);color:var(--dim)}
+footer .mark{font-size:2rem}
+.socios span{color:var(--dim);font:500 13px var(--body);letter-spacing:0;text-transform:none}
+@media(max-width:860px){.bento{padding-right:40px}}
+@media(max-width:600px){.bento{grid-template-columns:1fr;padding-right:56px}.row{grid-template-columns:2.6rem 76px minmax(0,1fr) auto;gap:0 10px}.cv{width:56px;height:56px}.rk{font-size:2rem}.row.first{padding-inline:8px}}
 </style></head><body>
 
 <header>
