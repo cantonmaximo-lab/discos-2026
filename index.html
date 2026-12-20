@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Los discos de 2026 según la crítica</title>
+<title>Metalista 2026: los discos iberoamericanos del año según la crítica</title>
 <meta name="claude:search" content="Ranking agregado de discos de 2026 según las listas de fin de año de la crítica. Fondo verde claro, tarjetas con portada cuadrada y sombra dura verde oscuro, tipografía grotesca apretada, estilo revista musical independiente. Se puede filtrar por origen del disco y de las listas, buscar y abrir el desglose de cada disco por lista.">
-<meta name="description" content="Las listas de fin de año de 2026 sumadas en un solo ranking, con el desglose de cada disco por lista.">
+<meta name="description" content="Los discos iberoamericanos que aparecen en las listas de fin de año de la crítica, sumados en un solo ranking que se actualiza todos los días.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://discos-2026.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
-<meta property="og:title" content="Los discos de 2026 según la crítica">
+<meta property="og:title" content="Metalista 2026: los discos iberoamericanos del año según la crítica">
 <meta property="og:description" content="Las listas de fin de año de 2026 sumadas en un solo ranking de discos de Latinoamérica, España y Portugal, con el desglose de cada disco por lista.">
 <meta property="og:url" content="https://discos-2026.vercel.app/">
-<meta property="og:image" content="https://discos-2026.vercel.app/og.png?v=2">
+<meta property="og:image" content="https://discos-2026.vercel.app/og.png?v=3">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Los discos de 2026 según la crítica, con las tapas de los tres primeros">
+<meta property="og:image:alt" content="Metalista 2026, con las tapas de los tres primeros discos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#B5DCC0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -137,6 +137,13 @@ ol.rank{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
 footer{margin-top:72px;background:var(--night);color:#b8d6c1;padding-block:40px;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 footer .mark{color:#fff;justify-content:flex-start}
+.socios{display:flex;flex-direction:column;gap:12px}
+.socios span{font:700 12px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;color:#b8d6c1}
+.socios ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:18px 32px}
+.socios img{display:block;height:auto}
+.intro{text-align:center;padding-block:36px 6px;max-width:62ch;margin-inline:auto}
+.intro h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+.intro p{margin-top:16px;color:var(--text);font-size:1.02rem;line-height:1.55;text-wrap:pretty}
 .note{font-size:13px;color:var(--dim);margin-top:10px}
 
 @media(max-width:860px){
@@ -155,19 +162,22 @@ footer .mark{color:#fff;justify-content:flex-start}
 <header>
   <div class="wrap">
     <span aria-hidden="true"></span>
-    <a class="mark" href="#top" id="top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0A0A0B"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="3.4" fill="#B5DCC0"/></svg>Discos 2026</a>
+    <a class="mark" href="#top" id="top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0A0A0B"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#1E8A4C" stroke-width="1.2"/><circle cx="16" cy="16" r="3.4" fill="#B5DCC0"/></svg>Metalista 2026</a>
     <button class="sbtn" type="button" id="goSearch" aria-label="Buscar un disco"><svg viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 10.5 15 15" stroke="currentColor" stroke-width="2"/></svg></button>
     <nav aria-label="Secciones"><a href="#ranking">El ranking</a><a href="#metodo">Cómo se suman</a><a href="#listas">Las listas</a></nav>
   </div>
 </header>
 
 <main class="wrap">
-  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Los discos de 2026 según la crítica</h1>
+  <div class="intro">
+    <h1>Metalista 2026: los discos iberoamericanos del año según la crítica</h1>
+    <p>A fin de año, todos los medios de periodismo y crítica musical publican sus listas de los discos más destacados. Metalista 2026 es un proyecto que busca mapear los proyectos iberoamericanos que aparecen en esas listas. Se actualiza de forma diaria, incorporando nuevas publicaciones que incluyen proyectos musicales de Latinoamérica y la península Ibérica. Metalista 2026 es un proyecto de Revista Urbe, Revista Soja, Lúcuma y Ruido Criollo.</p>
+  </div>
   <div class="bento" id="bento"></div>
 
   <section id="ranking" aria-labelledby="rk-h">
     <div class="lead">
-      <h2 id="rk-h">Los discos de 2026 según la crítica</h2>
+      <h2 id="rk-h">El ranking</h2>
       <p>Los filtros vuelven a sumar los puntos con las listas elegidas. <a href="#metodo">Cómo se suman los puntos</a></p>
     </div>
     <div class="tools">
@@ -203,7 +213,13 @@ footer .mark{color:#fff;justify-content:flex-start}
 
 <footer>
   <div class="wrap">
-    <a class="mark" href="#top">Discos 2026</a>
+    <a class="mark" href="#top">Metalista 2026</a>
+    <div class="socios"><span>Un proyecto de</span>
+      <ul>
+        <li><img src="logos/urbe.png" alt="Revista Urbe" width="123" height="30"></li>
+        <li><img src="logos/soja.png" alt="Revista Soja" width="82" height="44"></li>
+        <li><img src="logos/lucuma.png" alt="Lúcuma" width="45" height="54"></li>
+      </ul></div>
     <p>Datos tomados de las listas publicadas por cada medio. <span id="upd"></span></p>
   </div>
 </footer>
