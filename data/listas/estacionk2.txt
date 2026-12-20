@@ -4,6 +4,7 @@
 # url: https://estacionk2.com/nota/185119/elegimos-los-10-discos-nacionales-del-2026/
 # tipo: unranked
 # origen: AR
+# pais: AR
 CA7RIEL & Paco Amoroso - Free Spirits
 Los Pericos - Inmortal
 Fito Páez - Shine

@@ -4,6 +4,7 @@
 # url: https://www.instagram.com/p/DgnOEflpYld/
 # tipo: unranked
 # origen: AR
+# pais: AR
 # nota: los primeros 10 tienen orden; del 11 en adelante no (81 discos en total)
 1. Sueter7 - Todo salió bien en la sencilla Villa Quién
 2. Feli Colina - LA OTRA MEJILLA

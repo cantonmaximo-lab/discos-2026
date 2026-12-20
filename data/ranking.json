@@ -9,6 +9,7 @@
    "url": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "US",
    "n": 8
   },
   {
@@ -19,6 +20,7 @@
    "url": "https://www.billboard.com/lists/mejores-albumes-musica-latina-2026-clasificados/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "US",
    "n": 26
   },
   {
@@ -29,6 +31,7 @@
    "url": "https://www.binaural.es/destacados/50-mejores-discos-de-2026/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 10
   },
   {
@@ -39,6 +42,7 @@
    "url": "https://citylab.link/esenciales/mejores-discos",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "CL",
    "n": 26
   },
   {
@@ -49,6 +53,7 @@
    "url": "https://consequence.net/list/50-best-albums-of-2026/robyn-sexistential/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "US",
    "n": 4
   },
   {
@@ -59,6 +64,7 @@
    "url": "https://consequence.net/list/best-latin-albums-of-2026/",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "US",
    "n": 10
   },
   {
@@ -69,6 +75,7 @@
    "url": "https://culturainquieta.com/musica/nuestros-30-discos-favoritos-de-2026/",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "ES",
    "n": 30
   },
   {
@@ -79,6 +86,7 @@
    "url": "https://www.instagram.com/p/DhC3cHfiBup/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 11
   },
   {
@@ -89,6 +97,7 @@
    "url": "https://www.dodmagazine.es/mejores-discos-nacionales-2026/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 30
   },
   {
@@ -99,6 +108,7 @@
    "url": "https://dantesabatto.substack.com/p/los-mejores-discos-de-2026",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 30
   },
   {
@@ -109,6 +119,7 @@
    "url": "https://youtu.be/rCO0iXUee8c",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "CO",
    "n": 25
   },
   {
@@ -119,6 +130,7 @@
    "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 10
   },
   {
@@ -129,6 +141,7 @@
    "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 8
   },
   {
@@ -139,6 +152,7 @@
    "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 3
   },
   {
@@ -149,6 +163,7 @@
    "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 5
   },
   {
@@ -159,6 +174,7 @@
    "url": "https://elritmodemisacontecimientos.blogspot.com/2026/12/mis-mejores-discos-latinoamericanos-de.html",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "",
    "n": 15
   },
   {
@@ -169,6 +185,7 @@
    "url": "https://www.instagram.com/p/DgvMwyEFMkC/",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 64
   },
   {
@@ -179,6 +196,7 @@
    "url": "https://estacionk2.com/nota/185119/elegimos-los-10-discos-nacionales-del-2026/",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 10
   },
   {
@@ -189,6 +207,7 @@
    "url": "https://florviva.substack.com/p/mis-50-discos-del-2026",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 51
   },
   {
@@ -199,6 +218,7 @@
    "url": "https://www.fracturaexpuesta.com.ar/gotan/50-nuevos-albumes-de-tango-que-definieron-2026/",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 50
   },
   {
@@ -209,6 +229,7 @@
    "url": "https://x.com/gadc333/status/2133846132610449447",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "ES",
    "n": 12
   },
   {
@@ -219,6 +240,7 @@
    "url": "https://indieclubargentina.com/los-20-discos-del-2026/",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 20
   },
   {
@@ -229,6 +251,7 @@
    "url": "https://indiehoy.com/listas/los-50-mejores-discos-de-2026/",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 50
   },
   {
@@ -239,6 +262,7 @@
    "url": "https://input.ink/musica/mejores-discos-argentinos-2026/",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 36
   },
   {
@@ -249,6 +273,7 @@
    "url": "https://www.instagram.com/p/DgnOEflpYld/",
    "tipo": "unranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 81
   },
   {
@@ -259,6 +284,7 @@
    "url": "https://youtu.be/6PBvOFmYnXg",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 1
   },
   {
@@ -269,6 +295,7 @@
    "url": "https://youtu.be/HxExb-mwmo0",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 11
   },
   {
@@ -279,6 +306,7 @@
    "url": "https://www.kexp.org/read/2026/12/18/50-essential-latin-alternative-releases-of-2026/",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "US",
    "n": 50
   },
   {
@@ -289,6 +317,7 @@
    "url": "https://www.latimes.com/delos/story/2026-12-15/10-best-latin-music-albums-2026-karol-g-julieta-venegas-diles-que-no-me-maten-trueno",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "US",
    "n": 10
   },
   {
@@ -299,6 +328,7 @@
    "url": "https://www.instagram.com/reel/DhEUsuugVNL/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "CL",
    "n": 5
   },
   {
@@ -309,6 +339,7 @@
    "url": "https://www.mehaceruido.com/2026/12/los-35-mejores-discos-en-espanol-2026-segun-mhr/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "MX",
    "n": 35
   },
   {
@@ -319,6 +350,7 @@
    "url": "https://minutoindie.com/50-melhores-discos-br-lancados-em-2026/",
    "tipo": "unranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 50
   },
   {
@@ -329,6 +361,7 @@
    "url": "https://musicainstantanea.com.br/os-50-melhores-discos-internacionais-de-2026/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 50
   },
   {
@@ -339,6 +372,7 @@
    "url": "https://musicainstantanea.com.br/os-50-melhores-discos-brasileiros-de-2026/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 50
   },
   {
@@ -349,6 +383,7 @@
    "url": "https://muzikalia.com/los-mejores-discos-nacionales-de-2026/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "ES",
    "n": 50
   },
   {
@@ -359,6 +394,7 @@
    "url": "https://www.instagram.com/p/DgtYbltkVpK/",
    "tipo": "unranked",
    "origen": "LA",
+   "pais": "CL",
    "n": 18
   },
   {
@@ -369,6 +405,7 @@
    "url": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "GB",
    "n": 50
   },
   {
@@ -379,6 +416,7 @@
    "url": "https://noiselessmusic.wordpress.com/2026/12/18/melhores-albuns-nacionais-de-2026/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 10
   },
   {
@@ -389,6 +427,7 @@
    "url": "https://www.noize.com.br/50-discos-nacionais-2026",
    "tipo": "unranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 51
   },
   {
@@ -399,6 +438,7 @@
    "url": "https://www.instagram.com/p/Dg-NJupAVh0/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "PE",
    "n": 5
   },
   {
@@ -409,6 +449,7 @@
    "url": "https://pelacritica.com.br/melhores-de-2026",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "BR",
    "n": 45
   },
   {
@@ -419,6 +460,7 @@
    "url": "https://revistaposdata.com/20-discos-de-iberoamerica-para-recordar-en-el-2026/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "",
    "n": 20
   },
   {
@@ -429,6 +471,7 @@
    "url": "https://elenemigo.substack.com/p/rap-sin-cuenta-2026",
    "tipo": "unranked",
    "origen": "LA",
+   "pais": "CO",
    "n": 46
   },
   {
@@ -439,6 +482,7 @@
    "url": "https://es.rollingstone.com/50-grandes-albumes-de-2026/",
    "tipo": "ranked",
    "origen": "LA",
+   "pais": "MX",
    "n": 50
   },
   {
@@ -449,6 +493,7 @@
    "url": "https://www.rollingstone.com/music/music-latin-lists/best-latin-albums-of-2026-1235669137/",
    "tipo": "ranked",
    "origen": "X",
+   "pais": "US",
    "n": 50
   },
   {
@@ -459,6 +504,7 @@
    "url": "https://www.instagram.com/p/DhEGL7tGkhC/",
    "tipo": "unranked",
    "origen": "LA",
+   "pais": "CL",
    "n": 63
   },
   {
@@ -469,6 +515,7 @@
    "url": "https://www.instagram.com/reel/DgnJ1YFg0c1/",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 10
   },
   {
@@ -479,6 +526,7 @@
    "url": "https://www.instagram.com/reel/Dg59OBmz7uD/",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 10
   },
   {
@@ -489,6 +537,7 @@
    "url": "https://visionesincomunicadas.substack.com/p/discos-favoritos-de-2026-iberoamericanos",
    "tipo": "ranked",
    "origen": "AR",
+   "pais": "AR",
    "n": 25
   },
   {
@@ -499,6 +548,7 @@
    "url": "https://zachary-jones.com/zambombazo/mejores-discos-2026/",
    "tipo": "unranked",
    "origen": "X",
+   "pais": "US",
    "n": 100
   }
  ],

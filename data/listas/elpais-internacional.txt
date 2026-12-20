@@ -4,6 +4,7 @@
 # url: https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html
 # tipo: ranked
 # origen: X
+# pais: ES
 3. Feli Colina - La otra mejilla
 8. Rawayana - ¿Dónde es el after?
 10. Diles Que No Me Maten - Escrito en agua

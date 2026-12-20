@@ -4,6 +4,7 @@
 # url: https://elenemigo.substack.com/p/rap-sin-cuenta-2026
 # tipo: unranked
 # origen: LA
+# pais: CO
 # nota: los primeros 25 lugares tienen orden; el resto va en orden alfabético. Se omiten canciones y "momentos" que no son discos (7, 13, 25 y varios de la segunda mitad)
 1. Faenna - Hasta mañanita si Dios quiere
 2. Guerrita & Manu Beats - Le salon des refusés

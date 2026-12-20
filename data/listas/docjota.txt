@@ -4,6 +4,7 @@
 # url: https://www.instagram.com/p/DhC3cHfiBup/
 # tipo: ranked
 # origen: X
+# pais: ES
 # genero: rap
 1. Guerrita & Manu Beats - Le salon des refusés
 2. Erik Urano - Stalker

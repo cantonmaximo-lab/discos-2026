@@ -4,6 +4,7 @@
 # url: https://x.com/gadc333/status/2133846132610449447
 # tipo: unranked
 # origen: X
+# pais: ES
 # genero: rap
 1. Erik Urano - Stalker
 2. Faenna - Hasta mañanita si Dios quiere

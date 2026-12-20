@@ -4,6 +4,7 @@
 # url: https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html
 # tipo: ranked
 # origen: X
+# pais: ES
 1. Ana Lua Caiano - Devagar Que A Vida É Corta
 2. Mexican Institute of Sound & Meridian Brothers - Ruido Tovar
 1. Marina Herlop - Dja Dja

@@ -4,6 +4,7 @@
 # url: https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026
 # tipo: unranked
 # origen: X
+# pais: US
 Los Gaiteros de San Jacinto, Fruko & Carmelo Torres - Madre Cumbia
 Los Thuthanaka - Wak'a
 Varios artistas (Future Rootz) - Cuban Beat & Fantasia (1970-1980)

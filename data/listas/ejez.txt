@@ -4,6 +4,7 @@
 # url: https://dantesabatto.substack.com/p/los-mejores-discos-de-2026
 # tipo: ranked
 # origen: AR
+# pais: AR
 30. Six Sex - ULTRA
 29. heavensouls - westside trapped
 28. AKRIILA - lucy miró al mundo y notó que está girando

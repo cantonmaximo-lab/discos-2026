@@ -4,6 +4,7 @@
 # url: https://citylab.link/esenciales/mejores-discos
 # tipo: ranked
 # origen: LA
+# pais: CL
 # nota: dos discos comparten el 1° puesto
 25. Gepe - ORO
 24. Niños del Cerro - Algunos apuntes sobre la sociedad pastoril (EP)

@@ -79,6 +79,10 @@ section{padding-block:56px 0}
 .seg select{min-height:40px;padding:0 34px 0 14px;border:2px solid var(--deep);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23164a2c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--deep);font:600 14px/1 var(--disp);border-radius:0;appearance:none;-webkit-appearance:none;cursor:pointer}
 .seg select.on{background-color:var(--violet);border-color:var(--violet);color:#fff;box-shadow:3px 3px 0 0 var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E")}
 .seg select option{color:#111;background:#fff}
+.more-wrap{display:flex;justify-content:center;margin-top:24px}
+.more{min-height:48px;padding:0 28px;border:2px solid var(--deep);background:var(--deep);color:#fff;font:700 16px/1 var(--disp);border-radius:0;box-shadow:4px 4px 0 0 var(--ink);cursor:pointer}
+.more:hover{background:var(--violet);border-color:var(--violet)}
+.row.cut{display:none}
 .seg button[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:3px 3px 0 0 var(--ink)}
 .find{flex:1 1 260px;display:grid;gap:8px}
 .find .box{display:flex;align-items:center;background:var(--card);border:2px solid var(--ink);box-shadow:var(--sh)}
@@ -168,13 +172,14 @@ footer .mark{color:#fff;justify-content:flex-start}
     </div>
     <div class="tools">
       <div class="fg"><span class="lbl" id="fl1">Origen del disco</span>
-        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><button type="button" data-v="la" aria-pressed="false">Latinoamérica</button><button type="button" data-v="ar" aria-pressed="false">Argentina</button><select id="pais" aria-label="Elegir un país"><option value="">Otro país…</option></select></div></div>
+        <div class="seg" data-k="disco" role="group" aria-labelledby="fl1"><button type="button" data-v="todos" aria-pressed="true">Iberoamérica</button><select id="pais" aria-label="Elegir el país del disco"><option value="">Por país…</option></select></div></div>
       <div class="fg"><span class="lbl" id="fl2">Listas que cuentan</span>
-        <div class="seg" data-k="listas" role="group" aria-labelledby="fl2"><button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="la" aria-pressed="false">Latinoamericanas</button><button type="button" data-v="ar" aria-pressed="false">Argentinas</button></div></div>
+        <div class="seg" data-k="listas" role="group" aria-labelledby="fl2"><button type="button" data-v="todas" aria-pressed="true">Todo el mundo</button><button type="button" data-v="ibero" aria-pressed="false">Iberoamérica</button><select id="lpais" aria-label="Elegir el país de las listas"><option value="">Por país…</option></select></div></div>
       <div class="find"><label class="lbl" for="q">Buscar</label>
         <div class="box"><input id="q" type="search" placeholder="Disco, artista, sello o medio" autocomplete="off"><span class="n" id="qn" aria-live="polite"></span></div></div>
     </div>
     <ol class="rank" id="rank"><li class="empty">Cargando…</li></ol>
+    <div class="more-wrap"><button type="button" class="more" id="more" hidden></button></div>
   </section>
 
   <section id="metodo" aria-labelledby="m-h">
@@ -233,15 +238,24 @@ footer .mark{color:#fff;justify-content:flex-start}
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
     const P = new URLSearchParams(location.search);
     const pick = (v, ok, d) => ok.includes(v) ? v : d;
-    const PAISES = {AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
+    const PAISES = {GB:"Reino Unido",US:"Estados Unidos",AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
     const cuenta = {}; D.forEach(d => { (d.pais || "").split(",").filter(Boolean).forEach(c => { cuenta[c] = (cuenta[c] || 0) + 1; }); });
     const sel = document.getElementById("pais");
-    Object.keys(cuenta).filter(c => c !== "AR" && PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${cuenta[c]})`; sel.appendChild(o); });
-    const dv = (P.get("disco") || "").toLowerCase();
-    const state = { disco: ["todos", "la", "ar"].includes(dv) || (dv.length === 2 && cuenta[dv.toUpperCase()]) ? dv : "todos", listas: pick(P.get("listas"), ["todas", "la", "ar"], "todas") };
+    Object.keys(cuenta).filter(c => PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${cuenta[c]})`; sel.appendChild(o); });
+    const IBERO = new Set(Object.keys(PAISES).filter(c => c !== "GB" && c !== "US"));
+    const lcuenta = {}; data.listas.forEach(l => { if (l.pais) lcuenta[l.pais] = (lcuenta[l.pais] || 0) + 1; });
+    const lsel = document.getElementById("lpais");
+    Object.keys(lcuenta).filter(c => PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${lcuenta[c]})`; lsel.appendChild(o); });
+    const dv = (P.get("disco") || "").toLowerCase(), lv = (P.get("listas") || "").toLowerCase();
+    const state = { disco: dv.length === 2 && cuenta[dv.toUpperCase()] ? dv : "todos",
+      listas: lv === "ibero" || lv === "la" ? "ibero" : (lv.length === 2 && lcuenta[lv.toUpperCase()] ? lv : "todas") };
+    const PASO = 50; let lim = PASO;
     q.value = (P.get("q") || "").slice(0, 100);
     document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === state[g.dataset.k]))));
-    const syncSel = () => { const v = state.disco.length === 2 && state.disco !== "la" && state.disco !== "ar" ? state.disco : ""; sel.value = v; sel.classList.toggle("on", !!v); };
+    const syncSel = () => {
+      const v = state.disco !== "todos" ? state.disco : ""; sel.value = v; sel.classList.toggle("on", !!v);
+      const w = state.listas.length === 2 ? state.listas : ""; lsel.value = w; lsel.classList.toggle("on", !!w);
+    };
     syncSel();
     let urlT;
     const syncUrl = () => { clearTimeout(urlT); urlT = setTimeout(() => {
@@ -252,13 +266,13 @@ footer .mark{color:#fff;justify-content:flex-start}
       const s = u.toString();
       history.replaceState(null, "", s ? "?" + s + location.hash : location.pathname + location.hash);
     }, 300); };
-    const inScope = (o, v) => v === "todos" || v === "todas" || (v === "ar" ? o === "AR" : o === "AR" || o === "LA");
+    const listaOk = l => state.listas === "todas" || (state.listas === "ibero" ? (l.origen === "AR" || l.origen === "LA" || IBERO.has(l.pais)) : l.pais === state.listas.toUpperCase());
 
     function view() {
       const rows = [];
       for (const d of D) {
-        if (state.disco === "todos" || state.disco === "la" ? !inScope(d.origen, state.disco) : !(d.pais || "").split(",").includes(state.disco.toUpperCase())) continue;
-        const f = d.fuentes.filter(s => inScope(L[s.lista].origen, state.listas));
+        if (state.disco !== "todos" && !(d.pais || "").split(",").includes(state.disco.toUpperCase())) continue;
+        const f = d.fuentes.filter(s => listaOk(L[s.lista]));
         if (!f.length) continue;
         rows.push({ ...d, fuentes: f, puntos: f.reduce((t, s) => t + s.pts, 0), listas: f.length, primeros: f.filter(s => s.pos === 1).length });
       }
@@ -289,21 +303,27 @@ footer .mark{color:#fff;justify-content:flex-start}
     function filter() {
       const rows = [...rankEl.querySelectorAll(".row")], terms = norm(q.value).trim().split(/\s+/).filter(Boolean);
       let n = 0;
-      for (const r of rows) { const ok = terms.every(t => r.dataset.q.includes(t)); r.classList.toggle("off", !ok); if (ok) n++; }
+      for (const r of rows) { const ok = terms.every(t => r.dataset.q.includes(t)); r.classList.toggle("off", !ok); if (ok) n++; r.classList.toggle("cut", ok && !terms.length && n > lim); }
       rankEl.querySelector(".empty").hidden = n > 0;
+      const resto = terms.length ? 0 : n - lim, mb = document.getElementById("more");
+      mb.hidden = resto <= 0; if (resto > 0) mb.textContent = resto > PASO ? `Ver 50 discos más (quedan ${resto})` : `Ver los ${resto} discos que faltan`;
       qn.textContent = `${n} ${n === 1 ? "disco" : "discos"}`;
     }
     q.addEventListener("input", () => { filter(); syncUrl(); });
     document.querySelectorAll(".seg").forEach(g => g.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-      state[g.dataset.k] = b.dataset.v; if (g.dataset.k === "disco") syncSel(); draw(); syncUrl();
+      state[g.dataset.k] = b.dataset.v; lim = PASO; syncSel(); draw(); syncUrl();
     }));
-    sel.addEventListener("change", () => {
-      if (!sel.value) return;
-      state.disco = sel.value; syncSel();
-      document.querySelectorAll('.seg[data-k="disco"] button').forEach(x => x.setAttribute("aria-pressed", "false"));
+    [[sel, "disco"], [lsel, "listas"]].forEach(([s, k]) => s.addEventListener("change", () => {
+      if (!s.value) return;
+      state[k] = s.value; lim = PASO; syncSel();
+      document.querySelectorAll(`.seg[data-k="${k}"] button`).forEach(x => x.setAttribute("aria-pressed", "false"));
       draw(); syncUrl();
+    }));
+    document.getElementById("more").addEventListener("click", () => {
+      const first = rankEl.querySelector(".row.cut"); lim += PASO; filter();
+      if (first) { const b = first.querySelector("button.tog"); if (b) b.focus({ preventScroll: true }); }
     });
     draw();
 

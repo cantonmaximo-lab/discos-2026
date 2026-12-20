@@ -4,6 +4,7 @@
 # url: https://www.noize.com.br/50-discos-nacionais-2026
 # tipo: unranked
 # origen: LA
+# pais: BR
 Alaíde Costa - Meu Vício na Dor de Amar Demais
 Alice Caymmi - Caymmi
 Amabbi - Crisálida

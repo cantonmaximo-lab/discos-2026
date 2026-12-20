@@ -4,6 +4,7 @@
 # url: https://www.mehaceruido.com/2026/12/los-35-mejores-discos-en-espanol-2026-segun-mhr/
 # tipo: ranked
 # origen: LA
+# pais: MX
 1. Perra Brava - ¡Tenga pa' que se entretenga!
 2. Rubio - Espero podamos ver un ovni juntos
 3. Buenos Vampiros - El Último Disparo

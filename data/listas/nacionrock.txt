@@ -4,6 +4,7 @@
 # url: https://www.instagram.com/p/DgtYbltkVpK/
 # tipo: unranked
 # origen: LA
+# pais: CL
 # genero: rock
 Teodioteodio - Echaremos el cielo abajo a patadas
 Chercán - Canto de silicio

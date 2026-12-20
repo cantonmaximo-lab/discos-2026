@@ -4,6 +4,7 @@
 # url: https://florviva.substack.com/p/mis-50-discos-del-2026
 # tipo: unranked
 # origen: AR
+# pais: AR
 Knats - A Great Day In Newcastle
 Faenna - Hasta Mañanita Si Dios Quiere
 Feli Colina - LA OTRA MEJILLA

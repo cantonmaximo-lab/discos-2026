@@ -4,6 +4,7 @@
 # url: https://www.instagram.com/p/DgvMwyEFMkC/
 # tipo: unranked
 # origen: AR
+# pais: AR
 Pretoria - Tristeza Criolla
 Dillom - La nueva violencia
 Bob Crous - BRUTO

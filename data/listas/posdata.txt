@@ -4,6 +4,7 @@
 # url: https://revistaposdata.com/20-discos-de-iberoamerica-para-recordar-en-el-2026/
 # tipo: ranked
 # origen: LA
+# pais: 
 20. María Arnal - AMA
 19. Nando García - Lover Man
 18. Onemillonkisses y Freddy Moreno - Crónicas del Chugg

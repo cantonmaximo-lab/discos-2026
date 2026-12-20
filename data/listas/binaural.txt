@@ -4,6 +4,7 @@
 # url: https://www.binaural.es/destacados/50-mejores-discos-de-2026/
 # tipo: ranked
 # origen: X
+# pais: ES
 13. El Diablo de Shanghai - Testamento
 21. MAQUINA. - BODY TRANSMISSION
 22. Ramper - Dos criaturas

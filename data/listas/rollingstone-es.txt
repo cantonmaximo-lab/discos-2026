@@ -4,6 +4,7 @@
 # url: https://es.rollingstone.com/50-grandes-albumes-de-2026/
 # tipo: ranked
 # origen: LA
+# pais: MX
 50. Arde Bogotá - Manufacturas del Club de la Gente Sola
 49. Ed Maverick - Sin agua es ruta yerma
 48. RØZ - SE ESTÁ HACIENDO TARDE

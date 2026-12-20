@@ -4,6 +4,7 @@
 # url: https://www.kexp.org/read/2026/12/18/50-essential-latin-alternative-releases-of-2026/
 # tipo: unranked
 # origen: X
+# pais: US
 # nota: ordenada por fecha de lanzamiento, no por ranking
 Amaro Freitas, Criolo & Dino D'Santiago - CRIOLO, AMARO E DINO
 Michael League, Pedrito Martínez & Antonio Sánchez - Elipsis

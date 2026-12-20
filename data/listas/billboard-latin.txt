@@ -4,6 +4,7 @@
 # url: https://www.billboard.com/lists/mejores-albumes-musica-latina-2026-clasificados/
 # tipo: ranked
 # origen: X
+# pais: US
 1. Rawayana - ¿Dónde es el after?
 2. CA7RIEL & Paco Amoroso - Free Spirits
 3. Quevedo - El Baifo

@@ -4,6 +4,7 @@
 # url: https://youtu.be/HxExb-mwmo0
 # tipo: ranked
 # origen: AR
+# pais: AR
 # genero: rap
 1. Faenna - Hasta mañanita si Dios quiere
 1. Guerrita & Manu Beats - Le salon des refusés

@@ -4,6 +4,7 @@
 # url: https://pelacritica.com.br/melhores-de-2026
 # tipo: ranked
 # origen: LA
+# pais: BR
 1. Os Garotin - Força da Juventude
 2. Bemti - Adeus Atlântico
 3. DJ Ramon Sucesso - Sexta dos Crias 2.0

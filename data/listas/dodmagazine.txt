@@ -4,6 +4,7 @@
 # url: https://www.dodmagazine.es/mejores-discos-nacionales-2026/
 # tipo: ranked
 # origen: X
+# pais: ES
 1. Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye
 2. EZEZEZ - Burubero
 3. Bernal - Vida y Milagros

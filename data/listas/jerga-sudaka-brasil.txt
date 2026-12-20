@@ -4,6 +4,7 @@
 # url: https://youtu.be/6PBvOFmYnXg
 # tipo: ranked
 # origen: AR
+# pais: AR
 # genero: rap
 4. Rincon Sapiência - Um Corpo Preto
 # menciones de honor de los conductores

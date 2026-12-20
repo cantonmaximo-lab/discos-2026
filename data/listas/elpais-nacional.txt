@@ -4,6 +4,7 @@
 # url: https://elpais.com/babelia/2026-12-12/los-50-mejores-discos-de-2026.html
 # tipo: ranked
 # origen: X
+# pais: ES
 1. Nacho Vegas - Vidas semipreciosas
 2. Faenna - Hasta mañanita si Dios quiere
 3. Jorge Drexler - Taracá

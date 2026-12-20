@@ -4,5 +4,6 @@
 # url: https://www.nme.com/lists/end-of-year/best-albums-2026-3979017
 # tipo: ranked
 # origen: X
+# pais: GB
 # total: 50
 40. Six Sex - Ultra
