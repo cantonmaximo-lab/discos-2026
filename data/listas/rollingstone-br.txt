@@ -1,0 +1,16 @@
+# medio: Rolling Stone Brasil
+# titulo: Os 100 melhores álbuns de 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://rollingstone.com.br/musica/100-melhores-albuns-de-2026/
+# tipo: ranked
+# origen: LA
+# pais: BR
+# total: 100
+6. Karol G - No Me Arrepiento de Sentir Tanto
+14. Chuwi - Libertad
+20. Álvaro Díaz - OMAKASE
+29. Fred again.. & LATIN MAFIA - 9 months & 50 hours
+57. AKRIILA - lucy miró al mundo y notó que está girando
+60. Trueno - TURR4ZO
+82. Mon Laferte - Femme Fatale Vol. 2
+100. Nsqk - Mosca

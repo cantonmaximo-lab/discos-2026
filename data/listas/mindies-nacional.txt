@@ -1,0 +1,37 @@
+# medio: Mindies
+# titulo: Los 30 mejores discos nacionales de 2026
+# region: España
+# url: https://www.mindies.es/especial/mejores-discos-nacionales-2026/
+# tipo: ranked
+# origen: X
+# pais: ES
+1. Marcelo Criminal - Falto de consuelo y oro
+2. Forma Norte - Coda
+3. Marina Herlop - Dja Dja
+4. Adiós Adiós - La cuchara caliente, la sopa fría
+5. damoridemort - Inés decía que
+6. Ensaña - Simonía
+7. Daga Voladora - La luna sobre el desierto
+8. Triángulo de Amor Bizarro - Mi catedral
+9. Puzzles y Dragones - Puzzles y Dragones no están hechos para este mundo
+10. From - Furar hondo
+11. YORCHH - y además insoportable
+12. Power Burkas - Amb la fi al davant
+13. Anna Ferrer - PA
+14. Ramper - Dos criaturas
+15. Hidrogenesse - Variaciones Pombo
+16. Comic Sans - Todas las cosas que nos salieron mal
+17. Basilisko - Basilisko
+18. Ferran Palau - Aniversari feliç
+19. Mar Pujol - D'aquesta aigua no en beuré
+20. Los Sara Fontan - Consuelo
+21. Hola Lis - Reformas
+22. Pablo y Los Ciervos Dorados - Vino
+23. Renaldo & Clara - L'encant
+24. Saguxar - Airea aldatu egin da
+25. Triple Ente - Desastres
+26. Aeronave Adolescente - Sueño con salones llenos
+27. La URSS - El uso de la fuerza
+28. cosas bien cosas mal - Volumen 3
+29. Seggs Tape - Seggs Tape
+30. Los Lagos de Hinault - Edad Antigua

@@ -48,3 +48,9 @@ https://noiselessmusic.wordpress.com/2026/12/18/melhores-albuns-nacionais-de-202
 https://www.noize.com.br/50-discos-nacionais-2026 || noize
 https://www.nme.com/lists/end-of-year/best-albums-2026-3979017 || nme
 https://www.kexp.org/read/2026/12/18/50-essential-latin-alternative-releases-of-2026/ || kexp
+https://rollingstone.com.br/musica/100-melhores-albuns-de-2026/ || rollingstone-br
+https://rollingstone.com.br/musica/os-50-melhores-albuns-de-rap-nacional-de-2026/ || rollingstone-br-rap
+https://www.mindies.es/especial/mejores-discos-nacionales-2026/ || mindies-nacional
+https://www.mindies.es/especial/mejores-discos-portugueses-2026/ || mindies-portugal
+https://www.elhilomusical.com/2026/12/discos-destacados-los-26-del-26-de-olga.html || elhilomusical
+https://vulni1000000.wordpress.com/2026/12/20/top-25-eps-of-2026-imo/ || vulni
