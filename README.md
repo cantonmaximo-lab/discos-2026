@@ -16,3 +16,8 @@ Los discos iberoamericanos del año según la crítica: ranking agregado de las 
 4. Correr `python3 scripts/build.py`, que regenera `data/ranking.json` y, con `scripts/prerender.py`, la versión estática del top 25 dentro de `index.html` (para buscadores y vistas previas) y `sitemap.xml`. No editar a mano lo que está entre los marcadores `<!--pre-->`, `<!--pre3-->`, `<!--srcs-->`, `<!--upd-->` y `<!--ld-->`.
 
 Diseño: "Vinilo de noche" (azul cobalto y rosa, Instrument Serif + Geist).
+
+## Seguridad
+
+- El JavaScript de la página está en `app.js` (no en `index.html`): la política de seguridad (CSP en `vercel.json`) no permite scripts en línea.
+- Las tipografías están en `fonts/` (sin Google Fonts): la página no carga nada de otros sitios. Si se suma un recurso externo, hay que agregarlo a la CSP.

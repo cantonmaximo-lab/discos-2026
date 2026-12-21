@@ -1,0 +1,6 @@
+scripts/
+__pycache__/
+*.pyc
+README.md
+.gitignore
+.nojekyll
