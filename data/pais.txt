@@ -203,7 +203,7 @@ Daniela Andrade || HN
 Danny Ocean || VE
 De Mar & Río || CO
 Deprisa || CL
-Diego Jaar || PR
+Diego Jaar || PR,DO
 DJ URUTAU || BR
 Doctor Nativo || GT
 Donny Graff || CL
@@ -412,7 +412,6 @@ Los Gaiteros de San Jacinto, Fruko & Carmelo Torres || CO
 Varios artistas (Future Rootz) || CU
 Los Thuthanaka || BO
 CRRDR || CO
-DA CRUZ || BR,PT
 Dinamarca || CL
 El Café Atómico || VE
 Los Mirlos || PE
@@ -462,3 +461,4 @@ chicoplastic || PY
 Daniela Lalita || PE
 lilen || CL
 Pico || MX
+Dano, Mir Nicolás, H de Perra & Cerounno || AR

@@ -9603,7 +9603,7 @@
     }
    ],
    "origen": "ES",
-   "pais": "ES",
+   "pais": "ES,AR",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -12248,8 +12248,8 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "BR,PT",
+   "origen": "PT",
+   "pais": "PT",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -12465,7 +12465,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "PR",
+   "pais": "PR,DO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
