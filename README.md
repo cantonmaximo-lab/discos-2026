@@ -1,6 +1,6 @@
-# Los discos de 2026 según la crítica
+# Metalista 2026
 
-Ranking agregado de las listas de fin de año de discos de 2026, con el desglose de cada disco por lista.
+Los discos iberoamericanos del año según la crítica: ranking agregado de las listas de fin de año, con el desglose de cada disco por lista. https://www.metalista.org/
 
 ## Cómo se suman los puntos
 
@@ -13,6 +13,6 @@ Ranking agregado de las listas de fin de año de discos de 2026, con el desglose
 1. Crear un archivo en `data/listas/` con la cabecera (`# medio:`, `# titulo:`, `# region:`, `# url:`, `# tipo: ranked|unranked`) y una línea por disco: `N. Artista - Disco || Sello` (sello opcional; sin número en listas sin orden).
 2. Si el mismo disco aparece escrito distinto, sumarlo a `data/alias.txt`.
 3. Géneros a mano en `data/discos.txt`.
-4. Correr `python3 scripts/build.py`, que regenera `data/ranking.json`.
+4. Correr `python3 scripts/build.py`, que regenera `data/ranking.json` y, con `scripts/prerender.py`, la versión estática del top 25 dentro de `index.html` (para buscadores y vistas previas) y `sitemap.xml`. No editar a mano lo que está entre los marcadores `<!--pre-->`, `<!--pre3-->`, `<!--srcs-->`, `<!--upd-->` y `<!--ld-->`.
 
-Diseño: tema Ribbon de [Hallmark](https://github.com/nutlope/hallmark).
+Diseño: "Vinilo de noche" (azul cobalto y rosa, Instrument Serif + Geist).

@@ -205,3 +205,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # versión estática del ranking dentro de index.html (SEO, vistas previas) + sitemap.xml
+    import subprocess, sys
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "prerender.py")], check=True)
