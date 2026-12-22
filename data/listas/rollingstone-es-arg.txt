@@ -1,0 +1,17 @@
+# medio: Rolling Stone en Español
+# titulo: Los 10 mejores discos argentinos de 2026
+# region: Argentina
+# url: https://es.rollingstone.com/arg-los-10-mejores-discos-argentinos-de-2026/
+# tipo: ranked
+# origen: LA
+# pais: MX
+1. BOM (Miranda!, Lali) - Bailar o morir
+2. Trueno - Turr4zo
+3. Dillom - La nueva violencia
+4. Feli Colina - La otra mejilla
+5. Camionero - Pruebas de Contacto
+6. Broke Carrey - Hijo del país
+7. Usted Señalemelo - Términos & condiciones
+8. Orion XL - Ictus
+9. Zé Pequeña - La Favorita de Dios
+10. Indio y los Fundamentalistas del Aire Acondicionado - En vivo Tandil 2016

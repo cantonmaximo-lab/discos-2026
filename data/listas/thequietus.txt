@@ -1,0 +1,11 @@
+# medio: The Quietus
+# titulo: Albums of the Year 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://thequietus.com/tq-charts/albums-of-the-year/best-music-2026-2/
+# tipo: ranked
+# origen: X
+# pais: GB
+# total: 100
+60. Marina Herlop - Dja Dja
+67. Bill Orcutt & Mabe Fratti - Almost Waking
+69. DEAFKIDS - CICATRIZES DO FUTURO

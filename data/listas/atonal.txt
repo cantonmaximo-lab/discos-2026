@@ -1,0 +1,16 @@
+# medio: Atonal
+# titulo: Los discos de 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://atonal.net/los-discos-de-2026/
+# tipo: ranked
+# origen: X
+# pais: ES
+# total: 30
+5. Bruno Pernadas - unlikely, maybe
+11. Tórtel - Los espíritus
+13. Loulu Gilberto - Loulu Gilberto
+20. Anni B Sweet - Alegría
+24. Hidrogenesse - Variaciones Pombo
+25. Pequeño Mal - Somos Pequeño Mal
+26. Chiva Flor - Queremos decir tanto
+27. Daga Voladora - La luna sobre el desierto
