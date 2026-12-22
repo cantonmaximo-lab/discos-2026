@@ -1,0 +1,58 @@
+# medio: Rockdelux
+# titulo: Los mejores discos nacionales de 2026
+# region: España
+# url: https://www.rockdelux.com/es/listas/2026--discos-nacionales
+# tipo: ranked
+# origen: X
+# pais: ES
+# total: 50
+1. La Estrella de David - Máximo || Sonido Muchacho
+2. Maria Arnal - Ama || Atlantic-Warner
+3. Marina Herlop - Dja Dja || Autoeditado
+4. Triángulo de Amor Bizarro - Mi catedral || Sonido Muchacho
+5. Erik Urano - Stalker || Sonido Muchacho
+6. Kiko Veneno - Precisamente || Subterfuge
+7. Sr. Chinarro - Las fuerzas y los cuerpos || Eclipse Melodies
+8. Hidrogenesse - Variaciones Pombo || Austrohúngaro
+9. Nacho Vegas - Vidas Semipreciosas || Oso Polita
+10. Rodrigo Cuevas - Manual de belleza || Sony
+11. Alcalá Norte - Dejémoslo como estaba || Balaunka
+12. Los Punsetes - Un Río De Angustia Desbocada || Sonido Muchacho
+13. Yerai Cortés - Popular || Sony
+14. Renaldo & Clara - L'Encant || Primavera Labels
+15. Daga Voladora - La luna sobre el desierto || Lovemonk
+16. Mayte Martín - In illo tempore || Nuevos Medios
+17. Adiós Adiós - La cuchara caliente, la sopa fría || Cimatario Fuexo
+18. OR - Music For Empty Stadiums || AD 93
+19. Anna Ferrer - PA || La Castanya
+20. Ferran Palau - Aniversari feliç || Hidden Track
+21. Clara Peya - Nuca || Hidden Track
+22. anti - vendedor ambulante de estrellas va por la avenida de espuma de mar || Autoeditado
+23. Cómo Vivir En El Campo - Tan lejos como esta tarde me lleve || El Genio Equivocado
+24. Pequeño Mal - Somos Pequeño Mal || El Genio Equivocado
+25. Los Enemigos - Canciones chulas || Mushroom Pillow
+26. Emak Bakia - A Thousand Loops of Samba Graffiti || Foehn
+27. Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye || Fueled By Salmorejo
+28. Emilia, Pardo y Bazán - Qué ha sido de los planes que hicimos anoche cuando estábamos borrachos || Mushroom Pillow
+29. Dellafuente - Brigado || MAAS-No Faavors
+30. María José Llergo - El juego || Sony
+31. Bad Gyal - Más cara || Interscope-Universal
+32. Aiko el Grupo - Señales Brutales || Primavera Labels
+33. Martin - La insolación || Universal
+34. mori - El Niño Bola || rusia-idk
+35. Guillem Gisbert - El detector de mentides || Ceràmiques Guzmán
+36. Marcelo Criminal - Falto de Consuelo y Oro || Sonido Muchacho
+37. Pablo y Los Ciervos Dorados - Vino || Humo Internacional
+38. La Casa Azul - Fauna subacuática || Elefant
+39. Mujeres - Es un dolor inexplicable || Sonido Muchacho
+40. La Ludwig Band - Pel barri es comenta || L'Animeta
+41. Audience - Periferia || Bidehuts
+42. Tórtel - Los espíritus || Autoeditado
+43. Cariño - Pop! Magic! Tragedy! || Sonido Muchacho-Universal
+44. Fangoria - La verdad o la imaginación || Warner
+45. from - Furar hondo || Humo Internacional
+46. dani dicostas - Amores pasajeros || El Volcán Música
+47. Amor Líquido - A ver si me despierto || La Castanya
+48. EZEZEZ - Burubero || LUME!
+49. paco te quiero - Hay un pez naranja en el suelo del metro || Helsinkipro
+50. Los Sara Fontan - Consuelo || Aloud

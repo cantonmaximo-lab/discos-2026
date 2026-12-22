@@ -1,0 +1,10 @@
+# medio: Sound & Vision (SV Música)
+# titulo: Los mejores 50 álbumes de 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://svmusica.com/2026/12/08/los-mejores-50-albumes-de-2026/
+# tipo: ranked
+# origen: LA
+# pais: MX
+# total: 50
+42. Distimia Agoragóbica - Mi último aliento
+48. Diles Que No Me Maten - Escrito en agua
