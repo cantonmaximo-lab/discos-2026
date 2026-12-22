@@ -1,57 +1,58 @@
 # Artista - Disco || url de la portada || OK|DUDA|MANUAL|NO || coincidencia en Deezer (solo DUDA/NO)
 Feli Colina - La otra mejilla || https://cdn-images.dzcdn.net/images/cover/600e6fd5864cf00ee31a7559b14ad00e/250x250-000000-80-0-0.jpg || OK
-Marina Herlop - Dja Dja || https://cdn-images.dzcdn.net/images/cover/11f820391ec48211c9a501490a8b6d59/250x250-000000-80-0-0.jpg || OK
-AKRIILA - lucy miró al mundo y notó que está girando || https://cdn-images.dzcdn.net/images/cover/a4cb3d5c69d74dc107f25df635a3e9c7/250x250-000000-80-0-0.jpg || OK
 Jorge Drexler - Taracá || https://cdn-images.dzcdn.net/images/cover/34493959a436f008ddf46e1c60e3f656/250x250-000000-80-0-0.jpg || OK
+AKRIILA - lucy miró al mundo y notó que está girando || https://cdn-images.dzcdn.net/images/cover/a4cb3d5c69d74dc107f25df635a3e9c7/250x250-000000-80-0-0.jpg || OK
+Marina Herlop - Dja Dja || https://cdn-images.dzcdn.net/images/cover/11f820391ec48211c9a501490a8b6d59/250x250-000000-80-0-0.jpg || OK
 Dillom - La nueva violencia || https://cdn-images.dzcdn.net/images/cover/ce38db70b41762c122cbc5edb27c7053/250x250-000000-80-0-0.jpg || OK
 sueter7 - Todo salió bien en la sencilla Villa Quién || https://cdn-images.dzcdn.net/images/cover/4dc7c9a5d0e4767d583b43066d702b48/250x250-000000-80-0-0.jpg || OK
 Inundaremos - Tanquemante || https://cdn-images.dzcdn.net/images/cover/5ae9be4576337453299c22c74aaf43b5/250x250-000000-80-0-0.jpg || OK
+CA7RIEL & Paco Amoroso - Free Spirits || https://cdn-images.dzcdn.net/images/cover/d1d41220b7a8c471a6f70077d8947759/250x250-000000-80-0-0.jpg || OK
 Faenna - Hasta mañanita si Dios quiere || https://cdn-images.dzcdn.net/images/cover/63d49284ff64e622499a7a24c2916c50/250x250-000000-80-0-0.jpg || OK
 Antropoceno - No ritmo da Terra || https://cdn-images.dzcdn.net/images/cover/7e842776d478a5bce8a3d287e4d4888b/250x250-000000-80-0-0.jpg || OK
-CA7RIEL & Paco Amoroso - Free Spirits || https://cdn-images.dzcdn.net/images/cover/d1d41220b7a8c471a6f70077d8947759/250x250-000000-80-0-0.jpg || OK
+Trueno - Turr4zo || https://cdn-images.dzcdn.net/images/cover/056581d10a0139922df04ffb4e621fda/250x250-000000-80-0-0.jpg || OK
+Chuwi - Libertad || https://cdn-images.dzcdn.net/images/cover/142095ab54df310d430bcf964dfa8f4f/250x250-000000-80-0-0.jpg || OK
 AgusFortnite2008 & Stiffy - Perdiendo rasgos adolescentes || https://cdn-images.dzcdn.net/images/cover/8ee34ec597c6299a2a0136fe8b0714c6/250x250-000000-80-0-0.jpg || OK
 Hesse Kassel - Morir saltando || https://cdn-images.dzcdn.net/images/cover/0b757cc4063467cdf3292cb2c8fa26ae/250x250-000000-80-0-0.jpg || OK
 Broke Carrey - Hijo del país || https://cdn-images.dzcdn.net/images/cover/7d2abf111b49bcb6bc32dcc6ba76ecde/250x250-000000-80-0-0.jpg || OK
 Triángulo de Amor Bizarro - Mi catedral || https://cdn-images.dzcdn.net/images/cover/76fefb4bca06e36a4c6c5fa622b519cd/250x250-000000-80-0-0.jpg || OK
-Trueno - Turr4zo || https://cdn-images.dzcdn.net/images/cover/056581d10a0139922df04ffb4e621fda/250x250-000000-80-0-0.jpg || OK
 Karol G - No Me Arrepiento de Sentir Tanto || https://cdn-images.dzcdn.net/images/cover/f794dd1931dac42fc13f938850b686c6/250x250-000000-80-0-0.jpg || OK
-Chuwi - Libertad || https://cdn-images.dzcdn.net/images/cover/142095ab54df310d430bcf964dfa8f4f/250x250-000000-80-0-0.jpg || OK
+Mon Laferte - Femme Fatale Vol. 2 || https://cdn-images.dzcdn.net/images/cover/de0dfbc95a7e2ad688bd0fc667a16258/250x250-000000-80-0-0.jpg || OK
 Camionero - Pruebas de Contacto || https://cdn-images.dzcdn.net/images/cover/90831216fd5c37cee9a03b0e463412bb/250x250-000000-80-0-0.jpg || OK
+Promo x Cierre - Cómo conseguir wachas || https://cdn-images.dzcdn.net/images/cover/db40aa1339a40f969bd0d6188c3d4eb7/250x250-000000-80-0-0.jpg || OK
 Fred again.. & LATIN MAFIA - 9 months & 50 hours || https://cdn-images.dzcdn.net/images/cover/b945dcfb50bf0dea43fddbb196c5bd12/250x250-000000-80-0-0.jpg || OK
 Diles Que No Me Maten - Escrito en agua || https://cdn-images.dzcdn.net/images/cover/ea443dd0d5ff9d1069f802949bd32a47/250x250-000000-80-0-0.jpg || OK
 Álvaro Díaz - OMAKASE || https://cdn-images.dzcdn.net/images/cover/583c82718a93d30b475c8f5bb73c273a/250x250-000000-80-0-0.jpg || OK
 Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye || https://cdn-images.dzcdn.net/images/cover/7ca08b20c8a6f279e6b15c5b54982f6c/250x250-000000-80-0-0.jpg || OK
 Maria Arnal - Ama || https://cdn-images.dzcdn.net/images/cover/2cca0103db9d2c09fe4a493b199c4426/250x250-000000-80-0-0.jpg || OK
-Mon Laferte - Femme Fatale Vol. 2 || https://cdn-images.dzcdn.net/images/cover/de0dfbc95a7e2ad688bd0fc667a16258/250x250-000000-80-0-0.jpg || OK
 Anitta - EQUILIBRIVM (I and II) || https://cdn-images.dzcdn.net/images/cover/551cb5502b2de3c54cc781314a16cd6c/250x250-000000-80-0-0.jpg || OK
 Buenos Vampiros - El último disparo || https://cdn-images.dzcdn.net/images/cover/351963cd9fbb640730d944b7a565d3c3/250x250-000000-80-0-0.jpg || OK
+Zé Pequeña - A todo ritmo || https://cdn-images.dzcdn.net/images/cover/f2373c5faeb79e8ec174ae2b7302efd5/250x250-000000-80-0-0.jpg || OK
 Guerrita & Manu Beats - Le salon des refusés || https://cdn-images.dzcdn.net/images/cover/f23a0c8e15cd565543b341e87d823987/250x250-000000-80-0-0.jpg || OK
 Kiko Dinucci - Medusa || https://cdn-images.dzcdn.net/images/cover/e63bbdbc322d02f6a5fd7aec44a4e6cb/250x250-000000-80-0-0.jpg || OK
 Six Sex - Ultra || https://cdn-images.dzcdn.net/images/cover/df5c8758b466c95613a94c02b9ac603a/250x250-000000-80-0-0.jpg || OK
 Alcalá Norte - Dejémoslo como estaba || https://cdn-images.dzcdn.net/images/cover/b06d76b402001a685da8a0d6f19987d6/250x250-000000-80-0-0.jpg || OK
-Promo x Cierre - Cómo conseguir wachas || https://cdn-images.dzcdn.net/images/cover/db40aa1339a40f969bd0d6188c3d4eb7/250x250-000000-80-0-0.jpg || OK
 Teodioteodio - Echaremos el cielo abajo a patadas || https://cdn-images.dzcdn.net/images/cover/d09c069ba5f1b18b6b7bc08547d48541/250x250-000000-80-0-0.jpg || OK
+Rawayana - ¿Dónde es el after? || https://cdn-images.dzcdn.net/images/cover/a660228b6d2cfb1eda27593a3ff21ce9/250x250-000000-80-0-0.jpg || OK
 Aiko el grupo - Señales Brutales || https://cdn-images.dzcdn.net/images/cover/b798e96e6e56bf2060fec75d4c8cdde4/250x250-000000-80-0-0.jpg || OK
 BOM (Miranda!, Lali) - Bailar o morir || https://cdn-images.dzcdn.net/images/cover/45aeb25377f0e31a510a39f69ed1645f/250x250-000000-80-0-0.jpg || OK
 Bestia Bebé - Yendo rápido a ningún lugar || https://cdn-images.dzcdn.net/images/cover/11db1d4a052380b974e7537575ef9205/250x250-000000-80-0-0.jpg || OK
 Roce de Mente - Vertientes, caminos, serpientes || https://cdn-images.dzcdn.net/images/cover/27c165b9aa387c05876c909685ed5a31/250x250-000000-80-0-0.jpg || OK
+Ana Milagros - INSIDE DESIGN || https://cdn-images.dzcdn.net/images/cover/bae39ce4ca17a067e57e6fe9f5fa3662/250x250-000000-80-0-0.jpg || OK
 El Diablo de Shanghai - Testamento || https://cdn-images.dzcdn.net/images/cover/04ac6c9694862b25aaa71bc92e9a135d/250x250-000000-80-0-0.jpg || OK
-Rawayana - ¿Dónde es el after? || https://cdn-images.dzcdn.net/images/cover/a660228b6d2cfb1eda27593a3ff21ce9/250x250-000000-80-0-0.jpg || OK
 Julieta Venegas - Norteña || https://cdn-images.dzcdn.net/images/cover/cf7ffd86bdd8ea3730e08889831e5d5e/250x250-000000-80-0-0.jpg || OK
 Bia Soull - Pornografia Auditiva || https://cdn-images.dzcdn.net/images/cover/84398fa3c9eefca10bfb0ae959e9018e/250x250-000000-80-0-0.jpg || OK
 Adiós Adiós - La cuchara caliente, la sopa fría || https://cdn-images.dzcdn.net/images/cover/7fb279e991fc6eef6be35bfdb920d1d7/250x250-000000-80-0-0.jpg || OK
 Hidrogenesse - Variaciones Pombo || https://cdn-images.dzcdn.net/images/cover/09b261de2c2c7fffdddaa7388f8cf2ec/250x250-000000-80-0-0.jpg || OK
-Zé Pequeña - A todo ritmo || https://cdn-images.dzcdn.net/images/cover/f2373c5faeb79e8ec174ae2b7302efd5/250x250-000000-80-0-0.jpg || OK
 Bernal - Vida y Milagros || https://cdn-images.dzcdn.net/images/cover/4edd146deb8b698f55a31796faa4fc54/250x250-000000-80-0-0.jpg || OK
 Erik Urano - Stalker || https://cdn-images.dzcdn.net/images/cover/ac2a324bd33ec7e6ea4991758998e430/250x250-000000-80-0-0.jpg || OK
 Asia Menor - Vaho || https://cdn-images.dzcdn.net/images/cover/4432f34272496dd22b97e19b57cab84d/250x250-000000-80-0-0.jpg || OK
 Tangolo Mangos - Pedagios Y Caronas || https://cdn-images.dzcdn.net/images/cover/2ed62da412e0157ee7d0503f442b4b3e/250x250-000000-80-0-0.jpg || OK
 Usted Señalemelo - Términos & condiciones || https://cdn-images.dzcdn.net/images/cover/fe83c733f5b2ce44cb1e1bd449f877b7/250x250-000000-80-0-0.jpg || OK
+EL DOSCIENTOSIETE - HABLO SOLO || https://cdn-images.dzcdn.net/images/cover/9938f3d26c6faedc7a55cb286bf32da8/250x250-000000-80-0-0.jpg || OK
 Francisca Valenzuela - Maldita || https://cdn-images.dzcdn.net/images/cover/4ee8eafeac4ffefd5ab18dbd474e62c6/250x250-000000-80-0-0.jpg || OK
 Mujer Cebra - Inhibidor || https://cdn-images.dzcdn.net/images/cover/34b23fad8b0f0fb5292c8c7534424e89/250x250-000000-80-0-0.jpg || OK
 Anni B Sweet - Alegría || https://cdn-images.dzcdn.net/images/cover/3c5cfa673c96b2071815def599307d96/250x250-000000-80-0-0.jpg || OK
 Quevedo - El Baifo || https://cdn-images.dzcdn.net/images/cover/2bce86d92eb6fa3d61f486caf8c85455/250x250-000000-80-0-0.jpg || OK
-Ana Milagros - INSIDE DESIGN || https://cdn-images.dzcdn.net/images/cover/bae39ce4ca17a067e57e6fe9f5fa3662/250x250-000000-80-0-0.jpg || OK
 CESRV, Febem, Fleezus - BRIME!!! || https://cdn-images.dzcdn.net/images/cover/ad03a7519063dbf4689648624fedffb7/250x250-000000-80-0-0.jpg || OK
 Pablo y Los Ciervos Dorados - Vino || https://cdn-images.dzcdn.net/images/cover/7066e4b597907c0ba7d4c2ef38d68c50/250x250-000000-80-0-0.jpg || OK
 La Estrategia del Caracol & Cámara Chilena de la Destrucción - El hambre y las ganas de comer || https://cdn-images.dzcdn.net/images/cover/4567a83420ba4f05d0463861c30b2728/250x250-000000-80-0-0.jpg || OK
@@ -67,7 +68,6 @@ Lido Pimienta - Caribenya || https://cdn-images.dzcdn.net/images/cover/f84f656bd
 El Príncipe Idiota - Carisma Secreto || https://cdn-images.dzcdn.net/images/cover/e547b12bb787798d8f01b52c918cd68b/250x250-000000-80-0-0.jpg || OK
 Juliana Linhares - Até Cansar o Cansaço || https://cdn-images.dzcdn.net/images/cover/630467cb1aee70613fa5bebd04f1c530/250x250-000000-80-0-0.jpg || OK
 Daga Voladora - La luna sobre el desierto || https://cdn-images.dzcdn.net/images/cover/347681e952b1b1b03d7c192663aaf556/250x250-000000-80-0-0.jpg || OK
-EL DOSCIENTOSIETE - HABLO SOLO || https://cdn-images.dzcdn.net/images/cover/9938f3d26c6faedc7a55cb286bf32da8/250x250-000000-80-0-0.jpg || OK
 Marina Fages - Atalaya avalancha || https://cdn-images.dzcdn.net/images/cover/3e33301c82618cb83faa3634b4019c4d/250x250-000000-80-0-0.jpg || OK
 Varanda - às vezes um sonho… || https://cdn-images.dzcdn.net/images/cover/b1751152069e4e741a1c90d6c7aadbfa/250x250-000000-80-0-0.jpg || OK
 Bruno Pernadas - Unlikely, maybe || https://cdn-images.dzcdn.net/images/cover/e626c60bad55a711373c1b7ecf83f010/250x250-000000-80-0-0.jpg || OK
@@ -75,6 +75,7 @@ Bruno Pernadas - Unlikely, maybe || https://cdn-images.dzcdn.net/images/cover/e6
 Pipiolas - Pipiolas || https://cdn-images.dzcdn.net/images/cover/f8a99001f48ce4dd8383cbc32bf8e21c/250x250-000000-80-0-0.jpg || OK
 Winona Riders - 0% || https://cdn-images.dzcdn.net/images/cover/86d39d6fc87eab7e00315bf0ba88f4dd/250x250-000000-80-0-0.jpg || OK
 La Prima & Canter Beat - Victoria Boicot || https://cdn-images.dzcdn.net/images/cover/1f957a2393ed80a01f54382760a4eabd/250x250-000000-80-0-0.jpg || OK
+Caliope Family - Emblema || https://cdn-images.dzcdn.net/images/cover/be7659132426b443d3f490c4d6a5c76b/250x250-000000-80-0-0.jpg || OK
 EZEZEZ - Burubero || https://cdn-images.dzcdn.net/images/cover/e020d2f241e4b16fbfe7a7d40e270768/250x250-000000-80-0-0.jpg || OK
 $lum & xorevenge - RELATOS || https://cdn-images.dzcdn.net/images/cover/117c6f519442db174dc7175be6093365/250x250-000000-80-0-0.jpg || OK
 Pedro Lanches - PEPO || https://cdn-images.dzcdn.net/images/cover/439153319dc7114129a6d081efb284b3/250x250-000000-80-0-0.jpg || OK
@@ -92,6 +93,7 @@ Zudizilla - Quintessência || https://cdn-images.dzcdn.net/images/cover/12160619
 Dante Spinetta - Día 3 || https://cdn-images.dzcdn.net/images/cover/4961cb5c0b5ad8c24a00abc984c15685/250x250-000000-80-0-0.jpg || OK
 Estoy Bien - A la distancia || https://cdn-images.dzcdn.net/images/cover/35cf9fb341323a09edb07f7688357ad7/250x250-000000-80-0-0.jpg || OK
 RaiNao - Marcriá || https://cdn-images.dzcdn.net/images/cover/d3c67488ad239e570b57cf4037e65279/250x250-000000-80-0-0.jpg || OK
+Tomasito - Los Laureles || https://cdn-images.dzcdn.net/images/cover/f373727716ae5aa991ee53e8a7f6a5d3/250x250-000000-80-0-0.jpg || OK
 Toundra - Siete || https://cdn-images.dzcdn.net/images/cover/9e169b7cfd43f804a457026a77013ae4/250x250-000000-80-0-0.jpg || OK
 Ana Lua Caiano - Devagar que a Vida É Curta || https://cdn-images.dzcdn.net/images/cover/829a23731df7af3951f41b11e0ce9009/250x250-000000-80-0-0.jpg || OK
 chicoplastic - mundo material || https://cdn-images.dzcdn.net/images/cover/e992ceabdd2e06a9101fe0aa59e1d0e6/250x250-000000-80-0-0.jpg || OK
@@ -142,7 +144,6 @@ Akapellah - La Cruz || https://cdn-images.dzcdn.net/images/cover/5b7b366090e1fb1
 Marcelo Criminal - Falto de Consuelo y Oro || https://cdn-images.dzcdn.net/images/cover/928a6eca52ca4f26aa073cff76c76c35/250x250-000000-80-0-0.jpg || OK
 Rashid - Cumulonimbus || https://cdn-images.dzcdn.net/images/cover/002ac2ecfead865ac293233e509161fb/250x250-000000-80-0-0.jpg || OK
 Bebé - Dissolução || https://cdn-images.dzcdn.net/images/cover/23ab5e2aa9272d1c35381eec26a9ec33/250x250-000000-80-0-0.jpg || OK
-Caliope Family - Emblema || https://cdn-images.dzcdn.net/images/cover/be7659132426b443d3f490c4d6a5c76b/250x250-000000-80-0-0.jpg || OK
 Carín León - Muda || https://cdn-images.dzcdn.net/images/cover/a6560a17a2ee539428bea32c6f1f46f8/250x250-000000-80-0-0.jpg || OK
 Chechi de Marcos - Ey, no molestes || https://cdn-images.dzcdn.net/images/cover/c3a5faab8c5857bad580e69cc8949cd2/250x250-000000-80-0-0.jpg || OK
 Debit - Potpourri || https://cdn-images.dzcdn.net/images/cover/539afc91c98c3d0368656fe686d43ffd/250x250-000000-80-0-0.jpg || OK
@@ -154,7 +155,6 @@ Los Thuthanaka - Wak'a ||  || NO
 Ludovic - Ludovic || https://cdn-images.dzcdn.net/images/cover/72f6d8548d60b537614f8bcc242bc5e4/250x250-000000-80-0-0.jpg || OK
 Rodrigo Cuevas - Manual de belleza || https://cdn-images.dzcdn.net/images/cover/1b8dc16b76382aa29b3b80c7fa01146e/250x250-000000-80-0-0.jpg || OK
 Tokischa - AMOR & DROGA || https://cdn-images.dzcdn.net/images/cover/0a6c20b55f7104a5930c7a90b635708c/250x250-000000-80-0-0.jpg || OK
-Tomasito - Los Laureles || https://cdn-images.dzcdn.net/images/cover/f373727716ae5aa991ee53e8a7f6a5d3/250x250-000000-80-0-0.jpg || OK
 Vicente Colombo - Cómo Encontrar Hogar en Casa Ajena || https://cdn-images.dzcdn.net/images/cover/244f0652ca5e42d5351dcbece48fa595/250x250-000000-80-0-0.jpg || OK
 Jaloner y Dabe - El camino del alfajor || https://cdn-images.dzcdn.net/images/cover/46f924d3632e31a7e292ab528611ef5c/250x250-000000-80-0-0.jpg || OK
 Kany García - Puerta Abierta || https://cdn-images.dzcdn.net/images/cover/a21a9f0952a97282d83e281b7dae482a/250x250-000000-80-0-0.jpg || OK
@@ -225,6 +225,7 @@ Mayte Martín - In illo tempore || https://cdn-images.dzcdn.net/images/cover/cd7
 Perra Brava - ¡Tenga pa' que se entretenga! || https://cdn-images.dzcdn.net/images/cover/a3a0abba227870c7a4e23e8c1a85c837/250x250-000000-80-0-0.jpg || OK
 Adiós Cometa - Un destello de luz || https://cdn-images.dzcdn.net/images/cover/5e25405950bddd6b5c6ca2c58bf3ab48/250x250-000000-80-0-0.jpg || OK
 Ana Tijoux & DJ Dacel - 97 (EP) || https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e0/0b/8ee00b85-614a-5a02-23bc-1e2089ddab0d/199806396988.jpg/600x600bb.jpg || MANUAL || Apple Music
+Atilio - Tránsito || https://cdn-images.dzcdn.net/images/cover/0ae6d1b49ef6d64b3959a1dd6f57501a/250x250-000000-80-0-0.jpg || OK
 Austin TV - MA || https://cdn-images.dzcdn.net/images/cover/c7369d20ffbf5ad8d007f9c6f8603337/250x250-000000-80-0-0.jpg || OK
 Bruno Berle - Sem Fronteiras || https://cdn-images.dzcdn.net/images/cover/c484b204380d9c7e695cccc9b2788337/250x250-000000-80-0-0.jpg || OK
 Calcutá - Soon After Dawn || https://cdn-images.dzcdn.net/images/cover/cff8412a28ff1955c8422dee1a7168a8/250x250-000000-80-0-0.jpg || OK
@@ -233,9 +234,11 @@ Fabiano do Nascimento - Vila || https://cdn-images.dzcdn.net/images/cover/e81e74
 Fito Páez - Shine || https://cdn-images.dzcdn.net/images/cover/3a421e6b7ac2920cbc5976f4cf0c8ae6/250x250-000000-80-0-0.jpg || OK
 Gabriel Ferrandini - Romance || https://cdn-images.dzcdn.net/images/cover/2507cf7952c418c6650b50390dc0d958/250x250-000000-80-0-0.jpg || OK
 Gallo Armado - La ciudad es nuestra || https://lastfm.freetls.fastly.net/i/u/300x300/3436c805c664e408177cfc56d0e29d9c.jpg || MANUAL || Last.fm
+Hermanos Gutiérrez - Los ojos del cóndor || https://cdn-images.dzcdn.net/images/cover/cd7cbecf7c61367fb683cb9835f1c21a/250x250-000000-80-0-0.jpg || OK
 Heroína - Heroína || https://cdn-images.dzcdn.net/images/cover/2871c6ea553ff79ae7a49312eb4435ea/250x250-000000-80-0-0.jpg || OK
 Holanda, Pipo Pardellas - Sol Joven || https://cdn-images.dzcdn.net/images/cover/ac44f07e794cc5c28a3a81c5f1a2fdad/250x250-000000-80-0-0.jpg || OK
 Índio da Cuíca - Zing Zing || https://cdn-images.dzcdn.net/images/cover/06a74f1662ca6b479bb369959d307c01/250x250-000000-80-0-0.jpg || OK
+Inflorescencia - Inflorescencia || https://cdn-images.dzcdn.net/images/cover/8984c0017dc2bb2fc7604be6721c09aa/250x250-000000-80-0-0.jpg || OK
 Jeke Mamoneos & Esse Delgado - El Precio del Hachís en Estocolmo || https://cdn-images.dzcdn.net/images/cover/b792968ccf1597e0fb2d9e142ef61941/250x250-000000-80-0-0.jpg || OK
 Las Áñez - Dualismo Mágico || https://cdn-images.dzcdn.net/images/cover/023de19c38410de596f0d2ead4925a22/250x250-000000-80-0-0.jpg || OK
 Lisasinson - Desde cuándo todo || https://cdn-images.dzcdn.net/images/cover/8161eaae4f16fc7413a03dae5135bf04/250x250-000000-80-0-0.jpg || OK
@@ -348,6 +351,7 @@ Amor Líquido - A ver si me despierto || https://cdn-images.dzcdn.net/images/cov
 Andrés Barrios - Marea viva || https://cdn-images.dzcdn.net/images/cover/5c0849c110925b5a8c00a41a7da4b966/250x250-000000-80-0-0.jpg || OK
 Araña - Araña || https://cdn-images.dzcdn.net/images/cover/f23758696fa0e5e9553f784921af61c8/250x250-000000-80-0-0.jpg || NO || Ariana Arana / Mon Amour (Acustico)
 Audio Solenoide - Luz y Estrellas || https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/49/47/78494723-577a-8461-b480-f8ad547912a6/5064022835908_cover.jpg/600x600bb.jpg || MANUAL || Apple Music
+Auge - Suprema Conexión || https://cdn-images.dzcdn.net/images/cover/1704beb9d48d900055d31edcee1090ec/250x250-000000-80-0-0.jpg || OK
 Bemti - Adeus Atlântico || https://cdn-images.dzcdn.net/images/cover/ea29d179ce584da06c49a6544f8d20d2/250x250-000000-80-0-0.jpg || OK
 Black Pantera - Continental || https://cdn-images.dzcdn.net/images/cover/82f3a50f7c839a26732e29d626f5ea56/250x250-000000-80-0-0.jpg || OK
 Boi Bumbá Caprichoso - Brinquedo que canta seu chão || https://cdn-images.dzcdn.net/images/cover/1cbd3b4b522b395c9524f6876e7618aa/250x250-000000-80-0-0.jpg || OK
@@ -404,17 +408,22 @@ Benjamim - Crónicas do Monte Zeus || https://cdn-images.dzcdn.net/images/cover/
 Benjamín Walker - Presente (en Vivo) || https://cdn-images.dzcdn.net/images/cover/ef78b9479fb4fd4a544991bd0821213b/250x250-000000-80-0-0.jpg || OK
 BK' - Castelos & Ruínas 10 Anos || https://cdn-images.dzcdn.net/images/cover/7b9cc29b652f1b5dd4fd90a3ab165332/250x250-000000-80-0-0.jpg || DUDA || BK' / Castelos & Ruínas (Remix 10 Anos)
 bobo.malamore & Ciclo - ¥£ V¥AGG¥O || https://lastfm.freetls.fastly.net/i/u/300x300/b5bf430f0bde5f02936c719f86917e93.jpg || MANUAL || Last.fm
+Brolow - brlw treats vol. 1 || https://cdn-images.dzcdn.net/images/cover/7f34532ced2579ea8325d78d9b474a4a/250x250-000000-80-0-0.jpg || OK
+Cartas a Felice - Para comer acá EP ||  || NO
 Catalina y las Bordonas de Oro - La alegría de los que lloran || https://cdn-images.dzcdn.net/images/cover/520f1de3f945909ec80205fbcca819f6/250x250-000000-80-0-0.jpg || OK
 Chell - Escenarios ficticios || https://cdn-images.dzcdn.net/images/cover/bb5f4a2f2b5084684b884c4e2ab2502d/250x250-000000-80-0-0.jpg || OK
 Chercán - Canto de silicio || https://cdn-images.dzcdn.net/images/cover/0ad7a92018d6963fa9bf2df8a3c5233f/250x250-000000-80-0-0.jpg || OK
+Conjunto Tropidélico - Abducciones Tropicales en el litoral || https://cdn-images.dzcdn.net/images/cover/d0b28670147660f94fd5710dbe0514ed/250x250-000000-80-0-0.jpg || OK
 Cordera & La Caravana - La fuente || https://cdn-images.dzcdn.net/images/cover/e5f34979e28d194eb743a20c6c97f4f2/250x250-000000-80-0-0.jpg || MANUAL || Gustavo Cordera / La Fuente
 Cruzando el Charco - Desactivar el Drama || https://cdn-images.dzcdn.net/images/cover/8150902613433360948666155f545fa4/250x250-000000-80-0-0.jpg || OK
 Daddy Yankee - La Postal || https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg || OK
 Dandara - Ciudad del sol || https://cdn-images.dzcdn.net/images/cover/2f7e648fd7e7c03cbcf7003cabb07c28/250x250-000000-80-0-0.jpg || OK
+Danie - Caja de Luces EP ||  || NO
 Danilo Cutrim - NEON || https://cdn-images.dzcdn.net/images/cover/50c2ea81d273ae6578ca1a3a9e45b166/250x250-000000-80-0-0.jpg || OK
 Dano, Mir Nicolás, H de Perra & Cerounno - Tierras raras || https://cdn-images.dzcdn.net/images/cover/76b4f99277dedee6123d18f079fa3681/250x250-000000-80-0-0.jpg || OK
 Derrumbando Defensas - Condenados a la destrucción || https://cdn-images.dzcdn.net/images/cover/4db88c5c9a378cacbee94647b806eccf/250x250-000000-80-0-0.jpg || OK
 Duques do Precariado - Encarnação || https://cdn-images.dzcdn.net/images/cover/40af50a7bb6992f54a1335866490db6b/250x250-000000-80-0-0.jpg || OK
+Edu Oliva - Días eternos e inmutables || https://cdn-images.dzcdn.net/images/cover/f356023250f6a6120eea87118731ca08/250x250-000000-80-0-0.jpg || OK
 El Fruto del Ruido - Calíboro || https://cdn-images.dzcdn.net/images/cover/73489eb07af442325ead7670288c8ee6/250x250-000000-80-0-0.jpg || OK
 Emicida - Emicida Racional VL2 || https://cdn-images.dzcdn.net/images/cover/b316398655ec916695e8c597d4a4bf26/250x250-000000-80-0-0.jpg || DUDA || Emicida / Emicida Racional VL 2 - Mesmas Cores & Mesmos Valores
 Enjambre - Daños luz || https://cdn-images.dzcdn.net/images/cover/9b74b4623e70b148fa2a8185675ab4cb/250x250-000000-80-0-0.jpg || OK
@@ -424,10 +433,13 @@ Error Vanessa - Indomable || https://cdn-images.dzcdn.net/images/cover/b704b72b1
 Ertie Ruffian - Ke te pasa flaka? || https://cdn-images.dzcdn.net/images/cover/4cd65ca6c1460417f358bbe756097ac5/250x250-000000-80-0-0.jpg || OK
 F600 y Leonino - Cobijo ||  || NO
 Fonseca - Antes que el tiempo se vaya || https://cdn-images.dzcdn.net/images/cover/b901190248845aafca785d55a6d01059/250x250-000000-80-0-0.jpg || OK
+Gabriela Triste - Estrella EP ||  || NO
 Griffonik - Vacaciones en tus ojos ||  || NO
 Grupo Um - Nineteen Seventy Seven || https://cdn-images.dzcdn.net/images/cover/57a641b79ed6d573340f42530597f5d1/250x250-000000-80-0-0.jpg || OK
 Guasones - Exilio || https://cdn-images.dzcdn.net/images/cover/177afd21591e300b0ad34cb84e78b294/250x250-000000-80-0-0.jpg || OK
 Indio y los Fundamentalistas del Aire Acondicionado - En vivo Tandil 2016 || https://cdn-images.dzcdn.net/images/cover/61fc90692069a20f9f49ffebb9b71c53/250x250-000000-80-0-0.jpg || NO || Indio Solari / En Vivo Tandil 2016
+Jack Vein - Resignificación del dolor || https://cdn-images.dzcdn.net/images/cover/7619821528430ad6bbb771d6ac535fc9/250x250-000000-80-0-0.jpg || OK
+Jaime Reas - Lliure Albir || https://cdn-images.dzcdn.net/images/cover/46f759f6f9820caded5d49d53d722679/250x250-000000-80-0-0.jpg || OK
 Jatere - Atorrantes Paraguayos, Asociados. || https://cdn-images.dzcdn.net/images/cover/d062b93656ea052156eac0a8dd99db6b/250x250-000000-80-0-0.jpg || OK
 Jenni Mosello - BRava || https://cdn-images.dzcdn.net/images/cover/a500b8cfb894578a640824ce81a4aaf5/250x250-000000-80-0-0.jpg || OK
 Julieta Social - Julieta || https://cdn-images.dzcdn.net/images/cover/c699fddb153901a6f6085b5bf7284b2b/250x250-000000-80-0-0.jpg || OK
@@ -435,8 +447,11 @@ Junior H & Gael Valenzuela - DEPR || https://cdn-images.dzcdn.net/images/cover/4
 Karen y los Remedios - Bestiaria || https://cdn-images.dzcdn.net/images/cover/f25ec176c90b839fad44af32c1e1c8af/250x250-000000-80-0-0.jpg || OK
 Kase.O - Camisa de Fuerza || https://cdn-images.dzcdn.net/images/cover/97a8b45f41528e7f02f8fc003df36a39/250x250-000000-80-0-0.jpg || OK
 Kinix Ahau - La Confección del Manto || https://cdn-images.dzcdn.net/images/cover/f5424a6db262e26f4c4e0db283a38d42/250x250-000000-80-0-0.jpg || OK
+La Prima - OG Drumless || https://cdn-images.dzcdn.net/images/cover/d820581a72f465ad734ba9428d11156a/250x250-000000-80-0-0.jpg || OK
 La Reina Mora & Kas Rules - LA MATADORA || https://cdn-images.dzcdn.net/images/cover/d8d1adbe782c3ef3217737a98c1d22d7/250x250-000000-80-0-0.jpg || OK
 Las Pelotas - Sin la piel || https://cdn-images.dzcdn.net/images/cover/78f465a6fc4174031433707b183d3f32/250x250-000000-80-0-0.jpg || OK
+Lins EFX x Breitwieser - 963 Hipertàlem ||  || NO
+Lins EFX x Viktor Pizza - Arxiu de pràctiques improbables ||  || NO
 Los Caligaris - Caligaris Sí || https://cdn-images.dzcdn.net/images/cover/8995e885f3fc10a84990701cb7b71fa3/250x250-000000-80-0-0.jpg || OK
 Los Gaiteros de San Jacinto, Fruko & Carmelo Torres - Madre Cumbia || https://cdn-images.dzcdn.net/images/cover/68d15858851313cf4d8b841bd65eb7a1/250x250-000000-80-0-0.jpg || NO || Los Gaiteros de San Jacinto / Chavela
 Los Pérez García - Ikigai || https://cdn-images.dzcdn.net/images/cover/4cca6a48fd65d8cd52bf0f6a68d374cf/250x250-000000-80-0-0.jpg || OK
@@ -448,30 +463,40 @@ Maripool - Rotten Luck || https://cdn-images.dzcdn.net/images/cover/8a5e9d062833
 MIG-21 - A tu estado || https://cdn-images.dzcdn.net/images/cover/e3b67b234916af504658281ae7517e41/250x250-000000-80-0-0.jpg || MANUAL || MIG-21 Metal CL / A Tu Estado
 Miguel Araújo - Por Fora Ninguém Diria || https://cdn-images.dzcdn.net/images/cover/d409ac3abac3920ae0da081219e24e44/250x250-000000-80-0-0.jpg || OK
 Milhanas - Surto || https://cdn-images.dzcdn.net/images/cover/de77d82536e81b72d6149fc74b62bdcd/250x250-000000-80-0-0.jpg || OK
+Mir Nicolás - Mumbless || https://cdn-images.dzcdn.net/images/cover/dd4fee055225f341005e12517011dfeb/250x250-000000-80-0-0.jpg || OK
 Miseryswin - O Mago || https://cdn-images.dzcdn.net/images/cover/659f683f447034f06a79249cddb05a7c/250x250-000000-80-0-0.jpg || OK
+M.W.E.I.M. - Episodio Final: Umbra || https://cdn-images.dzcdn.net/images/cover/8240d78a908e818a94a450e96c80d747/250x250-000000-80-0-0.jpg || OK
 Navaja - Primer corte || https://cdn-images.dzcdn.net/images/cover/98c9c9e05fcf698815c003f977b89cf9/250x250-000000-80-0-0.jpg || OK
 Nelda Piña & Sus Tambores - Gamerana || https://cdn-images.dzcdn.net/images/cover/1af8b31ad0027eb707c3123a81704dee/250x250-000000-80-0-0.jpg || OK
 Neura - Revelación || https://cdn-images.dzcdn.net/images/cover/bab8ac6c8cc4a261baf263b237221290/250x250-000000-80-0-0.jpg || OK
 NIKO - TAKA FOGO || https://cdn-images.dzcdn.net/images/cover/8bbc5745f7fbd8866426a18ab4c4033a/250x250-000000-80-0-0.jpg || OK
+Omnionn - Relinquishing || https://cdn-images.dzcdn.net/images/cover/17ac4e75936e1b7af19bcae282cc169f/250x250-000000-80-0-0.jpg || OK
+Onírica - Cenizas de una constelación || https://cdn-images.dzcdn.net/images/cover/e6c095b0a61c25cf9bbc703998944043/250x250-000000-80-0-0.jpg || OK
 Orca - Apneia || https://cdn-images.dzcdn.net/images/cover/5b8c1e138e79e81c425f86ecd1c8565f/250x250-000000-80-0-0.jpg || OK
 Overtoun - Death Drive Anthropology || https://cdn-images.dzcdn.net/images/cover/a9e8ff8eda75476ffd980375925ae802/250x250-000000-80-0-0.jpg || OK
 Passiflorx - Refracción || https://cdn-images.dzcdn.net/images/cover/bf9b625257fcc1db39164bcfae922c75/250x250-000000-80-0-0.jpg || OK
 Pink Pablo - PINK LEMONADE || https://cdn-images.dzcdn.net/images/cover/14b5f7eace1524c5a4ee2613d39d8ec1/250x250-000000-80-0-0.jpg || OK
 PNO & AL - First Gen Linx || https://cdn-images.dzcdn.net/images/cover/482397b3fbfd93c77cccbcb8ed47c899/250x250-000000-80-0-0.jpg || OK
+Poor Tràmit x Rodrigo Laviña x Middle Name - Aeròbic per a principiants ||  || NO
 Priteo & Ochoa - Sol Bajo || https://cdn-images.dzcdn.net/images/cover/a239b4d53103c032b10e7d468364ba13/250x250-000000-80-0-0.jpg || OK
 Puzzles y Dragones - Puzzles y Dragones no están hechos para este mundo ||  || NO
 Querida, Faça as Malas - O Nome do Disco É O Nome da Banda (É O Nome do Álbum) || https://cdn-images.dzcdn.net/images/cover/f3cf1309ce84d424aa1de44515940aa6/250x250-000000-80-0-0.jpg || OK
 Raül Refree - La bola negra: Deluxe Edition || https://cdn-images.dzcdn.net/images/cover/1e6932bd16b0ca84e76f16050f40c9de/250x250-000000-80-0-0.jpg || OK
 Rodrigo Torrero - Erre || https://cdn-images.dzcdn.net/images/cover/b5a5d391f3fe32f08164fcc75c511c13/250x250-000000-80-0-0.jpg || OK
+Ruiner - 444 || https://cdn-images.dzcdn.net/images/cover/6ff547b3a937b3cda7221cdb6232e256/250x250-000000-80-0-0.jpg || OK
 Ruxtaap - #SientoDemasiado || https://cdn-images.dzcdn.net/images/cover/7b8e69cb34a16daa22d4a9370fcc43b4/250x250-000000-80-0-0.jpg || OK
 Sa!koro - Malabarista || https://cdn-images.dzcdn.net/images/cover/07bbecd139d3a364408d9a58ec1e019d/250x250-000000-80-0-0.jpg || OK
 Samuca e a Selva - Pra Gente Se Acabar || https://cdn-images.dzcdn.net/images/cover/374e4a9d8d4185955fd3035e058df122/250x250-000000-80-0-0.jpg || OK
+Sander - Tra$h || https://cdn-images.dzcdn.net/images/cover/5b59f77af22e7db65f05b05fef0b3cb0/250x250-000000-80-0-0.jpg || NO || Various Artists / Riders of the Night
 Santicuado.Q - Le poet du Boedo ||  || NO
 Sho-Hai - Silencio || https://cdn-images.dzcdn.net/images/cover/d04910f7461a9151b49aa0e0c4d2e629/250x250-000000-80-0-0.jpg || OK
 Slowkiss - Fresh || https://cdn-images.dzcdn.net/images/cover/fd2436e1a22bb5b670d44964d37300af/250x250-000000-80-0-0.jpg || OK
 SonoTWS - Se Não Sabe Agora Sabe Vol.1 || https://cdn-images.dzcdn.net/images/cover/d196ce13370757ccc9fb863759ab76b1/250x250-000000-80-0-0.jpg || OK
+Souls of Steel - The World is Mine || https://cdn-images.dzcdn.net/images/cover/eca41e3a0d80ec70e9328d472c959de3/250x250-000000-80-0-0.jpg || OK
 SP1WN, Magg7 & Jay Trama - ONIGAWARA || https://cdn-images.dzcdn.net/images/cover/194626d7b74bd0a0a0f597c8d043b989/250x250-000000-80-0-0.jpg || OK
+Suddenly! - Sed de Sol || https://cdn-images.dzcdn.net/images/cover/d44346c89324c7b7854e58eefca70814/250x250-000000-80-0-0.jpg || OK
 Sur - Sur || https://cdn-images.dzcdn.net/images/cover/1793d245820467d2a28580ef550d6e30/250x250-000000-80-0-0.jpg || NO || S.U.R. Gustavo Zavala / Sur
+teks meks - La vida és ara || https://cdn-images.dzcdn.net/images/cover/6ae19abe2c7b81ee7f6c32ae47565f75/250x250-000000-80-0-0.jpg || OK
 Tino el pingüino - Kaomojis || https://cdn-images.dzcdn.net/images/cover/a66e7e50f26f87b98cd75dc88f1cba82/250x250-000000-80-0-0.jpg || OK
 Tom Ribeira - Pedaço || https://cdn-images.dzcdn.net/images/cover/fbae68b91b49ab0c8f059ebd6d853d03/250x250-000000-80-0-0.jpg || OK
 TRIVIA - MOMENTUM || https://cdn-images.dzcdn.net/images/cover/a0a265f66ec3fa1d58859f526bc94432/250x250-000000-80-0-0.jpg || OK
@@ -518,7 +543,6 @@ Arcángel - La 8va Maravilla || https://cdn-images.dzcdn.net/images/cover/5cd2df
 Arnaldo Antunes & Adriana Calcanhotto - Vice-Versa || https://cdn-images.dzcdn.net/images/cover/99e2d07d8156fe1b791e21ab678d3e4e/250x250-000000-80-0-0.jpg || OK
 ARPAK e Vici - TODO DURO VS HOLYFIELD || https://cdn-images.dzcdn.net/images/cover/5b3df55e67609653c09ee955fd4a19db/250x250-000000-80-0-0.jpg || OK
 Ati Lane - La comodidad del odio || https://cdn-images.dzcdn.net/images/cover/65a9916833562961803f6d1de29e48bf/250x250-000000-80-0-0.jpg || OK
-Atilio - Tránsito || https://cdn-images.dzcdn.net/images/cover/0ae6d1b49ef6d64b3959a1dd6f57501a/250x250-000000-80-0-0.jpg || OK
 Aya Ibeji - Ativação Travesty || https://cdn-images.dzcdn.net/images/cover/45309808aa3acbbcb34bbff2fd58ec0c/250x250-000000-80-0-0.jpg || OK
 Azul Yokai - Puede que salga bien || https://cdn-images.dzcdn.net/images/cover/70775f5b4bb2c9fbef2b6bda94f011e9/250x250-000000-80-0-0.jpg || OK
 Bac - Blondie || https://cdn-images.dzcdn.net/images/cover/95b030f7b71953d73bc522a0af7e3873/250x250-000000-80-0-0.jpg || OK
@@ -697,7 +721,6 @@ Haarvöl - Overflowed Shelters || https://cdn-images.dzcdn.net/images/cover/1cad
 Hanna Hasen & NetoPro 2-11 - Coraza || https://cdn-images.dzcdn.net/images/cover/6a0999968d04822bd17b16ac64c4ec3c/250x250-000000-80-0-0.jpg || OK
 Hashi Duo - International waters ||  || NO
 Herlander - Cárie || https://cdn-images.dzcdn.net/images/cover/c6cbd153a9ba9230a5262bb186ac57d2/250x250-000000-80-0-0.jpg || OK
-Hermanos Gutiérrez - Los ojos del cóndor || https://cdn-images.dzcdn.net/images/cover/cd7cbecf7c61367fb683cb9835f1c21a/250x250-000000-80-0-0.jpg || OK
 Hernán Possetti - Presente || https://cdn-images.dzcdn.net/images/cover/ab216858c596cbc871f9d7560cf6020d/250x250-000000-80-0-0.jpg || OK
 Hernán Reinaudo - Marechal: una cartografía de Villa Crespo || https://cdn-images.dzcdn.net/images/cover/bc5f7faf38c0449baf1bf5084d845a0f/250x250-000000-80-0-0.jpg || OK
 Hide Tyson - Presión charnega || https://cdn-images.dzcdn.net/images/cover/525b4fad592e9951fe907da09ddb7373/250x250-000000-80-0-0.jpg || OK
@@ -714,7 +737,6 @@ Incluso Si Es Un Susurro Soviético - Uruguayan Sadness || https://cdn-images.dz
 Ine Güemes - Guardar || https://cdn-images.dzcdn.net/images/cover/0e5444984690906134281589b1a69c66/250x250-000000-80-0-0.jpg || OK
 Inés de Lis - Time honey || https://cdn-images.dzcdn.net/images/cover/69be70e40012fc9da28e4e9e74123b0e/250x250-000000-80-0-0.jpg || OK
 Infinito Latente - Sem Início Nem Fim || https://cdn-images.dzcdn.net/images/cover/d99e83f01ec8dfd97c64c2c1dad7b211/250x250-000000-80-0-0.jpg || OK
-Inflorescencia - Inflorescencia || https://cdn-images.dzcdn.net/images/cover/8984c0017dc2bb2fc7604be6721c09aa/250x250-000000-80-0-0.jpg || OK
 Insika - Toxic || https://cdn-images.dzcdn.net/images/cover/7e8eddc27e1647d509ca2ec0957adaa2/250x250-000000-80-0-0.jpg || OK
 Iolanda - Quebranto || https://cdn-images.dzcdn.net/images/cover/9415368f935cff055e6900ba2075105c/250x250-000000-80-0-0.jpg || OK
 Isla Dorada - Te veo || https://cdn-images.dzcdn.net/images/cover/8e765424d251d25e3811ec109f12095f/250x250-000000-80-0-0.jpg || OK
@@ -881,6 +903,7 @@ Pepe Bocadillo - Pepe+ || https://cdn-images.dzcdn.net/images/cover/26bd65246226
 Pezcuis - Todavía Puedo Salvar el Mundo || https://cdn-images.dzcdn.net/images/cover/af73588a39c0fe348f65e65a0ccd9934/250x250-000000-80-0-0.jpg || OK
 Pico - Pico || https://cdn-images.dzcdn.net/images/cover/e36f8ddd4417e5048848d03d8d8d77c0/250x250-000000-80-0-0.jpg || NO || Yasutaka Nakata / Pico Pico Tokyo (feat. Momo Mashiro)
 PIFF - A Reconstrução da Essência || https://cdn-images.dzcdn.net/images/cover/31514d4ef9bed4b0996174e4c6933d3e/250x250-000000-80-0-0.jpg || OK
+PIPA DE MA$$A - PIPA$TAR || https://cdn-images.dzcdn.net/images/cover/7bfbffa400bc0181c099ddf88187f72b/250x250-000000-80-0-0.jpg || OK
 Pipe Bueno - Aquí estoy yo || https://cdn-images.dzcdn.net/images/cover/aca0a24e75c1aa593ec620b9879f8581/250x250-000000-80-0-0.jpg || OK
 Pitty - Pitty || https://cdn-images.dzcdn.net/images/cover/4ebd8676d38d0bd18ed722c127cbd339/250x250-000000-80-0-0.jpg || OK
 Polvos Azules - Senderos ||  || NO

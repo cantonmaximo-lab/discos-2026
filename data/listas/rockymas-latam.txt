@@ -1,0 +1,19 @@
+# medio: Rockymas
+# titulo: Top 10 discos latinoamericanos de 2026
+# region: Latinoamérica
+# url: https://x.com/Rockymas/status/2128307563993485616
+# tipo: ranked
+# origen: LA
+# pais: SV
+# total: 10
+# nota: Cargada a mano en el doc
+1. Feli Colina - La otra mejilla
+2. Chuwi - Libertad
+3. Trueno - Turr4zo
+4. Jorge Drexler - Taracá
+5. Mon Laferte - Femme Fatale Vol. 2
+6. Dillom - La nueva violencia
+7. Hermanos Gutiérrez - Los ojos del cóndor
+8. Rawayana - ¿Dónde es el after?
+9. CA7RIEL & Paco Amoroso - Free Spirits
+10. AKRIILA - lucy miró al mundo y notó que está girando

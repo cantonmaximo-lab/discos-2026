@@ -1,0 +1,20 @@
+# medio: Rap Argentino (@RapArgentinooo)
+# titulo: Top 10 discos de rap argentino 2026
+# region: Hip hop argentino
+# url: https://x.com/RapArgentinooo/status/2135105244757655859
+# tipo: ranked
+# origen: AR
+# pais: AR
+# genero: rap
+# total: 10
+# nota: Cargada a mano en el doc
+1. Zé Pequeña - A todo ritmo
+2. Ana Milagros & Yulo - Inside design
+3. Promo X Cierre - Cómo conseguir wachas
+4. Caliope Family - Emblema
+5. Auge - Suprema Conexión
+6. El Doscientosiete - HABLO SOLO
+7. Tomasito - Los Laureles
+8. La Prima - OG Drumless
+9. Mir Nicolás - Mumbless
+10. Ruiner - 444
