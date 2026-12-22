@@ -1,0 +1,10 @@
+# medio: Mindies
+# titulo: Los 100 mejores discos internacionales de 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://www.mindies.es/especial/mejores-discos-internacionales-2026/
+# tipo: ranked
+# origen: X
+# pais: ES
+# total: 100
+# nota: Cargada a mano en el doc
+54. Bruno Berle - Sem Fronteiras

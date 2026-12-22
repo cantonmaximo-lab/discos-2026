@@ -1,0 +1,58 @@
+# medio: Blitz (Expresso)
+# titulo: Os 50 melhores álbuns portugueses de 2026
+# region: Portugal
+# url: https://expresso.pt/blitz/noticias/2026-12-18-a-lista-da-blitz-os-50-melhores-albuns-portugueses-de-2026-adc86bc2
+# tipo: ranked
+# origen: X
+# pais: PT
+# total: 50
+# nota: Cargada a mano en el doc
+1. Camané - Azul Profundo
+2. Ana Lua Caiano - Devagar que a Vida É Curta
+3. Expresso Transatlântico - Trópico Paranóia
+4. Glockenwise - Vale Tudo para Chegar a Algum Lado
+5. Maro - So Much Has Changed
+6. Benjamim - Crónicas do Monte Zeus
+7. Milhanas - Surto
+8. Miguel Araújo - Por Fora Ninguém Diria
+9. Gabriel Ferrandini - Romance
+10. Duques do Precariado - Encarnação
+11. Iolanda - Quebranto
+12. Mokina - Jardim Celeste
+13. Emmy Curl - Pastoral 2.0
+14. Conan Osiris - Xenonexo
+15. Fidju Kitxora - Ti Manxe
+16. Travo - Wasteland
+17. Tipo - Mira
+18. Maquina. - Body Transmission
+19. Cassete Pirata - A Sombra
+20. T.204 - Vale
+21. Tomé Silva - Na Sobreda
+22. Gabriel Gomes - Uma História Assim
+23. PZ - Álbum de Família
+24. Salvador Sobral - A Flor do Recomeço
+25. Filipe Sambado - V3rd4d3
+26. Heroína - Heroína
+27. Rita Vian - Liga Dura
+28. Rodrigo Amado / David Maranha - Desolation Row
+29. Margarida Campelo - Música de Elevador
+30. Ricardo Ribeiro - A Alma Só Está Bem Onde Não Cabe
+31. Herlander - Cárie
+32. Bandua - Bandua II
+34. Calcutá - Soon After Dawn
+35. João Barradas - The Space Within
+36. Mães Solteiras - Mães Solteiras
+37. Sara Correia - Tempestade
+38. Iguana Garcia - Barulho no Jardim de Inverno
+39. Tota - Brado
+40. Pedro da Linha - Música Menor Mas Feliz
+41. Cat Soup - Come In, Thank You
+42. The June Carriers - Rayleigh Scattering
+43. Tren Go! Sound System - Gentrified Flat Music
+44. PT Musik - Consumação
+45. Rita Redshoes - Fala
+46. Dakoi - EMOSNAKESUPERSTAR
+47. Diana Vilarinho - Uma Carta Escrita
+48. I’A’V - Volatile Poem
+49. António Zambujo - Oração ao Tempo
+50. Luísa Sobral - Cartas de Desamor

@@ -1,0 +1,19 @@
+# medio: Popload
+# titulo: Melhores discos do ano da Popload: nacional
+# region: Brasil
+# url: https://popload.com.br/melhores-discos-do-ano-da-popload-nacional-3/
+# tipo: ranked
+# origen: LA
+# pais: BR
+# total: 10
+# nota: Cargada a mano en el doc
+1. Kiko Dinucci - Medusa
+2. Vera Fischer Era Clubber - Veras II
+3. Tangolo Mangos - Pedágios y Caronas
+4. Pedro Lanches - Pepo
+5. Antropoceno - No Ritmo da Terra
+6. Exclusive os Cabides - Feliz e Triste ao Mesmo Tempo
+7. Chococorn and the Sugarcanes - Todos os Cães Merecem o Céu
+8. Julieta Social - Julieta
+9. Ítallo França - Catatau
+10. Ottopapi - Bala de Banana

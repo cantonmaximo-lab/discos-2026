@@ -1,0 +1,24 @@
+# medio: Felipe Tellis (YouTube)
+# titulo: Melhores discos brasileiros de 2026
+# region: Brasil
+# url: https://www.youtube.com/watch?v=iIlLoRpSFUc
+# tipo: ranked
+# origen: LA
+# pais: BR
+# total: 15
+# nota: Cargada a mano en el doc
+1. Pedro Mizutani - Nova Bossa: Aquele Abraço aos Ratos Vivos
+2. Anelis Assumpção - Anelis e o Favo Favorito
+3. Maglore - Fluxo Natural
+4. Maurício Pereira - O Dia da Girafa
+5. Teresa Cristina - Tudo Que Eu Tenho
+6. Zélia Duncan - Agudo Grave
+7. Samuca e a Selva - Pra Gente Se Acabar
+8. Bebé - Dissolução
+9. Bruno Berle - Sem Fronteiras
+10. Antonio Leoni - Paredes de Plantas de Plástico
+11. Ítallo - Catatau
+12. Pedro Emílio - Vende-se Lembrança
+13. Criolo, Amaro Freitas e Dino D'Santiago - Criolo, Amaro e Dino
+14. Bruna Lucchesi - Bandoleira
+15. Luiz Barata e Nitcho - Eterno Menino Levado
