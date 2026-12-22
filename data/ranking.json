@@ -834,7 +834,7 @@
   {
    "artista": "Inundaremos",
    "disco": "Tanquemante",
-   "sello": "",
+   "sello": "Registro Movil",
    "fuentes": [
     {
      "lista": "citylab",
@@ -1023,7 +1023,7 @@
   {
    "artista": "AKRIILA",
    "disco": "lucy miró al mundo y notó que está girando",
-   "sello": "",
+   "sello": "Atlantic",
    "fuentes": [
     {
      "lista": "citylab",
@@ -1222,7 +1222,7 @@
   {
    "artista": "CA7RIEL & Paco Amoroso",
    "disco": "Free Spirits",
-   "sello": "",
+   "sello": "5020 Records",
    "fuentes": [
     {
      "lista": "billboard-latin",
@@ -1344,7 +1344,7 @@
   {
    "artista": "Trueno",
    "disco": "Turr4zo",
-   "sello": "",
+   "sello": "Sony Music Entertainment US Latin",
    "fuentes": [
     {
      "lista": "rollingstone-es-arg",
@@ -1887,7 +1887,7 @@
   {
    "artista": "Hesse Kassel",
    "disco": "Morir saltando",
-   "sello": "",
+   "sello": "Amuleto Discos",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -2306,7 +2306,7 @@
   {
    "artista": "Mon Laferte",
    "disco": "Femme Fatale Vol. 2",
-   "sello": "",
+   "sello": "Sony Music Entertainment Latin",
    "fuentes": [
     {
      "lista": "citylab",
@@ -2484,7 +2484,7 @@
   {
    "artista": "Francisca Valenzuela",
    "disco": "Maldita",
-   "sello": "",
+   "sello": "Frantastic Records",
    "fuentes": [
     {
      "lista": "citylab",
@@ -3001,7 +3001,7 @@
   {
    "artista": "Roce de Mente",
    "disco": "Vertientes, caminos, serpientes",
-   "sello": "",
+   "sello": "Lotus Records",
    "fuentes": [
     {
      "lista": "jerga-sudaka-hispano",
@@ -3100,7 +3100,7 @@
   {
    "artista": "Asia Menor",
    "disco": "Vaho",
-   "sello": "",
+   "sello": "Sello Fisura",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -3648,7 +3648,7 @@
   {
    "artista": "La Estrategia del Caracol & Cámara Chilena de la Destrucción",
    "disco": "El hambre y las ganas de comer",
-   "sello": "",
+   "sello": "Unísono Records",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -4771,7 +4771,7 @@
   {
    "artista": "Estoy Bien",
    "disco": "A la distancia",
-   "sello": "",
+   "sello": "Torque Records",
    "fuentes": [
     {
      "lista": "elritmo",
@@ -4952,7 +4952,7 @@
   {
    "artista": "Chechi de Marcos",
    "disco": "Ey, no molestes",
-   "sello": "",
+   "sello": "Geiser Discos",
    "fuentes": [
     {
      "lista": "indieclub",
@@ -5008,7 +5008,7 @@
   {
    "artista": "Dante Spinetta",
    "disco": "Día 3",
-   "sello": "",
+   "sello": "Sony Music Entertainment Argentina",
    "fuentes": [
     {
      "lista": "toomuchdata-general",
@@ -5418,7 +5418,7 @@
   {
    "artista": "Como Asesinar a Felipes",
    "disco": "Umbral",
-   "sello": "",
+   "sello": "Koolarrow Records",
    "fuentes": [
     {
      "lista": "citylab",
@@ -5661,7 +5661,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "MX",
    "puntos": 9,
    "listas": 3,
    "primeros": 0,
@@ -6377,7 +6377,7 @@
   {
    "artista": "Melissa Aldana",
    "disco": "Filin",
-   "sello": "",
+   "sello": "Blue Note",
    "fuentes": [
     {
      "lista": "citylab",
@@ -6460,7 +6460,7 @@
     }
    ],
    "origen": "LA",
-   "pais": "CO",
+   "pais": "CU,UY",
    "puntos": 9,
    "listas": 2,
    "primeros": 0,
@@ -6581,8 +6581,8 @@
      "mencion": true
     }
    ],
-   "origen": "ES",
-   "pais": "ES",
+   "origen": "LA",
+   "pais": "CO,PA",
    "puntos": 8,
    "listas": 2,
    "primeros": 0,
@@ -6998,7 +6998,7 @@
   {
    "artista": "Phuyu y la Fantasma",
    "disco": "Anticuecas subterráneas (Reconstruidas)",
-   "sello": "",
+   "sello": "Registro Movil",
    "fuentes": [
     {
      "lista": "nacionrock",
@@ -7458,7 +7458,7 @@
   {
    "artista": "Clamor",
    "disco": "Colisiones",
-   "sello": "",
+   "sello": "Inerme Discos",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -7688,7 +7688,7 @@
   {
    "artista": "Fonso y las Paritarias",
    "disco": "América del Futuro",
-   "sello": "",
+   "sello": "Indie Folks",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -8378,7 +8378,7 @@
   {
    "artista": "Milo J",
    "disco": "La jangada",
-   "sello": "",
+   "sello": "Sony Music Entertainment US Latin",
    "fuentes": [
     {
      "lista": "rollingstone-es",
@@ -8493,7 +8493,7 @@
   {
    "artista": "Neokira",
    "disco": "Bien, gracias ¿Y usted?",
-   "sello": "",
+   "sello": "Inerme Discos",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -8998,6 +8998,29 @@
    "rank": 198
   },
   {
+   "artista": "Tangorra Orquesta Atípica",
+   "disco": "En trance",
+   "sello": "",
+   "fuentes": [
+    {
+     "lista": "fracturaexpuesta",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "input",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "origen": "AR",
+   "pais": "AR",
+   "puntos": 6,
+   "listas": 2,
+   "primeros": 0,
+   "rank": 198
+  },
+  {
    "artista": "The Warning",
    "disco": "Everything's Falling",
    "sello": "",
@@ -9069,7 +9092,7 @@
   {
    "artista": "Tomates en Verano",
    "disco": "El Color del Mar",
-   "sello": "",
+   "sello": "Casa del Puente Discos",
    "fuentes": [
     {
      "lista": "eltesoro",
@@ -9266,7 +9289,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Alicia Morales",
@@ -9284,7 +9307,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Amor Líquido",
@@ -9302,7 +9325,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Andrés Barrios",
@@ -9320,7 +9343,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Araña",
@@ -9338,7 +9361,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Audio Solenoide",
@@ -9356,7 +9379,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Bemti",
@@ -9374,7 +9397,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Black Pantera",
@@ -9392,7 +9415,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Boi Bumbá Caprichoso",
@@ -9410,7 +9433,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Budah",
@@ -9428,7 +9451,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Califato 3/4",
@@ -9446,7 +9469,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Castellanos",
@@ -9464,7 +9487,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Catarina Branco",
@@ -9482,7 +9505,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Cella",
@@ -9500,7 +9523,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Chico Pérez & Sergio de Lope",
@@ -9518,7 +9541,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "chicoplastic",
@@ -9536,12 +9559,12 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Congelador",
    "disco": "Distancia",
-   "sello": "",
+   "sello": "Amuleto",
    "fuentes": [
     {
      "lista": "lucuma",
@@ -9554,7 +9577,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Cósmica Pop",
@@ -9572,7 +9595,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "damoridemort",
@@ -9590,7 +9613,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Davus",
@@ -9603,12 +9626,12 @@
      "pts": 6
     }
    ],
-   "origen": "AR",
-   "pais": "AR",
+   "origen": "LA",
+   "pais": "UY",
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Éme",
@@ -9626,7 +9649,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Encarta 98",
@@ -9644,7 +9667,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Forma Norte",
@@ -9662,7 +9685,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "I'A'V",
@@ -9680,7 +9703,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Kaatayra",
@@ -9698,7 +9721,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "La 126",
@@ -9716,7 +9739,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "La Tremendita",
@@ -9734,7 +9757,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Lila Ragun",
@@ -9752,7 +9775,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Lokesea mariano",
@@ -9770,7 +9793,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Los Esteroides",
@@ -9788,7 +9811,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Mallo",
@@ -9806,7 +9829,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Marcelinho MeteBala",
@@ -9824,7 +9847,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "María y Los Templos",
@@ -9842,7 +9865,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Maximiliano Calvo",
@@ -9860,7 +9883,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Metal",
@@ -9878,7 +9901,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Morro Fuji",
@@ -9896,7 +9919,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Niña Polaca",
@@ -9914,7 +9937,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Original Juan",
@@ -9932,7 +9955,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Promo x Cierre",
@@ -9950,7 +9973,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Razones para el Olvido",
@@ -9968,7 +9991,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Rebrote",
@@ -9986,7 +10009,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Rubio",
@@ -10004,7 +10027,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Siete9",
@@ -10022,7 +10045,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Supertarde",
@@ -10040,7 +10063,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Tomé Silva",
@@ -10058,7 +10081,7 @@
    "puntos": 6,
    "listas": 1,
    "primeros": 0,
-   "rank": 289
+   "rank": 290
   },
   {
    "artista": "Columpios al Suelo",
@@ -10082,7 +10105,7 @@
    "puntos": 5,
    "listas": 2,
    "primeros": 0,
-   "rank": 334
+   "rank": 335
   },
   {
    "artista": "Pielroja & Alka Produce",
@@ -10106,7 +10129,7 @@
    "puntos": 5,
    "listas": 2,
    "primeros": 0,
-   "rank": 334
+   "rank": 335
   },
   {
    "artista": "Adelaida",
@@ -10124,7 +10147,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Agazero",
@@ -10142,7 +10165,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Aisles",
@@ -10160,7 +10183,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Baloncesto",
@@ -10178,7 +10201,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Benjamín Walker",
@@ -10196,7 +10219,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "BK'",
@@ -10214,7 +10237,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "bobo.malamore & Ciclo",
@@ -10232,7 +10255,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Calcutá",
@@ -10250,12 +10273,12 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Catalina y las Bordonas de Oro",
    "disco": "La alegría de los que lloran",
-   "sello": "",
+   "sello": "Sony Music Entertainment Chile",
    "fuentes": [
     {
      "lista": "citylab",
@@ -10268,7 +10291,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Chercán",
@@ -10286,7 +10309,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Cordera & La Caravana",
@@ -10304,7 +10327,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Cruzando el Charco",
@@ -10322,7 +10345,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Daddy Yankee",
@@ -10340,7 +10363,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Dandara",
@@ -10358,7 +10381,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Danilo Cutrim",
@@ -10376,7 +10399,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Dano, Mir Nicolás, H de Perra & Cerounno",
@@ -10389,12 +10412,12 @@
      "pts": 4
     }
    ],
-   "origen": "ES",
-   "pais": "ES,AR",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Debit",
@@ -10412,7 +10435,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Derrumbando Defensas",
@@ -10430,7 +10453,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "El Fruto del Ruido",
@@ -10448,7 +10471,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Enjambre",
@@ -10466,7 +10489,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Ensaña",
@@ -10484,7 +10507,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Error Vanessa",
@@ -10502,7 +10525,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "F600 y Leonino",
@@ -10520,7 +10543,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Fonseca",
@@ -10538,7 +10561,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Griffonik",
@@ -10556,7 +10579,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Grupo Um",
@@ -10574,7 +10597,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Heroína",
@@ -10592,7 +10615,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Indio y los Fundamentalistas del Aire Acondicionado",
@@ -10610,7 +10633,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Jenni Mosello",
@@ -10628,7 +10651,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Junior H & Gael Valenzuela",
@@ -10646,7 +10669,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Karen y los Remedios",
@@ -10664,7 +10687,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Kase.O",
@@ -10682,7 +10705,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Kinix Ahau",
@@ -10700,7 +10723,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "La Reina Mora & Kas Rules",
@@ -10718,7 +10741,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Las Pelotas",
@@ -10736,7 +10759,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Lisasinson",
@@ -10754,7 +10777,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Los Caligaris",
@@ -10772,7 +10795,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Los Gaiteros de San Jacinto, Fruko & Carmelo Torres",
@@ -10790,7 +10813,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Los Pérez García",
@@ -10808,7 +10831,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Los Pericos",
@@ -10826,7 +10849,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Los Tres",
@@ -10844,7 +10867,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Lucas Pulcro",
@@ -10862,7 +10885,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Manuela Ocampo",
@@ -10880,7 +10903,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Maripool",
@@ -10898,7 +10921,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "MIG-21",
@@ -10916,7 +10939,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Navaja",
@@ -10934,7 +10957,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Neura",
@@ -10952,7 +10975,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "NIKO",
@@ -10970,7 +10993,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Orca",
@@ -10988,7 +11011,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Overtoun",
@@ -11006,7 +11029,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Pink Pablo",
@@ -11024,7 +11047,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "PNO & AL",
@@ -11042,7 +11065,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Priteo & Ochoa",
@@ -11060,7 +11083,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Puzzles y Dragones",
@@ -11078,7 +11101,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Querida, Faça as Malas",
@@ -11096,7 +11119,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Raül Refree",
@@ -11114,7 +11137,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Rodrigo Torrero",
@@ -11132,7 +11155,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Sa!koro",
@@ -11150,12 +11173,12 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Santicuado.Q",
    "disco": "Le poet du Boedo",
-   "sello": "",
+   "sello": "CreativaUnidadPerdedora",
    "fuentes": [
     {
      "lista": "vulni",
@@ -11168,7 +11191,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Sho-Hai",
@@ -11186,7 +11209,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Slowkiss",
@@ -11204,7 +11227,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "SonoTWS",
@@ -11222,7 +11245,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "SP1WN, Magg7 & Jay Trama",
@@ -11240,7 +11263,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Tom Ribeira",
@@ -11258,7 +11281,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "TRIVIA",
@@ -11276,7 +11299,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Varios artistas (Future Rootz)",
@@ -11294,7 +11317,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Vic Deal",
@@ -11312,7 +11335,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Weird Baile",
@@ -11330,7 +11353,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Without The Sun",
@@ -11348,7 +11371,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Wyz Montecristo",
@@ -11366,7 +11389,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "Yambo",
@@ -11384,7 +11407,7 @@
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
-   "rank": 336
+   "rank": 337
   },
   {
    "artista": "091",
@@ -11402,7 +11425,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "28lexxx",
@@ -11420,7 +11443,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "800 Gondomar",
@@ -11438,7 +11461,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Abelocain",
@@ -11456,7 +11479,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Abhir",
@@ -11474,7 +11497,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Adam Tully",
@@ -11492,7 +11515,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Adrián Berra",
@@ -11510,7 +11533,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Afrodisíaco",
@@ -11528,7 +11551,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Airbag",
@@ -11546,7 +11569,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Aïtawa",
@@ -11564,7 +11587,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alani",
@@ -11582,7 +11605,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alee & Klisman",
@@ -11600,7 +11623,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alejandro Bordas",
@@ -11618,7 +11641,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alejandro Guyot",
@@ -11636,7 +11659,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Allegro",
@@ -11654,7 +11677,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alleh",
@@ -11672,7 +11695,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Alles Club",
@@ -11690,7 +11713,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Altertango",
@@ -11708,7 +11731,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Anabel Lee",
@@ -11726,7 +11749,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Andrea Bejar",
@@ -11744,7 +11767,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Anelis Assumpção",
@@ -11762,7 +11785,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ángel Fernández",
@@ -11780,7 +11803,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ania Ivania",
@@ -11798,7 +11821,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Aníbal Berraute",
@@ -11816,7 +11839,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Anna Ferrer",
@@ -11834,7 +11857,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "anti",
@@ -11852,7 +11875,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Antía Muíño",
@@ -11870,7 +11893,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Apolo18",
@@ -11888,7 +11911,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Aq & Otta",
@@ -11906,7 +11929,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Arcángel",
@@ -11924,7 +11947,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Arde Bogotá",
@@ -11942,7 +11965,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Arnaldo Antunes & Adriana Calcanhotto",
@@ -11960,7 +11983,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "ARPAK e Vici",
@@ -11978,7 +12001,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Atilio",
@@ -11996,7 +12019,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Aya Ibeji",
@@ -12014,7 +12037,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Azul Yokai",
@@ -12032,7 +12055,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Babidi",
@@ -12050,7 +12073,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bac",
@@ -12068,7 +12091,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Balta",
@@ -12086,7 +12109,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Barona",
@@ -12104,7 +12127,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Basilisko",
@@ -12122,7 +12145,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "BATOPILAS",
@@ -12140,7 +12163,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Battle of the Drums",
@@ -12158,7 +12181,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Belén Natalí",
@@ -12176,7 +12199,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ben Yart",
@@ -12194,7 +12217,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bianca y los cortados",
@@ -12212,7 +12235,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bic",
@@ -12225,12 +12248,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Blumen",
@@ -12248,7 +12271,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bob Crous",
@@ -12266,7 +12289,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Brandão",
@@ -12284,7 +12307,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Brunio Who",
@@ -12302,7 +12325,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bruno de Seda",
@@ -12320,7 +12343,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Buenatarde",
@@ -12338,7 +12361,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Bunbury",
@@ -12356,7 +12379,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Caibo",
@@ -12374,7 +12397,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Calle Cortada",
@@ -12392,7 +12415,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Camilo",
@@ -12410,7 +12433,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Canales Nacionales",
@@ -12428,7 +12451,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Capricho",
@@ -12446,7 +12469,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carlos Cabezas",
@@ -12464,7 +12487,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carlos Méndez",
@@ -12482,7 +12505,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carlos Rizzi",
@@ -12500,7 +12523,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carmen Aciar",
@@ -12518,7 +12541,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carolina Minella",
@@ -12536,7 +12559,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carolina Otero & The Someone Elses",
@@ -12554,7 +12577,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Carrera Blanca",
@@ -12572,7 +12595,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cartel MC's",
@@ -12590,7 +12613,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cat Soup",
@@ -12608,7 +12631,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Catalina Ammaturo",
@@ -12626,7 +12649,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cecilia Gauna",
@@ -12644,7 +12667,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Celo Dut",
@@ -12662,10 +12685,10 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
-   "artista": "Cero",
+   "artista": "Cero*",
    "disco": "Yo Pray",
    "sello": "",
    "fuentes": [
@@ -12675,12 +12698,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cervatana",
@@ -12698,7 +12721,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "César Angeleri, Nicolás Peyrat & Diego Aubía",
@@ -12716,7 +12739,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "CFT",
@@ -12734,7 +12757,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Chu Chi Cha",
@@ -12752,7 +12775,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Chúpame el Dedo",
@@ -12770,7 +12793,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ciarán",
@@ -12788,7 +12811,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ciça",
@@ -12806,7 +12829,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ciegossordomudos",
@@ -12824,7 +12847,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Clarent",
@@ -12842,7 +12865,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Clarisse e os Desviados",
@@ -12860,7 +12883,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Claudette Soares",
@@ -12878,7 +12901,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Claudia Zuazo",
@@ -12896,7 +12919,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cloe Abigail",
@@ -12914,7 +12937,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Clúster",
@@ -12927,12 +12950,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Coghlan",
@@ -12950,7 +12973,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Conejo Esquizoide",
@@ -12968,7 +12991,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Congreso",
@@ -12986,7 +13009,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Coper",
@@ -13004,7 +13027,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Coruja",
@@ -13022,7 +13045,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "cosas bien cosas mal",
@@ -13040,7 +13063,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "CRRDR",
@@ -13058,7 +13081,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Cyano",
@@ -13076,7 +13099,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DA CRUZ",
@@ -13094,7 +13117,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dalvin La Melodía",
@@ -13112,7 +13135,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "dani dicostas",
@@ -13130,7 +13153,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Daniela Andrade",
@@ -13148,7 +13171,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Daniela Lalita",
@@ -13166,7 +13189,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Danny Ocean",
@@ -13184,7 +13207,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dayvan",
@@ -13202,7 +13225,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "De Mar & Río",
@@ -13220,7 +13243,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dellafuente",
@@ -13238,7 +13261,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Deprisa",
@@ -13256,7 +13279,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Derek",
@@ -13274,7 +13297,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Desalmar",
@@ -13292,7 +13315,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DESSIIIK & Leviano",
@@ -13310,7 +13333,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dexonia",
@@ -13328,7 +13351,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Diego Jaar",
@@ -13342,11 +13365,11 @@
     }
    ],
    "origen": "LA",
-   "pais": "PR,DO",
+   "pais": "DO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dinamarca",
@@ -13364,7 +13387,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Astronauta",
@@ -13382,7 +13405,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Erick.JPG",
@@ -13400,7 +13423,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Erik JP",
@@ -13418,7 +13441,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Rafinha DZ7",
@@ -13436,7 +13459,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Sem Futuro",
@@ -13454,7 +13477,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ URUTAU",
@@ -13472,7 +13495,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "DJ Yan do Flamengo",
@@ -13490,7 +13513,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Doctor Nativo",
@@ -13508,7 +13531,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dolores Solá",
@@ -13526,7 +13549,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Donny Graff",
@@ -13540,11 +13563,11 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Dúo Ranas y Chino Laborde",
@@ -13562,7 +13585,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Duratierra",
@@ -13580,7 +13603,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Easykid",
@@ -13598,7 +13621,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Eazy Nolan",
@@ -13616,7 +13639,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ebony",
@@ -13634,7 +13657,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Eclipse Sonar",
@@ -13652,7 +13675,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Eddy Marcano y Jesús “Pingüino” González",
@@ -13670,7 +13693,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Altar del Holocausto",
@@ -13688,7 +13711,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Arkeólogo",
@@ -13706,7 +13729,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Audaz Golpe",
@@ -13724,7 +13747,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Café Atómico",
@@ -13742,7 +13765,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Chacal & Los Alpes Floreados",
@@ -13760,7 +13783,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El daño ya está hecho",
@@ -13778,7 +13801,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El David Aguilar",
@@ -13796,7 +13819,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Kuelgue",
@@ -13814,7 +13837,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "El Maquinista",
@@ -13832,7 +13855,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ela Minus & Nick León",
@@ -13850,7 +13873,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Elif Sanchez, O Kwarteto",
@@ -13868,7 +13891,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Emak Bakia",
@@ -13886,7 +13909,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "EMJAY",
@@ -13904,7 +13927,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Enjoy Canoa & Lost Twin",
@@ -13922,7 +13945,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Enzocerobulto",
@@ -13935,12 +13958,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Error 97",
@@ -13958,7 +13981,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Espirl",
@@ -13976,7 +13999,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Estela Ríos",
@@ -13994,12 +14017,12 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Expektral",
    "disco": "ELECTROMANIáTIKA",
-   "sello": "",
+   "sello": "amigos-de/la_lima",
    "fuentes": [
     {
      "lista": "visiones-incomunicadas",
@@ -14012,7 +14035,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "f18",
@@ -14030,7 +14053,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "FATAL",
@@ -14048,7 +14071,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Feid",
@@ -14066,7 +14089,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Felix Mul Yac FAMY",
@@ -14084,7 +14107,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fermín",
@@ -14102,7 +14125,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fernando Otero",
@@ -14120,7 +14143,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Flora Matos",
@@ -14138,7 +14161,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fossilization",
@@ -14156,7 +14179,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fother Muckers",
@@ -14174,7 +14197,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fotos Viejas",
@@ -14192,7 +14215,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Francisco Fontes",
@@ -14210,7 +14233,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fro!",
@@ -14223,12 +14246,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Fundación Sonar y OSN",
@@ -14246,7 +14269,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "FYE",
@@ -14264,7 +14287,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gabriel Ferrandini",
@@ -14282,7 +14305,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gabriella Olivo",
@@ -14300,7 +14323,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gallo Armado",
@@ -14318,7 +14341,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Garúa",
@@ -14336,7 +14359,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gato 'e Monte",
@@ -14354,7 +14377,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gente Conversando",
@@ -14372,7 +14395,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ghetto Kumbé",
@@ -14390,7 +14413,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gianluz y Wen",
@@ -14408,7 +14431,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Girls 96",
@@ -14426,7 +14449,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Gisela Magri",
@@ -14444,7 +14467,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Greeicy",
@@ -14462,7 +14485,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Greta y las Voces",
@@ -14480,7 +14503,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "guandu",
@@ -14498,7 +14521,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "gueersh",
@@ -14516,7 +14539,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Guilherme Arantes",
@@ -14534,7 +14557,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Guille Galván",
@@ -14552,7 +14575,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Guttman Tango Quintet",
@@ -14570,7 +14593,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "H de Perra & Cerounno",
@@ -14588,7 +14611,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Haarvöl",
@@ -14606,7 +14629,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hanna Hasen & NetoPro 2-11",
@@ -14624,7 +14647,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hashi Duo",
@@ -14642,7 +14665,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hermanos Gutiérrez",
@@ -14660,7 +14683,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hernán Possetti",
@@ -14678,7 +14701,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hernán Reinaudo",
@@ -14696,7 +14719,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hide Tyson",
@@ -14714,7 +14737,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hofe",
@@ -14732,7 +14755,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hojas por el Barrio",
@@ -14750,7 +14773,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Hola Lis",
@@ -14768,7 +14791,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Holanda, Pipo Pardellas",
@@ -14786,7 +14809,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "husbands.",
@@ -14804,7 +14827,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "III Puñales",
@@ -14817,12 +14840,12 @@
      "pts": 3
     }
    ],
-   "origen": "ES",
-   "pais": "ES",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "IKNOWFELIPE",
@@ -14840,7 +14863,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Incluso Si Es Un Susurro Soviético",
@@ -14858,7 +14881,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ine Güemes",
@@ -14876,7 +14899,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Inés de Lis",
@@ -14894,7 +14917,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Infinito Latente",
@@ -14912,7 +14935,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Inflorescencia",
@@ -14930,7 +14953,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Insika",
@@ -14948,7 +14971,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Isla Dorada",
@@ -14966,7 +14989,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Isma",
@@ -14984,7 +15007,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ismael Grossman",
@@ -15002,7 +15025,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ivana Wonder",
@@ -15020,7 +15043,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jader",
@@ -15038,7 +15061,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jaime Guevara",
@@ -15056,7 +15079,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jão",
@@ -15074,7 +15097,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jara Bta",
@@ -15092,7 +15115,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Javier \"Cardenal\" Domínguez y Hernán Reinaudo",
@@ -15110,7 +15133,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Javier Jara",
@@ -15128,7 +15151,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jerdin Lucas",
@@ -15146,7 +15169,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "João Menezes & Paulo Novaes",
@@ -15164,7 +15187,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Joaquina",
@@ -15182,7 +15205,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "José Luis Aguirre",
@@ -15200,7 +15223,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Jovem Dionisio",
@@ -15218,7 +15241,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juan Falú",
@@ -15236,7 +15259,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juan Pablo Jofre",
@@ -15254,7 +15277,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juan Penas",
@@ -15272,7 +15295,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juan Sebastián Delgado",
@@ -15290,7 +15313,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juan Villareal y Emiliano Messiez",
@@ -15308,7 +15331,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juana Everett",
@@ -15326,7 +15349,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juanes",
@@ -15344,7 +15367,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Juicynise",
@@ -15357,12 +15380,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Júlia",
@@ -15380,7 +15403,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "J.Vega",
@@ -15398,7 +15421,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Kamau",
@@ -15416,7 +15439,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Kane",
@@ -15434,7 +15457,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Kei Linch",
@@ -15452,7 +15475,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Kenia Os",
@@ -15470,7 +15493,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Kiko Veneno",
@@ -15488,7 +15511,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Klisman",
@@ -15506,7 +15529,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "L7nnon",
@@ -15524,7 +15547,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "La Ciudá nel Mar",
@@ -15542,7 +15565,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "La Memoria de Funes",
@@ -15560,7 +15583,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "La Milagrosa",
@@ -15578,7 +15601,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "La URSS",
@@ -15596,7 +15619,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "LARINHX",
@@ -15614,7 +15637,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Las Eras",
@@ -15632,7 +15655,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Lello Bezerra",
@@ -15650,7 +15673,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Leo Genovese",
@@ -15668,7 +15691,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Leo Middea",
@@ -15686,7 +15709,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Letrux",
@@ -15704,7 +15727,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "lilen",
@@ -15722,7 +15745,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Llama Virgem",
@@ -15740,7 +15763,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Lô Borges",
@@ -15758,7 +15781,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Lorena Bracamonte",
@@ -15776,7 +15799,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Enemigos",
@@ -15794,7 +15817,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Lagos de Hinault",
@@ -15812,7 +15835,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Mirlos",
@@ -15830,7 +15853,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Nenez del Mixxxeo",
@@ -15848,7 +15871,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Sara Fontan",
@@ -15866,7 +15889,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Los Setas",
@@ -15884,7 +15907,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Losa Radiante",
@@ -15902,7 +15925,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Lourenço Rebetez",
@@ -15920,7 +15943,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "LPT Zlatan",
@@ -15938,7 +15961,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Luedji Luna",
@@ -15956,7 +15979,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Luísa Sonza",
@@ -15974,7 +15997,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Lumtz",
@@ -15992,7 +16015,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Luna Roja y las Guitarras Negras",
@@ -16010,7 +16033,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Løse",
@@ -16028,7 +16051,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "M.A.D Fellaz",
@@ -16046,7 +16069,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mães Solteiras",
@@ -16064,7 +16087,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maffliora",
@@ -16082,7 +16105,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "MaiteQuiero",
@@ -16100,7 +16123,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Major RD",
@@ -16118,7 +16141,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Makalister",
@@ -16136,7 +16159,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Malena Rossi y Leo Chaura",
@@ -16154,7 +16177,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maluma",
@@ -16172,7 +16195,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maniobras",
@@ -16190,7 +16213,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Manu Torres",
@@ -16208,7 +16231,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Margaritas Podridas",
@@ -16226,7 +16249,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mari Herzer",
@@ -16244,7 +16267,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maria Codino",
@@ -16262,7 +16285,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "María José Llergo",
@@ -16280,7 +16303,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Marina Domínguez",
@@ -16298,7 +16321,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Marina Lima",
@@ -16316,7 +16339,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Marina Mole",
@@ -16334,7 +16357,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Marte Lasarte",
@@ -16352,7 +16375,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Martín Delgado y Adrián Abonizio",
@@ -16370,7 +16393,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Matias Aguayo",
@@ -16388,7 +16411,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Matuto S.A.",
@@ -16406,7 +16429,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mau y Ricky",
@@ -16424,7 +16447,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maurício Pereira",
@@ -16442,7 +16465,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Maze 2k",
@@ -16460,7 +16483,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "MC Ari & Mctemático",
@@ -16478,7 +16501,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "MC Luanna",
@@ -16496,7 +16519,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Me acuerdo de todo",
@@ -16514,7 +16537,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Melanie Santiler",
@@ -16532,7 +16555,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mestra Ana do Coco e Alessandra Leão",
@@ -16550,7 +16573,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mestra Nice Teles e Alessandra Leão",
@@ -16568,7 +16591,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Metrika",
@@ -16581,12 +16604,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "ES",
+   "pais": "ES",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mia Zeta",
@@ -16604,7 +16627,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Michael League, Pedrito Martínez & Antonio Sánchez",
@@ -16622,7 +16645,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Milagros Amud",
@@ -16640,7 +16663,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Modesto Cepeda",
@@ -16658,7 +16681,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "mono guitarra",
@@ -16676,7 +16699,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Monsieur Periné",
@@ -16694,7 +16717,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Monstruo Laberinto",
@@ -16712,7 +16735,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Motherflowers",
@@ -16730,7 +16753,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Mujeres 3",
@@ -16748,7 +16771,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Naçãorebolation69",
@@ -16766,7 +16789,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nadie Patín",
@@ -16784,7 +16807,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Naimaculada",
@@ -16802,7 +16825,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Naldo Ferrán",
@@ -16820,7 +16843,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nando García",
@@ -16838,7 +16861,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nano Ferioli",
@@ -16856,7 +16879,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nat Mendoza",
@@ -16874,7 +16897,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nathy Peluso",
@@ -16892,7 +16915,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ñawpa Ñan",
@@ -16910,7 +16933,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Negro Rudhy, Beli Remour y Makalister",
@@ -16928,7 +16951,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Neva Pray",
@@ -16946,7 +16969,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Niños del Cerro",
@@ -16964,7 +16987,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Noelia José",
@@ -16982,7 +17005,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Noelia Llorens “Titana”",
@@ -17000,7 +17023,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Nuntia",
@@ -17018,7 +17041,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "nusar3000 & GIANNI BATISTA",
@@ -17036,7 +17059,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Oblivion's Mighty Trash, Mañas Ru-fino",
@@ -17054,7 +17077,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ocaso",
@@ -17072,7 +17095,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Odete de Pilar",
@@ -17090,7 +17113,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Odisea Tango XXII",
@@ -17108,7 +17131,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ofilio Picón",
@@ -17126,7 +17149,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ola Haas",
@@ -17144,7 +17167,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ondness",
@@ -17162,7 +17185,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Onemillonkisses y Freddy Moreno",
@@ -17180,7 +17203,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "OP3RADOR",
@@ -17198,7 +17221,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "OR",
@@ -17216,7 +17239,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Orestes Gómez",
@@ -17234,7 +17257,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Orquesta Escuela Emilio Balcarce",
@@ -17252,7 +17275,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Orquesta Invisible",
@@ -17270,7 +17293,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Orquesta Típica Di Pasquale",
@@ -17288,7 +17311,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Oscar Fernández",
@@ -17306,7 +17329,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pabllo Vittar",
@@ -17324,7 +17347,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pablo Dacal",
@@ -17342,7 +17365,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pablo Gignoli",
@@ -17360,7 +17383,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pablo Jaurena",
@@ -17378,7 +17401,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pachu",
@@ -17392,11 +17415,11 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "PY",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Paloma Morphy",
@@ -17414,7 +17437,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Palomo Palomo",
@@ -17432,7 +17455,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Panchito Villa",
@@ -17450,7 +17473,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Parquesvr",
@@ -17468,7 +17491,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Patronato",
@@ -17486,7 +17509,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Paul Beaubrun",
@@ -17504,7 +17527,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Paula Maffia",
@@ -17522,7 +17545,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Paula Prieto",
@@ -17540,7 +17563,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Paulo Londra",
@@ -17558,7 +17581,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pedro Capó",
@@ -17576,7 +17599,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Penyair",
@@ -17594,7 +17617,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pezcuis",
@@ -17612,7 +17635,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Piba",
@@ -17630,7 +17653,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pico",
@@ -17648,7 +17671,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pipe Bueno",
@@ -17666,7 +17689,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Pitty",
@@ -17684,7 +17707,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Posdata",
@@ -17702,7 +17725,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Posguerra",
@@ -17720,7 +17743,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Possanti",
@@ -17738,7 +17761,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Power Burkas",
@@ -17756,7 +17779,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Premolar",
@@ -17774,7 +17797,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Princesa Alba",
@@ -17792,7 +17815,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Puro Suco",
@@ -17810,7 +17833,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Puterrier",
@@ -17828,7 +17851,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "QMAR",
@@ -17846,7 +17869,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Quinteto Astor Piazzolla",
@@ -17864,7 +17887,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Quinteto Revolucionario + Silvio Zalambani",
@@ -17882,7 +17905,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rachel Reis",
@@ -17900,7 +17923,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Racionais MC's",
@@ -17918,7 +17941,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rael",
@@ -17936,7 +17959,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ralph Beaubrun",
@@ -17954,7 +17977,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ramiro Boero Orquesta",
@@ -17972,7 +17995,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Raquel Dimantas",
@@ -17990,7 +18013,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "RDD",
@@ -18008,7 +18031,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rebe",
@@ -18021,12 +18044,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "ES",
+   "pais": "ES",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rebelot",
@@ -18044,7 +18067,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rels B",
@@ -18062,7 +18085,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rey Bichito",
@@ -18080,7 +18103,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ricacosa",
@@ -18098,7 +18121,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rita Payés y Lucía Fumero",
@@ -18116,7 +18139,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ritorito",
@@ -18134,7 +18157,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "ritorito, STEVIE LAFLAMA",
@@ -18152,7 +18175,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "ROBI",
@@ -18170,7 +18193,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rocio Sensación",
@@ -18188,7 +18211,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rod Roche",
@@ -18206,7 +18229,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rodrigo Ogi",
@@ -18224,7 +18247,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Roko Banana",
@@ -18242,7 +18265,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Roman Roberts",
@@ -18260,7 +18283,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Romulo Fróes",
@@ -18278,7 +18301,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Roy Borland",
@@ -18296,7 +18319,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Rubén Blades",
@@ -18314,7 +18337,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ryu, the Runner",
@@ -18332,7 +18355,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "RØZ",
@@ -18350,7 +18373,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "SACRALVNA",
@@ -18368,7 +18391,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Saguxar",
@@ -18386,7 +18409,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Salas Flaco",
@@ -18399,12 +18422,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sarah Negra",
@@ -18422,7 +18445,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sari Carri",
@@ -18440,7 +18463,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sasmo",
@@ -18458,7 +18481,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Scott y Los Pelmazos",
@@ -18476,7 +18499,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Se picó tango",
@@ -18494,7 +18517,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Seggs Tape",
@@ -18512,7 +18535,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "segundos auxilios",
@@ -18530,7 +18553,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Selene & Afromak",
@@ -18548,7 +18571,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sensible Soccers",
@@ -18566,7 +18589,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sexcorp",
@@ -18584,7 +18607,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Shogun",
@@ -18602,7 +18625,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Shoosh",
@@ -18620,7 +18643,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Siddhartha",
@@ -18638,7 +18661,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Silvia Katz",
@@ -18656,7 +18679,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sílvia Pérez Cruz",
@@ -18674,10 +18697,10 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
-   "artista": "Simoncito",
+   "artista": "Simoncito & Stridah",
    "disco": "Tirar la casa por la ventana",
    "sello": "",
    "fuentes": [
@@ -18687,12 +18710,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sismo en Bucarest",
@@ -18710,7 +18733,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Soema Montenegro",
@@ -18728,7 +18751,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sofia Rei",
@@ -18746,7 +18769,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Soprü",
@@ -18764,7 +18787,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "sorosoro",
@@ -18782,7 +18805,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "SOTABOSC",
@@ -18800,7 +18823,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sotam",
@@ -18818,7 +18841,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sotomayor",
@@ -18836,7 +18859,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Soui Uno",
@@ -18849,12 +18872,12 @@
      "pts": 3
     }
    ],
-   "origen": "ES",
-   "pais": "ES",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Sr. Chinarro",
@@ -18872,7 +18895,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Stampida",
@@ -18890,7 +18913,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Summer of Hate",
@@ -18908,7 +18931,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Supernova",
@@ -18926,7 +18949,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Susana Baca",
@@ -18944,7 +18967,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Taliska",
@@ -18962,43 +18985,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
-  },
-  {
-   "artista": "Tangorra",
-   "disco": "En trance",
-   "sello": "",
-   "fuentes": [
-    {
-     "lista": "fracturaexpuesta",
-     "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "AR",
-   "pais": "AR",
-   "puntos": 3,
-   "listas": 1,
-   "primeros": 0,
-   "rank": 407
-  },
-  {
-   "artista": "Tangorra Orquesta Atípica",
-   "disco": "En trance",
-   "sello": "",
-   "fuentes": [
-    {
-     "lista": "input",
-     "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "AR",
-   "pais": "AR",
-   "puntos": 3,
-   "listas": 1,
-   "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tayob J.",
@@ -19016,7 +19003,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Teo6s",
@@ -19034,7 +19021,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Teolucadamo",
@@ -19047,12 +19034,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL",
+   "origen": "ES",
+   "pais": "ES",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Teresinha Landeiro",
@@ -19070,7 +19057,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Terminal Guadalupe",
@@ -19088,7 +19075,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Teto & WIU",
@@ -19106,7 +19093,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "The Camarada Tango Quartet",
@@ -19124,7 +19111,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tietê",
@@ -19142,7 +19129,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tipa Tipo",
@@ -19160,7 +19147,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tito Double P",
@@ -19178,7 +19165,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "TOKIODK",
@@ -19196,7 +19183,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tonya Nina & Fausto Lobo",
@@ -19214,7 +19201,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tori Inu",
@@ -19232,7 +19219,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "torrente, Juan One",
@@ -19250,7 +19237,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Totô de Babalong",
@@ -19268,7 +19255,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "TRAVO",
@@ -19286,7 +19273,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Trip Tease",
@@ -19304,7 +19291,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Triple Ente",
@@ -19322,7 +19309,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "TRISOMÍA",
@@ -19340,7 +19327,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Triste y Gorda",
@@ -19358,7 +19345,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Troubless & DJ Secio",
@@ -19376,7 +19363,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Troylo Delay",
@@ -19394,7 +19381,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Tunder",
@@ -19412,7 +19399,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "TZ da Coronel",
@@ -19430,7 +19417,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Ubu Reynold",
@@ -19448,7 +19435,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Un poroto",
@@ -19466,7 +19453,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Unidos X La Cumbia",
@@ -19484,7 +19471,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Utópico Amanecer",
@@ -19502,7 +19489,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Vadik Barrón",
@@ -19520,7 +19507,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Víbora",
@@ -19538,7 +19525,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Victor Xamã",
@@ -19556,7 +19543,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Vinuetto",
@@ -19574,7 +19561,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Violeta Castillo",
@@ -19587,12 +19574,12 @@
      "pts": 3
     }
    ],
-   "origen": "LA",
-   "pais": "CL,AR",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Violins",
@@ -19610,7 +19597,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Visiones",
@@ -19628,7 +19615,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Vuelve el Tango",
@@ -19646,7 +19633,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Weed 420",
@@ -19660,11 +19647,11 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "VE",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Weed 420",
@@ -19678,11 +19665,11 @@
     }
    ],
    "origen": "LA",
-   "pais": "CL",
+   "pais": "VE",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Wow Popy",
@@ -19700,7 +19687,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Xartinreligion",
@@ -19718,7 +19705,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Xeno Fernández",
@@ -19736,7 +19723,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Yago Oproprio",
@@ -19754,7 +19741,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Yami Safdie",
@@ -19772,7 +19759,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Yerai Cortés",
@@ -19790,7 +19777,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "YORCHH",
@@ -19808,7 +19795,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "YSY A",
@@ -19826,7 +19813,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Yunk Vino",
@@ -19844,7 +19831,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "Zara Colombo",
@@ -19862,7 +19849,7 @@
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
-   "rank": 407
+   "rank": 408
   },
   {
    "artista": "22Ruzz",
@@ -19881,7 +19868,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Atomic Aggressor",
@@ -19900,7 +19887,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Auka",
@@ -19919,7 +19906,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Critical Defiance",
@@ -19938,7 +19925,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Cuando el Problema No Existe",
@@ -19957,7 +19944,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Deadkings",
@@ -19976,7 +19963,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Deathwards",
@@ -19995,7 +19982,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Delatores",
@@ -20014,7 +20001,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Elio Toffana",
@@ -20033,7 +20020,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Geassassin, Solo Cadáver & Drama Theme",
@@ -20052,7 +20039,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Hateclash",
@@ -20071,7 +20058,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Hermanos Espinoza",
@@ -20090,7 +20077,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Los Peores de Chile",
@@ -20109,7 +20096,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Matamune",
@@ -20128,7 +20115,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Racal Tresvecestres",
@@ -20147,7 +20134,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "RATA",
@@ -20166,7 +20153,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Rotten Tomb",
@@ -20185,7 +20172,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Shinigami",
@@ -20204,7 +20191,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Superbronca",
@@ -20223,7 +20210,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Thiago Elniño",
@@ -20242,7 +20229,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   },
   {
    "artista": "Voikot",
@@ -20261,7 +20248,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 878
+   "rank": 877
   }
  ]
 }

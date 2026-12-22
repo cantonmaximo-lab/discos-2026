@@ -80,7 +80,6 @@ Bernal || ES
 Bestia Bebé || AR
 Bia Soull || LA
 Bianca y los cortados || AR
-Bic || LA
 Bill Orcutt, Mabe Fratti || LA
 Black Pantera || LA
 Boards of Canada || X
@@ -117,7 +116,6 @@ Castellanos || LA
 Catalina Ammaturo || AR
 Catalina y las Bordonas de Oro || LA
 Cecilia Gauna || AR
-Cero || LA
 CESRV, Febem, Fleezus || LA
 Charli XCX || X
 Chechi de Marcos || AR
@@ -134,7 +132,6 @@ Ciegossordomudos || LA
 Clamor || AR
 Clarent || LA
 Clau Aniz || LA
-Clúster || LA
 Cocanha || X
 Coghlan || AR
 Columpios al Suelo || LA
@@ -164,9 +161,7 @@ Dandara || AR
 dani dicostas || ES
 Daniela Andrade || LA
 Danny Ocean || LA
-Dano, Mir Nicolás, H de Perra & Cerounno || ES
 Dante Spinetta || AR
-Davus || AR
 Dayvan || AR
 De Mar & Río || LA
 Deadkings || LA
@@ -176,7 +171,6 @@ Delatores || LA
 Deprisa || LA
 Derrumbando Defensas || LA
 Desalmar || AR
-Diego Jaar || LA
 Diiv || X
 Diles Que No Me Maten || LA
 Dillom || AR
@@ -185,7 +179,6 @@ DJ Ramon Sucesso || LA
 DJ URUTAU || LA
 Doctor Nativo || LA
 Dolores Solá || AR
-Donny Graff || LA
 doppel gangs || AR
 Draco Rosa || LA
 Dry Cleaning || X
@@ -220,7 +213,6 @@ Empress Of || LA
 Encarta 98 || LA
 Enjambre || LA
 Enjoy Canoa & Lost Twin || ES
-Enzocerobulto || LA
 Erick Hervé || ES
 Erik Urano || ES
 Error Vanessa || AR
@@ -259,7 +251,6 @@ Fotos Viejas || AR
 Francisca Valenzuela || LA
 Fred again.. & LATIN MAFIA || LA
 Fresno || LA
-Fro! || LA
 Froid || LA
 From || ES
 Fundación Sonar y OSN || LA
@@ -307,7 +298,6 @@ Holanda, Pipo Pardellas || AR
 Honey Dijon || X
 Hostia Pedagógica || ES
 Hélio Batalha || X
-III Puñales || ES
 Incluso Si Es Un Susurro Soviético || LA
 Ine Güemes || AR
 Infinito Latente || LA
@@ -320,7 +310,6 @@ Isla Mujeres || AR
 Isma || LA
 Ismael Grossman || AR
 IZA || LA
-Iza Tkm || LA
 Jaime Guevara || LA
 Jaloner y Dabe || ES
 Jara Bta || LA
@@ -346,7 +335,6 @@ Juan Villareal y Emiliano Messiez || AR
 Juana Everett || ES
 Juane Pellegrin || AR
 Juanes || LA
-Juicynise || LA
 Juliana Linhares || LA
 Juliana Quédate Otro Día || LA
 Julieta Laso || AR
@@ -414,7 +402,6 @@ Lourenço Rebetez || LA
 Lu Glass || AR
 luci le || LA
 Ludovic || LA
-Luis7Lunes & Kid Sánchez || ES
 Luiz Barata || LA
 Lumtz || AR
 Luna Roja y las Guitarras Negras || AR
@@ -458,7 +445,6 @@ Melissa Aldana || LA
 Melly || LA
 Meridian Brothers, IMS || LA
 Metal || LA
-Metrika || LA
 Mia Zeta || AR
 MIG-21 || LA
 Milagros Amud || AR
@@ -528,7 +514,6 @@ Pablo Dacal || AR
 Pablo Gignoli || AR
 Pablo Jaurena || AR
 Pablo y Los Ciervos Dorados || ES
-Pachu || LA
 paco te quiero || ES
 Paloma Morphy || LA
 Papangu || LA
@@ -583,7 +568,6 @@ Rawayana || LA
 RAYE || X
 Razones para el Olvido || LA
 Raül Refree || ES
-Rebe || LA
 Rebelot || AR
 Rels B || ES
 Renaldo & Clara || ES
@@ -605,14 +589,12 @@ Roël Calister || X
 Ruben Ramos || X
 Rubio || LA
 Rubén Blades || LA
-Rxnde Akozta & Delle Digga || LA
 Ryan || AR
 Ryan Castro y J Balvin || LA
 Ryan Fidelis || LA
 RØZ || LA
 Sa!koro || LA
 Safety Trance || LA
-Salas Flaco || LA
 Samba de Coco Raízes de Arcoverde || LA
 Sampa The Great || X
 samuelpochi || LA
@@ -636,7 +618,6 @@ Siddhartha || LA
 Siempre No || LA
 Siete9 || LA
 Silvia Katz || AR
-Simoncito || LA
 Six Sex || AR
 Slayyyter || X
 Slowkiss || LA
@@ -648,7 +629,6 @@ Son Rompe Pera || LA
 Soprü || LA
 sorosoro || LA
 Sotomayor || LA
-Soui Uno || ES
 Sparklmami || X
 Sr. Chinarro || ES
 Stampida || LA
@@ -666,7 +646,6 @@ Tangorra Orquesta Atípica || AR
 Tayob J. || PT
 Teo6s || LA
 Teodioteodio || LA
-Teolucadamo || LA
 Teresinha Landeiro || PT
 Terminal Guadalupe || LA
 The Camarada Tango Quartet || AR
@@ -708,7 +687,6 @@ Vic Deal || LA
 Vicente Colombo || AR
 Villano Antillano || LA
 Vince Staples || X
-Violeta Castillo || LA
 Violins || LA
 Visiones || AR
 Vita || LA
@@ -718,7 +696,6 @@ Viva Belgrado || ES
 Voikot || LA
 Vuelve el Tango || AR
 Víctimas de Vértigo || LA
-Weed 420 || LA
 Westside Cowboy || X
 Whodamanny || X
 Winona Riders || AR
@@ -973,3 +950,26 @@ Indio y los Fundamentalistas del Aire Acondicionado || AR
 Sasmo || LA
 Ela Minus & Nick León || LA
 DJ Sem Futuro || LA
+Davus || LA
+Iza Tkm || LA
+Bic || AR
+Cero* || AR
+Clúster || AR
+Donny Graff || LA
+Enzocerobulto || AR
+Fro! || AR
+Juicynise || AR
+Metrika || ES
+Pachu || LA
+Rebe || ES
+Salas Flaco || AR
+Simoncito & Stridah || AR
+Teolucadamo || ES
+Violeta Castillo || AR
+Weed 420 || LA
+Rxnde Akozta & Delle Digga || LA
+Diego Jaar || LA
+Luis7Lunes & Kid Sánchez || LA
+Dano, Mir Nicolás, H de Perra & Cerounno || AR
+III Puñales || LA
+Soui Uno || AR

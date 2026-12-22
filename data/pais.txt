@@ -48,7 +48,6 @@ Clau Aniz || BR
 Como Asesinar a Felipes || CL
 Crise || BR
 Edgar & Os Fita || BR
-Iza Tkm || CL
 Juçara Marçal & Thais Nicodemo || BR
 Maglore || BR
 OGermano || BR
@@ -60,7 +59,6 @@ Eladio Carrión || PR
 La Brígida Orquesta || CL
 Melissa Aldana || CL
 nigeria futebol clube || BR
-Rxnde Akozta & Delle Digga || CO
 Víctimas de Vértigo || CO
 Juliana Quédate Otro Día || CO
 Kiera Quispe || PE
@@ -179,7 +177,6 @@ Balta || UY
 BATOPILAS || MX
 Battle of the Drums || HN
 Bebé || BR
-Bic || CL
 Bill Orcutt, Mabe Fratti || GT
 Caibo || VE
 Camilo || CO
@@ -188,14 +185,12 @@ Capricho || CL
 Carlos Cabezas || CL
 Carlos Méndez || PA
 Carlos Rizzi || CO
-Cero || CL
 Chococorn And The Sugarcanes || BR
 Chu Chi Cha || CL
 Chúpame el Dedo || CO
 Ciarán || CL
 Ciegossordomudos || CO
 Clarent || PR
-Clúster || CL
 Conejo Esquizoide || CL
 Congreso || CL
 Dalvin La Melodía || DO
@@ -203,10 +198,8 @@ Daniela Andrade || HN
 Danny Ocean || VE
 De Mar & Río || CO
 Deprisa || CL
-Diego Jaar || PR,DO
 DJ URUTAU || BR
 Doctor Nativo || GT
-Donny Graff || CL
 Eazy Nolan || CL
 Eddy Marcano y Jesús “Pingüino” González || VE
 El Arkeólogo || CO
@@ -214,7 +207,6 @@ El daño ya está hecho || CL
 El David Aguilar || MX
 El Maquinista || CO
 EMJAY || MX
-Enzocerobulto || CL
 Espirl || CO
 Estela Ríos || CL
 f18 || CL
@@ -223,7 +215,6 @@ Felix Mul Yac FAMY || GT
 Fossilization || BR
 Fother Muckers || CL
 Fresno || BR
-Fro! || CL
 Froid || BR
 Fundación Sonar y OSN || CR
 Gabriella Olivo || MX
@@ -252,7 +243,6 @@ João Gomes || BR
 Joaquina || VE
 Jovem Dionisio || BR
 Juanes || CO
-Juicynise || CL
 Kane || CL
 Kei Linch || CO
 Kenia Os || MX
@@ -277,7 +267,6 @@ MC Ari & Mctemático || CO,VE
 Melanie Santiler || CU
 Melly || BR
 Meridian Brothers, IMS || CO
-Metrika || CL
 MINTTT do Grelão || BR
 Modesto Cepeda || PR
 mono guitarra || CL
@@ -298,7 +287,6 @@ Ofilio Picón || VE
 Onemillonkisses y Freddy Moreno || MX
 OP3RADOR || VE
 Os Amantes || BR
-Pachu || CL
 Paloma Morphy || MX
 Paul Beaubrun || HT
 Pedro Capó || PR
@@ -312,7 +300,6 @@ Racionais MC's || BR
 Ralph Beaubrun || HT
 Rancore || BR
 Raquel Dimantas || BR
-Rebe || CL
 Ritorito || CL
 ritorito, STEVIE LAFLAMA || CL
 ROBI || PR
@@ -321,7 +308,6 @@ Romulo Fróes || BR
 Rubén Blades || PA
 RØZ || MX
 Safety Trance || VE
-Salas Flaco || CL
 Samba de Coco Raízes de Arcoverde || BR
 samuelpochi || VE
 Sari Carri || PY
@@ -330,7 +316,6 @@ segundos auxilios || MX
 Selene & Afromak || CO,VE
 Shogun || CL
 Siddhartha || MX
-Simoncito || CL
 Son Rompe Pera || MX
 Soprü || BR
 sorosoro || BR
@@ -339,7 +324,6 @@ Stampida || CL
 Susana Baca || PE
 Taliska || BR
 Teo6s || CL
-Teolucadamo || CL
 Terminal Guadalupe || BR
 Tietê || BR
 Tipa Tipo || PE
@@ -350,10 +334,8 @@ Trip Tease || MX
 Ubu Reynold || CO
 Unidos X La Cumbia || CL
 Vadik Barrón || BO
-Violeta Castillo || CL,AR
 Violins || BR
 Vita || BR
-Weed 420 || CL
 Wow Popy || CU
 Xartinreligion || CL
 Xeno Fernández || CL
@@ -461,7 +443,6 @@ chicoplastic || PY
 Daniela Lalita || PE
 lilen || CL
 Pico || MX
-Dano, Mir Nicolás, H de Perra & Cerounno || AR
 Boi Bumbá Caprichoso || BR
 Cella || BR
 DJ Astronauta || BR
@@ -482,3 +463,12 @@ TRIVIA || BR
 Sasmo || MX
 Ela Minus & Nick León || CO
 DJ Sem Futuro || BR,PT
+Davus || UY
+Iza Tkm || MX
+Donny Graff || MX
+Pachu || PY
+Weed 420 || VE
+Rxnde Akozta & Delle Digga || CU,UY
+Diego Jaar || DO
+Luis7Lunes & Kid Sánchez || CO,PA
+III Puñales || CL

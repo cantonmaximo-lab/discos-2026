@@ -490,7 +490,7 @@ Clarisse e os Desviados - Desvio Padrão || https://cdn-images.dzcdn.net/images/
 Claudette Soares - O Mundo É Ruim Para Quem Não Sabe Esperar || https://cdn-images.dzcdn.net/images/cover/c3fc7873b5f147ee515fa9c1cd255284/250x250-000000-80-0-0.jpg || NO || Claudette Soares / O Mundo É Ruim pra Quem Não Sabe Esperar
 Claudia Zuazo - De mí || https://cdn-images.dzcdn.net/images/cover/549b87675e00da9a7d6dfee59b38ce70/250x250-000000-80-0-0.jpg || OK
 Cloe Abigail - Oscuro Corazón || https://cdn-images.dzcdn.net/images/cover/1a757f91b974934b5823a2349a9d141d/250x250-000000-80-0-0.jpg || OK
-Clúster - Entre el progreso y el caboverdiano || https://cdn-images.dzcdn.net/images/cover/e0198efc22c17a1c97e0113138561cea/250x250-000000-80-0-0.jpg || MANUAL || Cluster / Entre el Progreso y el Caboverdeano (Deluxe Edition)
+Clúster - Entre el progreso y el caboverdiano || https://cdn-images.dzcdn.net/images/cover/8b27d37a837380d5bb01071d5d63c672/250x250-000000-80-0-0.jpg || MANUAL || Cluster / Entre el Progreso y el Caboverdeano (corrección del editor, edición estándar)
 Coghlan - Hiper Coghlan || https://cdn-images.dzcdn.net/images/cover/e755b669930acd025f23a434e7a37106/250x250-000000-80-0-0.jpg || OK
 Conejo Esquizoide - Herbario (EP) || https://lastfm.freetls.fastly.net/i/u/300x300/d8e4db52dd6b47fd97bfea16609c88d2.png || MANUAL || Last.fm
 Congreso - Congreso Invita ||  || NO
@@ -897,3 +897,5 @@ Shinigami - 11:11 || https://cdn-images.dzcdn.net/images/cover/38365ebf1e6cf7260
 Superbronca - Consume || https://cdn-images.dzcdn.net/images/cover/37fedf230bb29e77d19b23134b17ff13/250x250-000000-80-0-0.jpg || OK
 Thiago Elniño - Canjerê || https://cdn-images.dzcdn.net/images/cover/7cb3769f58b16a607ca76b03b86a1040/250x250-000000-80-0-0.jpg || OK
 Voikot - Pisando el asfalto || https://cdn-images.dzcdn.net/images/cover/f4c43ff270acdb003ded77bc1718141f/250x250-000000-80-0-0.jpg || OK
+Simoncito & Stridah - Tirar la casa por la ventana || https://cdn-images.dzcdn.net/images/cover/3f79e223cdb8ef894b8c77acb433a773/250x250-000000-80-0-0.jpg || OK
+Cero* - Yo Pray || https://cdn-images.dzcdn.net/images/cover/34cb00139083a9da84fc4a4ab5b10c77/250x250-000000-80-0-0.jpg || OK
