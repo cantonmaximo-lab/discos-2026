@@ -1,0 +1,11 @@
+# medio: Revista KX
+# titulo: Nuestros discos favoritos del 2026: la selección de Andrés (nacionales)
+# region: Argentina
+# url: https://www.instagram.com/p/Dg7ynyskTJ9/
+# tipo: ranked
+# origen: AR
+# pais: AR
+# nota: Ranking nacional de un integrante del staff; los internacionales iberoamericanos van con su posición en el ranking internacional
+1. Marina Fages - Atalaya avalancha
+2. Camionero - Pruebas de contacto
+3. Bestia Bebé - Yendo rápido a ningún lugar

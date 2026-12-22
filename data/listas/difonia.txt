@@ -1,0 +1,15 @@
+# medio: Difonia
+# titulo: Melhores discos de rap/R&B 2026 (solo discos iberoamericanos)
+# region: Hip hop (Brasil)
+# url: https://difonia.com.br/2026/12/22/melhores-discos-de-rap-rb-2026/
+# tipo: ranked
+# origen: LA
+# pais: BR
+# genero: rap
+# total: 15
+2. Zudizilla - Quintessência
+3. h0tn1k - lo que puedo hacer para mejorar es hacer plata
+7. Emicida - Emicida Racional VL2
+8. Febem, Fleezus & CESRV - BRIME!!
+12. Brandão - Isso É Trap Vol. 2
+15. PIFF - A Reconstrução da Essência

@@ -1,0 +1,10 @@
+# medio: Resident Advisor
+# titulo: The Best Records of 2026 (solo discos iberoamericanos)
+# region: Internacional (electrónica)
+# url: https://es.ra.co/features/4535
+# tipo: ranked
+# origen: X
+# pais: GB
+# total: 25
+12. PT Musik - Consumação
+15. Debit - Potpourri
