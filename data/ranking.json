@@ -607,48 +607,15 @@
    "n": 25
   },
   {
-   "id": "revistakx-andres",
+   "id": "revistakx",
    "medio": "Revista KX",
-   "titulo": "Nuestros discos favoritos del 2026: la selección de Andrés (nacionales)",
-   "region": "Argentina",
-   "url": "https://www.instagram.com/p/Dg7ynyskTJ9/",
-   "tipo": "ranked",
-   "origen": "AR",
-   "pais": "AR",
-   "n": 3
-  },
-  {
-   "id": "revistakx-cami",
-   "medio": "Revista KX",
-   "titulo": "Nuestros discos favoritos del 2026: la selección de Cami (nacionales)",
-   "region": "Argentina",
-   "url": "https://www.instagram.com/p/Dg0BtvhEdwl/",
-   "tipo": "ranked",
-   "origen": "AR",
-   "pais": "AR",
-   "n": 10
-  },
-  {
-   "id": "revistakx-dante",
-   "medio": "Revista KX",
-   "titulo": "Nuestros discos favoritos del 2026: la selección de Dante (nacionales)",
-   "region": "Argentina",
-   "url": "https://www.instagram.com/p/DhBepnWEog_/",
-   "tipo": "ranked",
-   "origen": "AR",
-   "pais": "AR",
-   "n": 10
-  },
-  {
-   "id": "revistakx-guido",
-   "medio": "Revista KX",
-   "titulo": "Nuestros discos favoritos del 2026: la selección de Guido (nacionales)",
+   "titulo": "Nuestros discos favoritos del 2026 (selecciones del staff: Guido, Cami, Andrés y Dante)",
    "region": "Argentina",
    "url": "https://www.instagram.com/p/DgxhD2wEb__/",
    "tipo": "ranked",
    "origen": "AR",
    "pais": "AR",
-   "n": 11
+   "n": 29
   },
   {
    "id": "rollingstone-br-rap",
@@ -842,7 +809,7 @@
      "pts": 6
     },
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 9,
      "pts": 4
     },
@@ -1197,74 +1164,6 @@
    "rank": 5
   },
   {
-   "artista": "Camionero",
-   "disco": "Pruebas de contacto",
-   "sello": "El Patio / Tradición Records",
-   "fuentes": [
-    {
-     "lista": "revistakx-cami",
-     "pos": 1,
-     "pts": 8
-    },
-    {
-     "lista": "revistakx-guido",
-     "pos": 1,
-     "pts": 8
-    },
-    {
-     "lista": "revistakx-andres",
-     "pos": 2,
-     "pts": 6
-    },
-    {
-     "lista": "rollingstone-es-arg",
-     "pos": 5,
-     "pts": 6
-    },
-    {
-     "lista": "indieclub",
-     "pos": 8,
-     "pts": 4
-    },
-    {
-     "lista": "indiehoy",
-     "pos": 8,
-     "pts": 4
-    },
-    {
-     "lista": "revistakx-dante",
-     "pos": 9,
-     "pts": 4
-    },
-    {
-     "lista": "estacionk2",
-     "pos": null,
-     "pts": 4
-    },
-    {
-     "lista": "eltesoro",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "florviva",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "interzine",
-     "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "AR",
-   "pais": "AR",
-   "puntos": 53,
-   "listas": 11,
-   "primeros": 2,
-   "rank": 6
-  },
-  {
    "artista": "sueter7",
    "disco": "Todo salió bien en la sencilla Villa Quién",
    "sello": "1/4 Compañía Discográfica",
@@ -1275,7 +1174,7 @@
      "pts": 8
     },
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 1,
      "pts": 8
     },
@@ -1335,7 +1234,7 @@
    "puntos": 50,
    "listas": 12,
    "primeros": 2,
-   "rank": 7
+   "rank": 6
   },
   {
    "artista": "Inundaremos",
@@ -1408,80 +1307,7 @@
    "puntos": 50,
    "listas": 12,
    "primeros": 1,
-   "rank": 8
-  },
-  {
-   "artista": "CA7RIEL & Paco Amoroso",
-   "disco": "Free Spirits",
-   "sello": "5020 Records",
-   "fuentes": [
-    {
-     "lista": "billboard-latin",
-     "pos": 2,
-     "pts": 6
-    },
-    {
-     "lista": "rollingstone-es",
-     "pos": 2,
-     "pts": 6
-    },
-    {
-     "lista": "mehaceruido",
-     "pos": 5,
-     "pts": 6
-    },
-    {
-     "lista": "revistakx-cami",
-     "pos": 7,
-     "pts": 4
-    },
-    {
-     "lista": "revistakx-guido",
-     "pos": 8,
-     "pts": 4
-    },
-    {
-     "lista": "indieclub",
-     "pos": 9,
-     "pts": 4
-    },
-    {
-     "lista": "estacionk2",
-     "pos": null,
-     "pts": 4
-    },
-    {
-     "lista": "elritmo",
-     "pos": 14,
-     "pts": 3
-    },
-    {
-     "lista": "rollingstone-latin",
-     "pos": 20,
-     "pts": 3
-    },
-    {
-     "lista": "eltesoro",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "input",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "kexp",
-     "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "AR",
-   "pais": "AR",
-   "puntos": 49,
-   "listas": 12,
-   "primeros": 0,
-   "rank": 9
+   "rank": 7
   },
   {
    "artista": "Faenna",
@@ -1534,7 +1360,75 @@
    "puntos": 47,
    "listas": 8,
    "primeros": 2,
-   "rank": 10
+   "rank": 8
+  },
+  {
+   "artista": "CA7RIEL & Paco Amoroso",
+   "disco": "Free Spirits",
+   "sello": "5020 Records",
+   "fuentes": [
+    {
+     "lista": "billboard-latin",
+     "pos": 2,
+     "pts": 6
+    },
+    {
+     "lista": "rollingstone-es",
+     "pos": 2,
+     "pts": 6
+    },
+    {
+     "lista": "mehaceruido",
+     "pos": 5,
+     "pts": 6
+    },
+    {
+     "lista": "revistakx",
+     "pos": 7,
+     "pts": 4
+    },
+    {
+     "lista": "indieclub",
+     "pos": 9,
+     "pts": 4
+    },
+    {
+     "lista": "estacionk2",
+     "pos": null,
+     "pts": 4
+    },
+    {
+     "lista": "elritmo",
+     "pos": 14,
+     "pts": 3
+    },
+    {
+     "lista": "rollingstone-latin",
+     "pos": 20,
+     "pts": 3
+    },
+    {
+     "lista": "eltesoro",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "input",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "kexp",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "origen": "AR",
+   "pais": "AR",
+   "puntos": 45,
+   "listas": 11,
+   "primeros": 0,
+   "rank": 9
   },
   {
    "artista": "Hesse Kassel",
@@ -1597,7 +1491,7 @@
    "puntos": 43,
    "listas": 10,
    "primeros": 1,
-   "rank": 11
+   "rank": 10
   },
   {
    "artista": "Broke Carrey",
@@ -1670,7 +1564,7 @@
    "puntos": 42,
    "listas": 12,
    "primeros": 0,
-   "rank": 12
+   "rank": 11
   },
   {
    "artista": "Triángulo de Amor Bizarro",
@@ -1734,7 +1628,7 @@
    "puntos": 42,
    "listas": 10,
    "primeros": 1,
-   "rank": 13
+   "rank": 12
   },
   {
    "artista": "AgusFortnite2008 & Stiffy",
@@ -1803,7 +1697,7 @@
    "puntos": 41,
    "listas": 11,
    "primeros": 0,
-   "rank": 14
+   "rank": 13
   },
   {
    "artista": "Antropoceno",
@@ -1871,7 +1765,7 @@
    "puntos": 40,
    "listas": 11,
    "primeros": 1,
-   "rank": 15
+   "rank": 14
   },
   {
    "artista": "Trueno",
@@ -1940,7 +1834,7 @@
    "puntos": 40,
    "listas": 11,
    "primeros": 0,
-   "rank": 16
+   "rank": 15
   },
   {
    "artista": "Karol G",
@@ -1998,7 +1892,7 @@
    "puntos": 40,
    "listas": 9,
    "primeros": 1,
-   "rank": 17
+   "rank": 16
   },
   {
    "artista": "Chuwi",
@@ -2052,6 +1946,59 @@
    "puntos": 39,
    "listas": 8,
    "primeros": 2,
+   "rank": 17
+  },
+  {
+   "artista": "Camionero",
+   "disco": "Pruebas de Contacto",
+   "sello": "El Patio / Tradición Records",
+   "fuentes": [
+    {
+     "lista": "revistakx",
+     "pos": 1,
+     "pts": 8
+    },
+    {
+     "lista": "rollingstone-es-arg",
+     "pos": 5,
+     "pts": 6
+    },
+    {
+     "lista": "indieclub",
+     "pos": 8,
+     "pts": 4
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 8,
+     "pts": 4
+    },
+    {
+     "lista": "estacionk2",
+     "pos": null,
+     "pts": 4
+    },
+    {
+     "lista": "eltesoro",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "florviva",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "origen": "AR",
+   "pais": "AR",
+   "puntos": 35,
+   "listas": 8,
+   "primeros": 1,
    "rank": 18
   },
   {
@@ -2166,59 +2113,6 @@
    "rank": 20
   },
   {
-   "artista": "Bestia Bebé",
-   "disco": "Yendo rápido a ningún lugar",
-   "sello": "Primavera Labels / Laptra",
-   "fuentes": [
-    {
-     "lista": "revistakx-cami",
-     "pos": 2,
-     "pts": 6
-    },
-    {
-     "lista": "revistakx-andres",
-     "pos": 3,
-     "pts": 6
-    },
-    {
-     "lista": "indieclub",
-     "pos": 4,
-     "pts": 6
-    },
-    {
-     "lista": "indiehoy",
-     "pos": 13,
-     "pts": 3
-    },
-    {
-     "lista": "elritmo",
-     "pos": 15,
-     "pts": 3
-    },
-    {
-     "lista": "eltesoro",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "input",
-     "pos": null,
-     "pts": 3
-    },
-    {
-     "lista": "interzine",
-     "pos": null,
-     "pts": 3
-    }
-   ],
-   "origen": "AR",
-   "pais": "AR",
-   "puntos": 33,
-   "listas": 8,
-   "primeros": 0,
-   "rank": 21
-  },
-  {
    "artista": "Álvaro Díaz",
    "disco": "OMAKASE",
    "sello": "Universal Music Latino",
@@ -2269,7 +2163,7 @@
    "puntos": 32,
    "listas": 8,
    "primeros": 1,
-   "rank": 22
+   "rank": 21
   },
   {
    "artista": "Viva Belgrado",
@@ -2323,7 +2217,7 @@
    "puntos": 32,
    "listas": 8,
    "primeros": 1,
-   "rank": 22
+   "rank": 21
   },
   {
    "artista": "Maria Arnal",
@@ -2377,7 +2271,7 @@
    "puntos": 32,
    "listas": 8,
    "primeros": 0,
-   "rank": 24
+   "rank": 23
   },
   {
    "artista": "Mon Laferte",
@@ -2400,7 +2294,7 @@
      "pts": 4
     },
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 7,
      "pts": 4
     },
@@ -2430,7 +2324,7 @@
    "puntos": 32,
    "listas": 8,
    "primeros": 0,
-   "rank": 24
+   "rank": 23
   },
   {
    "artista": "Anitta",
@@ -2483,7 +2377,7 @@
    "puntos": 31,
    "listas": 8,
    "primeros": 1,
-   "rank": 26
+   "rank": 25
   },
   {
    "artista": "Buenos Vampiros",
@@ -2501,7 +2395,7 @@
      "pts": 6
     },
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 10,
      "pts": 4
     },
@@ -2536,7 +2430,7 @@
    "puntos": 31,
    "listas": 8,
    "primeros": 0,
-   "rank": 27
+   "rank": 26
   },
   {
    "artista": "Guerrita & Manu Beats",
@@ -2574,7 +2468,7 @@
    "puntos": 31,
    "listas": 5,
    "primeros": 2,
-   "rank": 28
+   "rank": 27
   },
   {
    "artista": "Six Sex",
@@ -2632,7 +2526,7 @@
    "puntos": 29,
    "listas": 9,
    "primeros": 0,
-   "rank": 29
+   "rank": 28
   },
   {
    "artista": "Alcalá Norte",
@@ -2685,7 +2579,7 @@
    "puntos": 29,
    "listas": 8,
    "primeros": 0,
-   "rank": 30
+   "rank": 29
   },
   {
    "artista": "Teodioteodio",
@@ -2733,7 +2627,7 @@
    "puntos": 28,
    "listas": 7,
    "primeros": 1,
-   "rank": 31
+   "rank": 30
   },
   {
    "artista": "Aiko el Grupo",
@@ -2792,7 +2686,7 @@
    "puntos": 27,
    "listas": 9,
    "primeros": 0,
-   "rank": 32
+   "rank": 31
   },
   {
    "artista": "BOM (Miranda!, Lali)",
@@ -2805,7 +2699,7 @@
      "pts": 8
     },
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 10,
      "pts": 4
     },
@@ -2840,6 +2734,54 @@
    "puntos": 27,
    "listas": 7,
    "primeros": 1,
+   "rank": 32
+  },
+  {
+   "artista": "Bestia Bebé",
+   "disco": "Yendo rápido a ningún lugar",
+   "sello": "Primavera Labels / Laptra",
+   "fuentes": [
+    {
+     "lista": "revistakx",
+     "pos": 2,
+     "pts": 6
+    },
+    {
+     "lista": "indieclub",
+     "pos": 4,
+     "pts": 6
+    },
+    {
+     "lista": "indiehoy",
+     "pos": 13,
+     "pts": 3
+    },
+    {
+     "lista": "elritmo",
+     "pos": 15,
+     "pts": 3
+    },
+    {
+     "lista": "eltesoro",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "input",
+     "pos": null,
+     "pts": 3
+    },
+    {
+     "lista": "interzine",
+     "pos": null,
+     "pts": 3
+    }
+   ],
+   "origen": "AR",
+   "pais": "AR",
+   "puntos": 27,
+   "listas": 7,
+   "primeros": 0,
    "rank": 33
   },
   {
@@ -3311,7 +3253,7 @@
    "sello": "Sony Music Entertainment Argentina",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 3,
      "pts": 6
     },
@@ -3739,7 +3681,7 @@
    "sello": "Senda Discos",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 5,
      "pts": 6
     },
@@ -4029,7 +3971,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-andres",
+     "lista": "revistakx",
      "pos": 1,
      "pts": 8
     },
@@ -4280,7 +4222,7 @@
    "sello": "Indie Folks",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 7,
      "pts": 4
     },
@@ -4687,7 +4629,7 @@
    "sello": "Sony Music Entertainment Argentina",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 8,
      "pts": 4
     },
@@ -4898,7 +4840,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 6,
      "pts": 4
     },
@@ -4964,7 +4906,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 5,
      "pts": 6
     },
@@ -5566,7 +5508,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 3,
      "pts": 6
     },
@@ -5706,7 +5648,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 2,
      "pts": 6
     },
@@ -5734,7 +5676,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-guido",
+     "lista": "revistakx",
      "pos": 4,
      "pts": 6
     },
@@ -6237,7 +6179,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 10,
      "pts": 4
     },
@@ -6405,7 +6347,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 7,
      "pts": 4
     },
@@ -7920,7 +7862,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 5,
      "pts": 6
     },
@@ -8471,7 +8413,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 9,
      "pts": 4
     },
@@ -10863,7 +10805,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 4,
      "pts": 6
     }
@@ -10989,7 +10931,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 3,
      "pts": 6
     }
@@ -11205,7 +11147,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 4,
      "pts": 6
     }
@@ -11349,7 +11291,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 2,
      "pts": 6
     }
@@ -11871,7 +11813,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 6,
      "pts": 4
     }
@@ -11997,7 +11939,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-cami",
+     "lista": "revistakx",
      "pos": 6,
      "pts": 4
     }
@@ -12681,7 +12623,7 @@
    "sello": "",
    "fuentes": [
     {
-     "lista": "revistakx-dante",
+     "lista": "revistakx",
      "pos": 8,
      "pts": 4
     }

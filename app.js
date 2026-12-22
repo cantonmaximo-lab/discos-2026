@@ -5,6 +5,9 @@
   const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
   const posTxt = (s, l) => s.pos ? s.pos + "° puesto" : (s.mencion ? "mención" : (l.tipo === "unranked" ? "sin orden" : "mención"));
   let COV = {};
+  const PAISES = {GB:"Reino Unido",US:"Estados Unidos",AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
+  const paisTxt = d => (d.pais || "").split(",").filter(Boolean).map(c => PAISES[c] || c).join(" y ");
+  const labTxt = d => [d.sello, paisTxt(d)].filter(Boolean).join(" · ");
   const key = d => d.artista + "|" + d.disco;
   const img = (d, lazy = true) => COV[key(d)]
     ? `<img src="${esc(COV[key(d)])}" alt="" ${lazy ? 'loading="lazy"' : ""}>`
@@ -21,14 +24,13 @@
         <span class="img">${img(d, false)}</span>
         <span class="tx"><span><span class="tag">#${esc(d.rank)} · ${esc(d.puntos)} puntos</span></span>
         <h3>${esc(d.artista)} - ${esc(d.disco)}</h3>
-        <span class="by">${esc(d.listas)} listas${d.sello ? " · " + esc(d.sello) : ""}</span></span></a>`;
+        <span class="by">${esc(d.listas)} listas${labTxt(d) ? " · " + esc(labTxt(d)) : ""}</span></span></a>`;
     };
     document.getElementById("bento").innerHTML = t3.map(card).join("");
 
     const q = document.getElementById("q"), qn = document.getElementById("qn"), rankEl = document.getElementById("rank");
     const P = new URLSearchParams(location.search);
     const pick = (v, ok, d) => ok.includes(v) ? v : d;
-    const PAISES = {GB:"Reino Unido",US:"Estados Unidos",AR:"Argentina",BO:"Bolivia",BR:"Brasil",CL:"Chile",CO:"Colombia",CR:"Costa Rica",CU:"Cuba",DO:"República Dominicana",EC:"Ecuador",ES:"España",GT:"Guatemala",HN:"Honduras",HT:"Haití",MX:"México",NI:"Nicaragua",PA:"Panamá",PE:"Perú",PR:"Puerto Rico",PT:"Portugal",PY:"Paraguay",SV:"El Salvador",UY:"Uruguay",VE:"Venezuela"};
     const cuenta = {}; D.forEach(d => { (d.pais || "").split(",").filter(Boolean).forEach(c => { cuenta[c] = (cuenta[c] || 0) + 1; }); });
     const sel = document.getElementById("pais");
     Object.keys(cuenta).filter(c => PAISES[c]).sort((a, b) => PAISES[a].localeCompare(PAISES[b], "es")).forEach(c => { const o = document.createElement("option"); o.value = c.toLowerCase(); o.textContent = `${PAISES[c]} (${cuenta[c]})`; sel.appendChild(o); });
@@ -78,11 +80,11 @@
         const id = "x" + i;
         const src = d.fuentes.map(s => { const l = L[s.lista];
           return `<li><span class="pos">${esc(posTxt(s, l))}</span><span><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.medio)}</a> · ${esc(l.titulo)}</span><span class="p">+${esc(s.pts)}</span></li>`; }).join("");
-        const hay = norm([d.disco, d.artista, d.sello, ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
+        const hay = norm([d.disco, d.artista, d.sello, paisTxt(d), ...d.fuentes.map(s => L[s.lista].medio)].join(" "));
         return `<li class="row${d.rank === 1 ? " first" : ""}" id="d${i}" data-q="${esc(hay)}">
           <span class="rk">${esc(d.rank)}</span>
           <span class="cv">${img(d)}</span>
-          <span class="t"><span class="al">${esc(d.disco)}</span><span class="ar">${esc(d.artista)}</span>${d.sello ? `<span class="lab">${esc(d.sello)}</span>` : ""}</span>
+          <span class="t"><span class="al">${esc(d.disco)}</span><span class="ar">${esc(d.artista)}</span>${labTxt(d) ? `<span class="lab">${esc(labTxt(d))}</span>` : ""}</span>
           <span class="pts"><b>${esc(d.puntos)}<small>pts</small></b><span class="bar" style="--l:${(d.puntos / max).toFixed(3)}"><i></i></span><span>${esc(d.listas)} ${d.listas === 1 ? "lista" : "listas"}</span></span>
           <button class="tog" type="button" aria-expanded="false" aria-controls="${id}">Ver listas<span class="sr"> de ${esc(d.disco)}</span></button>
           <div class="det" id="${id}" hidden><ul>${src}</ul></div>
@@ -123,7 +125,7 @@
     if (data.actualizado) document.getElementById("upd").textContent = "Actualizado el " + data.actualizado + ".";
 
     addEventListener("claude:export", e => e.detail.setRows("#rank", D.map(d => ({
-      "#": d.rank, Disco: d.disco, Artista: d.artista, Sello: d.sello, Listas: d.listas, Puntos: d.puntos,
+      "#": d.rank, Disco: d.disco, Artista: d.artista, Sello: d.sello, País: paisTxt(d), Listas: d.listas, Puntos: d.puntos,
       Desglose: d.fuentes.map(s => `${L[s.lista].medio} ${posTxt(s, L[s.lista])} (+${s.pts})`).join("; ")
     }))));
   }

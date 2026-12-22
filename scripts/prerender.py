@@ -16,6 +16,11 @@ def put(s, tag, content):
     assert pat.search(s), f"falta el marcador {tag} en index.html"
     return pat.sub(lambda m: m.group(1) + content + m.group(2), s, count=1)
 
+PAISES = {"AR":"Argentina","BO":"Bolivia","BR":"Brasil","CL":"Chile","CO":"Colombia","CR":"Costa Rica","CU":"Cuba","DO":"República Dominicana","EC":"Ecuador","ES":"España","GT":"Guatemala","HN":"Honduras","HT":"Haití","MX":"México","NI":"Nicaragua","PA":"Panamá","PE":"Perú","PR":"Puerto Rico","PT":"Portugal","PY":"Paraguay","SV":"El Salvador","UY":"Uruguay","VE":"Venezuela"}
+def lab(d):
+    pais = " y ".join(PAISES.get(c, c) for c in (d.get("pais") or "").split(",") if c)
+    return " · ".join(x for x in (d.get("sello"), pais) if x)
+
 def pos_txt(f, l):
     if f.get("pos"): return f"{f['pos']}° puesto"
     if f.get("mencion"): return "mención"
@@ -32,13 +37,13 @@ def main():
         if c: return f'<img src="{esc(c)}" alt=""{" loading=\"lazy\"" if lazy else ""}>'
         return f'<span class="ph">{esc((d["disco"] or "?").strip()[:1].upper())}</span>'
 
-    cards = "".join(f'''<a class="c{" top" if i == 0 else ""}" href="#d{i}"><span class="img">{img(d, False)}</span><span class="tx"><span><span class="tag">#{esc(d["rank"])} · {esc(d["puntos"])} puntos</span></span><h3>{esc(d["artista"])} - {esc(d["disco"])}</h3><span class="by">{esc(d["listas"])} listas{" · " + esc(d["sello"]) if d.get("sello") else ""}</span></span></a>''' for i, d in enumerate(D[:3]))
+    cards = "".join(f'''<a class="c{" top" if i == 0 else ""}" href="#d{i}"><span class="img">{img(d, False)}</span><span class="tx"><span><span class="tag">#{esc(d["rank"])} · {esc(d["puntos"])} puntos</span></span><h3>{esc(d["artista"])} - {esc(d["disco"])}</h3><span class="by">{esc(d["listas"])} listas{" · " + esc(lab(d)) if lab(d) else ""}</span></span></a>''' for i, d in enumerate(D[:3]))
 
     mx = D[0]["puntos"] if D else 1
     rows = []
     for i, d in enumerate(D[:N]):
         src = "".join(f'<li><span class="pos">{esc(pos_txt(f, L[f["lista"]]))}</span><span><a href="{esc(safe(L[f["lista"]]["url"]))}" target="_blank" rel="noopener">{esc(L[f["lista"]]["medio"])}</a> · {esc(L[f["lista"]]["titulo"])}</span><span class="p">+{esc(f["pts"])}</span></li>' for f in d["fuentes"])
-        rows.append(f'''<li class="row{" first" if d["rank"] == 1 else ""}" id="d{i}"><span class="rk">{esc(d["rank"])}</span><span class="cv">{img(d)}</span><span class="t"><span class="al">{esc(d["disco"])}</span><span class="ar">{esc(d["artista"])}</span>{f'<span class="lab">{esc(d["sello"])}</span>' if d.get("sello") else ""}</span><span class="pts"><b>{esc(d["puntos"])}<small>pts</small></b><span class="bar" style="--l:{d["puntos"] / mx:.3f}"><i></i></span><span>{esc(d["listas"])} {"lista" if d["listas"] == 1 else "listas"}</span></span><details class="det-ns"><summary>Ver listas</summary><ul>{src}</ul></details></li>''')
+        rows.append(f'''<li class="row{" first" if d["rank"] == 1 else ""}" id="d{i}"><span class="rk">{esc(d["rank"])}</span><span class="cv">{img(d)}</span><span class="t"><span class="al">{esc(d["disco"])}</span><span class="ar">{esc(d["artista"])}</span>{f'<span class="lab">{esc(lab(d))}</span>' if lab(d) else ""}</span><span class="pts"><b>{esc(d["puntos"])}<small>pts</small></b><span class="bar" style="--l:{d["puntos"] / mx:.3f}"><i></i></span><span>{esc(d["listas"])} {"lista" if d["listas"] == 1 else "listas"}</span></span><details class="det-ns"><summary>Ver listas</summary><ul>{src}</ul></details></li>''')
 
     srcs = "".join(f'<li><a href="{esc(safe(l["url"]))}" target="_blank" rel="noopener">{esc(l["medio"])}</a> · {esc(l["titulo"])} · {esc(l["region"])} · {esc(l["n"])} discos{", sin orden" if l["tipo"] == "unranked" else ""}</li>'
                    for l in sorted(data["listas"], key=lambda l: (l["region"], l["medio"])))
