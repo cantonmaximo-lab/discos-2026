@@ -1,0 +1,28 @@
+# medio: El Giradiscos
+# titulo: Mejores discos nacionales 2026
+# region: España
+# url: https://www.elgiradiscos.com/2026/12/mejores-discos-nacionales-2026.html
+# tipo: ranked
+# origen: X
+# pais: ES
+# total: 20
+1. Los Enemigos - Canciones chulas
+2. 091 - Espejismo nº 9
+3. La Perra Blanco - Lovers and Fears
+4. Løse - Løse
+5. Arde Bogotá - Manufacturas del Club de la Gente Sola
+6. Anni B. Sweet - Alegría
+7. Hostia Pedagógica - Homo Lamentábilis
+8. Ultraligera - Lapsus
+9. Oscar Avendaño & Reposado - El huevo de la serpiente
+10. Nat Simons - Pregúntale a Sarah Connor
+11. Alcalá Norte - Dejémoslo como estaba
+12. Triángulo de Amor Bizarro - Mi catedral
+13. Bunbury - De un siglo anterior
+14. Nacho Vegas - Vidas Semipreciosas
+15. Los Zigarros - Carne con patatas
+16. Los Estanques - No
+17. Corizonas - Órdago
+18. Aiko el Grupo - Señales Brutales
+19. Airbag - Una Extraña Fuerza
+20. Carolina Otero & The Someone Elses - Lilith lo sabe
