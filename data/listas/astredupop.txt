@@ -1,0 +1,107 @@
+# medio: astreduPOP
+# titulo: Top PopIN 2026 Discos
+# region: España
+# url: https://www.astredupop.com/toppopin2026cd.htm
+# tipo: ranked
+# origen: X
+# pais: ES
+1. Pequeño Mal - Somos Pequeño Mal
+2. Alcalá Norte - Dejémoslo como estaba
+3. anti - Vendedor ambulante de estrellas va por la avenida de espuma de mar
+4. María Arnal - AMA
+5. Hidrogenesse - Variaciones Pombo
+6. Rodrigo Cuevas - Manual de belleza
+7. Los Punsetes - Un río de angustia desbocada
+8. Triángulo de Amor Bizarro - Mi Catedral
+9. Marcelo Criminal - Falto de consuelo y oro
+10. Sr Chinarro - Las fuerzas y los cuerpos
+11. La Estrella de David - Máximo
+12. Marina Herlop - Dja Dja
+13. Morreo - Plato combinado
+14. Kiko Veneno - Precisamente
+15. El Último Vecino - La vida es un chiste demasiado largo
+16. Barry B - Fortuna Kid
+17. Chico Blanco - Amnesia
+18. La Perfecta Moment - Escóndete hasta que todos hayan muerto
+19. from - Furar Hondo
+20. Los Lagos de Hinault - Edad Antigua
+21. Algora - Fuego en el espejo
+22. Amor Líquido - A ver si me despierto
+23. Dianka - Cabriola
+24. Rebe - Tras el arcoiris
+25. Gara Durán - Gara
+26. Dani Dicostas - Amores pasajeros
+27. Martin - La Insolación
+28. Hola Lis - Reformas
+29. Patronato - Milagritos
+30. Renaldo & Clara - L'encant
+31. Bloodstein - Un ramo de flores
+32. Palomo Palomo - ¿Quieres hacer el favor de callarte, por favor?
+33. Caries - Volverán a casa
+34. Cariño - Pop! Magic! Tragedy!
+35. Paco Te Quiero - Hay un pez naranja en el suelo del metro
+36. Mujeres - Es un dolor inexplicable
+37. Pipiolas - Pipiolas
+38. Técnicas y Procedimientos - Perro Grande
+39. Blanco Palamera - bIIIp
+40. Construimos Escaleras - Construimos escaleras
+41. Toldos Verdes - Hace tiempo que quiero estar así
+42. Monte Ventura - A tiempo de nada
+43. Ferran Palau - Aniversari feliç
+44. Tórtel - Los espíritus
+45. Nacho Vegas - Vidas semipreciosas
+46. Daga Voladora - La luna sobre el desierto
+47. Aiko El Grupo - Señales Brutales
+48. Anni B Sweet - Alegría
+49. Sanisidro - Lento aposta
+50. Carlos de Jacoba, Ciutat - Blanco envidia
+51. Rata - No me quiero morir nunca
+52. Hostia Pedagógica - Homo lamentábilis
+53. Capros - A esta invitamos nosotros
+54. Cora Yako - Mil pequeños cortes
+55. Sandré - Paciencia Infinita
+56. Nadie Patín - Volver a casa
+57. La Milagrosa - Necesito estimulos
+58. Amatria - Salsa club
+59. Carlangas - Universo Paralelo
+60. Joan Miquel Oliver - Roïssos
+61. Guillem Gisbert - El detector de mentides
+62. Los Hermanos Reid - Los hermanos Reid
+63. Ezezez - Burubero
+64. Cómo Vivir en el Campo - Tan lejos como esta tarde me lleve
+65. Emilia, Pardo Bazán - Qué ha sido de los planes que hicimos anoche cuando estábamos borrachos
+66. Mori - El niño bola
+67. Viva Belgrado - Mientras el Guadalquivir fluye y fluye y fluye
+68. Yo Somos - Día Grande
+69. Califato ¾ - Compañera del alma
+70. Por las Noches - Chicos con Suerte
+71. Apartamentos Acapulco - Todos quieren ser los campeones
+72. Bernal - Vida y milagros
+73. Ginebras - Donde nada es para tanto
+74. Lisasinson - Desde cuándo todo
+75. Bad Gyal - Más cara
+76. Erik Urano - Stalker
+77. Parquesvr - Mitos y leyendas
+78. La URSS - El uso de la fuerza
+79. Cupido - Amor Compartido
+80. Mucho - ¿Puede Martí bajar a jugar?
+81. Nebulossa - Virtuzorrismo
+82. Mala Gestión - Hacemos lo que podemos
+83. Error 97 - Nadie nos recordará
+84. María José Llergo - El Juego
+85. Me acuerdo de todo - Allí donde no alumbran las farolas
+86. Lucas Jesús - Dark Emo Cowboy Sexy Dream
+87. Comic Sans - Todas las cosas que nos salieron mal
+88. Roy Borland - La chica del Norte
+89. Emak Bakia - A Thousand Loops of Samba Graffiti
+90. Fades - Iconique
+91. Tou - Flores y Puñales
+92. Señalada - Química Coral
+93. Niños Luchando - Jab/Cross
+94. Mongosónica - Mongosónica
+95. Banani - El Arte del Terciopelo
+96. Bisagra - Tiempo muerto
+97. Vangoura - Un viaje eterno
+98. Blu Boi - Found
+99. Blanca Paloma - Trenza mía
+100. Metrika - La Orden

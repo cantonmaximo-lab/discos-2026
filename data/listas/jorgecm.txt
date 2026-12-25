@@ -5,17 +5,19 @@
 # tipo: unranked
 # origen: LA
 # pais: 
-# total: 34
+# total: 40
 # nota: Cargada a mano en el doc
 Feli Colina - La Otra Mejilla
 Broke Carrey - Hijo del País
 Nirosta Steel - My Skyscraper
+él se quemará - Mis brazos insisten en abrazar al mundo
 Luise Volkmann & Kiko Dinucci - Canto de olho
 Inundaremos - tanquemante
 Chuwi - Libertad
 María y los Templos - Fiebre
 La Brígida Orquesta - Ciudad de Piedra
 Sílvia Pérez Cruz - Oral_Abisal
+Lila Ragún - Vitauva Mixtape
 Tomasito - Los Laureles
 Las Áñez - Dualismo Mágico
 AKRIILA - lucy miró al mundo y notó que está girando
@@ -25,7 +27,10 @@ Criolo, Amaro Freitas & Dino D'Santiago - Criolo, Amaro & Dino
 Curió Curió - Curió Curió
 Kiko Dinucci - Medusa
 Alejandra Paniagua - ¿Dónde Están Los Árboles? (EP)
+La Vida Secular - Un Plato en la Mesa
+teodioteodio - Echaremos el cielo abajo a patadas
 Amanda Magalhães - Era Uma Vez o Amanhã
+Swaggerboyz - Perdiendo Rasgos Adolescentes
 Lolabúm - Se busca Phantasma de buena presencia para puesto a tiempo completo en Latinoamérica (Phantasma)
 Juçara Marçal & Thaís Nicodemo - Dessemelhantes
 Los Tres - XCLNT
@@ -34,6 +39,7 @@ Nacho Vegas - Vidas Semipreciosas
 Phuyu y la Fantasma - Cantata del Desierto Verde (EP)
 Dillom - La Nueva Violencia
 Seu Jorge - The Other Side
+Jonas Sanche - JONASTY TAPES 2
 Phuyu y la Fantasma - Anticuecas Subterráneas (Reconstruidas)
 Lido Pimienta - Caribenya
 Nico Carreño - Te quedaste, a pesar de las dudas (EP)

@@ -1,0 +1,12 @@
+# medio: Revista Desenfoque
+# titulo: Los mejores álbumes de 2026 (sin orden; solo iberoamericanos)
+# region: Argentina
+# url: https://www.revistadesenfoque.com/publicaciones/los-mejores-albumes-de-2026
+# tipo: unranked
+# origen: AR
+# pais: AR
+# total: 16
+Dillom - LA NUEVA VIOLENCIA
+Camionero - PRUEBAS DE CONTACTO
+Lali y Miranda! - BAILAR O MORIR
+Hesse Kassel - MORIR SALTANDO

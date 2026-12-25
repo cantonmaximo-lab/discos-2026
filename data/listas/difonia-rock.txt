@@ -1,0 +1,11 @@
+# medio: Difonia
+# titulo: Melhores álbuns de rock e experimental de 2026 (solo discos iberoamericanos)
+# region: Brasil
+# url: https://difonia.com.br/2026/12/23/melhores-albuns-de-rock-e-experimental-de-2026/
+# tipo: ranked
+# origen: LA
+# pais: BR
+# total: 15
+2. Clau Aniz - Mácula
+4. Kiko Dinucci - Medusa
+15. Bayside Kings - ATLAS

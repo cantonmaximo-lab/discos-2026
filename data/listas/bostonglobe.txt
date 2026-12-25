@@ -1,0 +1,11 @@
+# medio: The Boston Globe
+# titulo: Best albums of 2026 (orden alfabético; solo discos iberoamericanos)
+# region: Internacional
+# url: https://www.bostonglobe.com/2026/12/23/arts/best-albums-of-2026/
+# tipo: unranked
+# origen: X
+# pais: US
+# total: 30
+Anitta - EQUILIBRIVM II
+El Rubio Acordeón - Ensamble Etéreo
+Los Gaiteros de San Jacinto con Fruko y Carmelo Torres - Madre Cumbia

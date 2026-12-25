@@ -1,0 +1,12 @@
+# medio: Infobae
+# titulo: Los 10 mejores discos de 2026 (Guillermo E. Pintos; sin orden; solo iberoamericanos)
+# region: Argentina
+# url: https://www.infobae.com/cultura/2026/12/24/los-10-mejores-discos-de-2026-el-ano-en-que-el-concepto-album-le-gano-la-pulseada-a-la-fragmentacion-del-algoritmo/
+# tipo: unranked
+# origen: AR
+# pais: AR
+# total: 10
+Milo J - La Jangada
+Feli Colina - La otra mejilla
+Dillom - La nueva violencia
+Fueyerías - Fueyerías
