@@ -1,0 +1,12 @@
+# medio: La Tercera (Culto)
+# titulo: Mejores discos chilenos 2026
+# region: Chile
+# url: https://www.latercera.com/culto/noticia/los-mejores-discos-y-conciertos-de-2026-en-chile-y-el-mundo/
+# tipo: ranked
+# origen: LA
+# pais: CL
+1. Akriila - Lucy miró al mundo y notó que está girando
+2. Mon Laferte - Femme Fatale Vol.2
+3. Hesse Kassel - Morir Saltando
+4. Catalina y las Bordonas de Oro - La Alegría de los que Lloran
+5. Los Tres - XCLNT

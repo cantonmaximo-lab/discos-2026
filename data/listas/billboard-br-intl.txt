@@ -1,0 +1,12 @@
+# medio: Billboard Brasil
+# titulo: Melhores álbuns internacionais de 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://billboard.com.br/melhores-albuns-internacionais-de-2026-billboard/
+# tipo: ranked
+# origen: LA
+# pais: BR
+# total: 50
+17. Karol G - No Me Arrepiento de Sentir Tanto
+26. CA7RIEL & Paco Amoroso - FREE SPIRITS
+36. Rawayana - ¿Dónde Es El After?
+42. Fred again.. & Latin Mafia - 9 Months and 50 Hours

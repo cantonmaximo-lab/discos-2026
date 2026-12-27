@@ -1,0 +1,12 @@
+# medio: Ecos del Vinilo
+# titulo: Los mejores discos de 2026 – España
+# region: España
+# url: https://ecosdelvinilo.com/2026/12/los-mejores-discos-de-2026-espana-e-internacional.html
+# tipo: ranked
+# origen: X
+# pais: ES
+1. Anni B Sweet - Alegría
+2. Enrique Bunbury - De un Siglo Anterior
+3. Triángulo de Amor Bizarro - Mi Catedral
+4. Arde Bogotá - Manufacturas del Club de la Gente Sola (MCGS)
+5. Nacho Vegas - Vidas Semipreciosas

@@ -113,3 +113,12 @@ https://www.bostonglobe.com/2026/12/23/arts/best-albums-of-2026/ => bostonglobe
 https://pitchfork.com/story/best-albums-2026/ => pitchfork
 https://tercerparlante.com/listas/los-50-mejores-discos-peruanos-de-2026/?utm_source=x&utm_medium=social&utm_campaign=listas => tercerparlante-peru
 https://serbianthedigger.medium.com/2k26-book-%C3%A1lbumes-hispanos-2026-a21ef3de040a => serbianthedigger
+https://www.equalmedia.mx/site/listas/mejores-discos-2026/ => equalmedia
+https://billboard.com.br/100-melhores-albuns-brasileiros-2026/ => billboard-br (reemplaza la del 2º semestre)
+https://revistaladosis.com/los-mejores-discos-espanoles-de-2026 => ladosis
+https://www.eldiario.es/cultura/musica/mejores-discos-espanoles-2026_1_13734469.html => eldiario
+https://ecosdelvinilo.com/2026/12/los-mejores-discos-de-2026-espana-e-internacional.html => ecosdelvinilo
+https://www.latercera.com/culto/noticia/los-mejores-discos-y-conciertos-de-2026-en-chile-y-el-mundo/ => latercera
+https://www.rockdelux.com/es/listas/2026--discos-internacionales => rockdelux-intl
+https://billboard.com.br/melhores-albuns-internacionais-de-2026-billboard/ => billboard-br-intl
+https://www.youtube.com/watch?v=2wltglL-EHM => outsidenoise

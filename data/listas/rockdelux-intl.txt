@@ -1,0 +1,9 @@
+# medio: Rockdelux
+# titulo: 2026: discos internacionales (solo discos iberoamericanos)
+# region: Internacional
+# url: https://www.rockdelux.com/es/listas/2026--discos-internacionales
+# tipo: ranked
+# origen: X
+# pais: ES
+# total: 50
+47. Hesse Kassel - Morir saltando
