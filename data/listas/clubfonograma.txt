@@ -1,0 +1,23 @@
+# medio: Club Fonograma (radio show)
+# titulo: Discos del año 2026
+# region: Latinoamérica
+# url: https://x.com/ClubFonograma/status/2137276898090848713/photo/1
+# tipo: ranked
+# origen: LA
+# pais: US
+# nota: Cargada a mano en el doc
+1. Inundaremos - tanquemante
+2. Feli Colina - La otra mejilla
+3. Julieta Venegas - Norteña
+4. Six Sex - Ultra
+5. Lido Pimienta - Caribeña
+6. Dillom - La nueva violencia
+7. Girl Ultra - RRRomeo
+8. Chuwi - Libertad
+9. Antropoceno - No ritmo da terra
+10. Siete Catorce - El Valle
+11. Arca - XXXXX
+12. Trueno - TURR4ZO
+13. AKRIILA - lucy miró al mundo y notó que está girando
+14. Álvaro Díaz - Omakase
+15. Chuyin - Los locos nunca mueren

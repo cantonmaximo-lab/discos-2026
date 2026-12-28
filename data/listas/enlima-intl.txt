@@ -1,0 +1,14 @@
+# medio: En Lima
+# titulo: Mejores discos internacionales 2026 (solo discos iberoamericanos)
+# region: Internacional
+# url: https://www.instagram.com/p/DhdnXhRG7K6/
+# tipo: ranked
+# origen: LA
+# pais: PE
+# total: 20
+# nota: Cargada a mano en el doc
+3. Asia Menor - Vaho
+5. Hesse Kassel - Morir Saltando
+7. Antropoceno - No ritmo da terra
+10. Inundaremos - tanquemante
+13. Ramper - Dos Criaturas
