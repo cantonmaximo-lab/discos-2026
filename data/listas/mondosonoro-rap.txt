@@ -1,0 +1,18 @@
+# medio: Mondo Sonoro
+# titulo: Mejores discos de 2026: rap nacional
+# region: España
+# url: https://www.mondosonoro.com/blog-musica/mejores-discos-2026-rap-nacional/
+# tipo: ranked
+# origen: X
+# pais: ES
+# genero: rap
+1. Faenna - Hasta mañanita si Dios quiere
+2. Erik Urano - Stalker
+3. Guerrita & Manu Beats - Le Salon des Refusés
+4. Elio Toffana - Gravitas
+5. Kase.O - Camisa de Fuerza
+6. Enjoy Canoa y Lost Twin - Casi Infinito
+7. Solo K.OS - Rabbit Hole
+8. Estrellas del Rap Nacional - Estrellas del Rap Nacional
+9. Foyone - En la casa
+10. SD Kong - Savoir Faire III

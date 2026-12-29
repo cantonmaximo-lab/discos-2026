@@ -1,0 +1,12 @@
+# medio: Ripchord
+# titulo: Top 10 discos 2026 (video; solo discos iberoamericanos)
+# region: Internacional
+# url: https://www.youtube.com/watch?v=JLj4ZHGYTKI
+# tipo: ranked
+# origen: X
+# pais: 
+# total: 10
+# nota: Cargada a mano en el doc
+2. Asia Menor - Vaho
+3. Austin TV - Ma
+7. Inundaremos - Tanquemante

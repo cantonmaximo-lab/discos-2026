@@ -1,0 +1,37 @@
+# medio: Antena 3 (RTP)
+# titulo: Melhores do ano 2026: álbuns nacionais
+# region: Portugal
+# url: https://antena3.rtp.pt/melhores-do-ano-2026/albuns-nacionais/
+# tipo: ranked
+# origen: X
+# pais: PT
+1. Glockenwise - Vale Tudo Para Chegar a Algum Lado
+2. Benjamim - Crónicas do Monte Zeus
+3. Ana Lua Caiano - Devagar Que A Vida É Curta
+4. xtinto - Em sonhos, é sabido, não se morre
+5. Sensible Soccers - Camminando di Notte
+6. MARO - So Much Has Changed
+7. Bruno Pernadas - unlikely, maybe
+8. Espama Trincana - Bad Bitches Ouvem Espama, a Mixtape
+9. MAQUINA. - Body Transmission
+10. Expresso Transatlântico - Trópico Paranóia
+11. NAPA - Semitrópico
+12. Mães Solteiras - Vamos ser Breves
+13. Cassete Pirata - A Sombra
+14. Tomé Silva - Na Sobreda
+15. Beatriz Pessoa - Muito Mais
+16. Capitão Fausto - Casa Pequena
+17. IOLANDA - Quebranto
+18. Éme - Colegas de Trabalho
+19. Milhanas - Surto
+20. Calcutá - Soon After Dawn
+21. Conan Osiris - Xenonexo
+22. Fidju - Kitxora Ti Manxe
+23. ICARO, Púrpura - Boémio Gentil
+24. Plutonio - Vendetta: Veni, Vidi, Vici
+25. Profjam - LSD
+26. Mike El Nite - Existencisensual
+27. Filipe Sambado - 5678
+28. Mães Solteiras - Puxa-Vida
+29. Salvador Sobral - A Flor do Recomeço
+30. Bandua - Bandua II

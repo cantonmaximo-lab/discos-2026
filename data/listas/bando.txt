@@ -1,0 +1,20 @@
+# medio: Revista Bando (El Plural)
+# titulo: Los 13 mejores discos de 2026
+# region: España
+# url: https://www.elplural.com/revista-bando/musica/13-mejores-discos-2026-revista-bando_808089102
+# tipo: ranked
+# origen: X
+# pais: ES
+1. Ben Yart y Mr. Worth - 1001 noches
+2. Erik Urano - Stalker
+3. Elio Toffana - Gravitas
+4. Ciutat y Carlos de Jacoba - Blanco Envidia
+5. Faenna - Hasta mañanita si Dios quiere
+6. Hofe - Bihotzak Badaki
+7. 1111 - Historias de Ángeles
+8. Yerai Cortés - Popular
+9. Nacho Vegas - Vidas semipreciosas
+10. Francisca Valenzuela - Maldita
+11. Los Estanques - NO
+12. Delgao - El angelito
+13. Juicy BAE - Perreando a escondidas

@@ -1,0 +1,16 @@
+# medio: Observador
+# titulo: A nossa música favorita de 2026: os 39 álbuns (escolhas por jornalista, sem ordem; solo discos iberoamericanos)
+# region: Portugal
+# url: https://observador.pt/especiais/a-nossa-musica-favorita-de-2026-os-39-albuns-e-as-8-cancoes-que-marcaram-o-ano/
+# tipo: unranked
+# origen: X
+# pais: PT
+# total: 39
+Mangualde - A Festa
+Telectu - Off Off
+Joana Gama - A Mind In The Heart
+Maria Arnal - AMA
+Filipe Sambado - V3rd4d3
+Conan Osíris - XENONEXO
+xtinto - Em sonhos, é sabido, não se morre
+Herlander - Cárie

@@ -1,0 +1,12 @@
+# medio: Science of Noise
+# titulo: Los mejores discos de 2026 (orden de publicación; solo discos iberoamericanos)
+# region: España
+# url: https://www.scienceofnoise.net/los-mejores-discos-de-2026-segun-science-of-noise/
+# tipo: unranked
+# origen: X
+# pais: ES
+# total: 40
+Gaerea - Loss
+Nervosa - Slave Machine
+Kaatayra - Caminhos de água
+Rodrigo y Gabriela - OurHome
