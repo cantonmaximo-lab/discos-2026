@@ -1154,7 +1154,7 @@ La Casa Azul || ES
 La Estrella de David || ES
 Martin || ES
 mori || ES
-Distimia Agoragóbica || ?
+Distimia Agoragóbica || LA
 Trompas || LA
 When I Die || LA
 Aerial Void || LA
@@ -1221,17 +1221,17 @@ Mabe Fratti & Bill Orcutt || LA
 Joshua Chuquimia Crampton || X
 The Sinseers || X
 Varios artistas (Basy Tropikalne) || X
-Gloory Hole || ?
-Las ánimas del cuarto oscuro || ?
-Mia || ?
-Sir George & the concha queers || ?
-Conjunto Media Luna || ?
-Las Fuerzas Básicas || ?
-Alejandra Paniagua || ?
-Nico Carreño || ?
-Fotocopia || ?
-Dolor de Sombrero || ?
-ANDIEDAD1000 || ?
+Gloory Hole || LA
+Las ánimas del cuarto oscuro || LA
+Mia || X
+Sir George & the concha queers || LA
+Conjunto Media Luna || LA
+Las Fuerzas Básicas || LA
+Alejandra Paniagua || LA
+Nico Carreño || LA
+Fotocopia || ES
+Dolor de Sombrero || LA
+ANDIEDAD1000 || LA
 AR Baby || LA
 Ajítenà Marco Scarassatti || LA
 Amanda Sarmento || LA
@@ -1326,34 +1326,34 @@ Pablo Socolsky y Mariano Suárez || LA
 Romperayo || LA
 Sixto Selgado Paíto, Fredys Arrieta, Emilsen Pacheco, Benjamín Taubkin y Urián Sarmiento || LA
 Varios artistas (A La Altura) || LA
-8belial || ?
-Bby Demon || ?
-Estrellas del Rap Nacional || ?
-Guxo || ?
-L'haine || ?
-Fanta Rosario || ?
-00neaj || ?
-Cuarteto Ajeno || ?
-El Rubio Acordeón || ?
-El Sonido || ?
-Galye || ?
-Gregorio Quirós || ?
-Huachiman || ?
-Jonas Sanche || ?
-La Madre Tirana || ?
-Letón Pé || ?
-Los Dioses del Ritmo || ?
-Mangle Sonoro || ?
-Nnux || ?
-Paula Pera y el fin de los Tiempos || ?
-Piggy || ?
-Santos Bravos || ?
-Sinaka || ?
-Vic Bang || ?
-bautibit || ?
-iiisa || ?
-sabú & Sam Saa || ?
-él se quemará || ?
+8belial || ES
+Bby Demon || ES
+Estrellas del Rap Nacional || ES
+Guxo || ES
+L'haine || ES
+Fanta Rosario || LA
+00neaj || LA
+Cuarteto Ajeno || LA
+El Rubio Acordeón || LA
+El Sonido || LA
+Galye || AR
+Gregorio Quirós || LA
+Huachiman || LA
+Jonas Sanche || LA
+La Madre Tirana || LA
+Letón Pé || LA
+Los Dioses del Ritmo || LA
+Mangle Sonoro || LA
+Nnux || LA
+Paula Pera y el fin de los Tiempos || LA
+Piggy || LA
+Santos Bravos || LA
+Sinaka || LA
+Vic Bang || AR
+bautibit || AR
+iiisa || LA
+sabú & Sam Saa || LA
+él se quemará || LA
 Kabeaushé || X
 Agua Marina || LA
 Ancestro || LA
@@ -1437,9 +1437,9 @@ Supercombo || LA
 Teto e Wiu || LA
 Getdown Services || X
 St. Panther || X
-D'Leesa || ?
+D'Leesa || X
 Siete Catorce || LA
-Chuyin || ?
+Chuyin || LA
 Beatriz Pessoa || PT
 Capitão Fausto || PT
 Espama Trincana || PT
@@ -1463,28 +1463,28 @@ Xabier Usabiaga || ES
 FBC & Baka || LA
 Vitor Araújo & Metropole Orkest || LA
 Rodrigo y Gabriela || LA
-A favor del loco || ?
-Antar || ?
-Anttonias || ?
-Así me dicen || ?
-Conjunto Apropiaciones || ?
-Cualmarcelo || ?
+A favor del loco || LA
+Antar || LA
+Anttonias || LA
+Así me dicen || LA
+Conjunto Apropiaciones || LA
+Cualmarcelo || LA
 Dead Kings || ?
-Fantasma || ?
-Hamadryas || ?
+Fantasma || LA
+Hamadryas || LA
 J18 || ?
-La hipocresía mató al gato || ?
-Laura sad, Ninja Nigro || ?
-Légamo || ?
-Masquemusica || ?
-Matiah Chinaski, Maldito Fen, DJ Pere || ?
-Mora Lucay || ?
-Moscas invisibles || ?
-Renatto Olivares || ?
-Tunacola || ?
-ceci || ?
-fosfenos || ?
-teselaria || ?
+La hipocresía mató al gato || LA
+Laura sad, Ninja Nigro || LA
+Légamo || LA
+Masquemusica || LA
+Matiah Chinaski, Maldito Fen, DJ Pere || LA
+Mora Lucay || LA
+Moscas invisibles || LA
+Renatto Olivares || LA
+Tunacola || LA
+ceci || LA
+fosfenos || LA
+teselaria || LA
 Ant Colony || ES
 Antonio Arias || ES
 Automatic Lovers || ES
@@ -1516,17 +1516,17 @@ planoreal || LA
 sorsoro || LA
 José Madero || LA
 Cultura Profética || LA
-Casi || ?
-Ill Nara || ?
-Pirineos en llamas || ?
-dóntia || ?
-Halila || ?
-Herida || ?
-Juan Camilo ortiz || ?
-Juan Nicolás González Tovar || ?
-Sergio Botero || ?
-elatlaz || ?
-julito || ?
+Casi || LA
+Ill Nara || LA
+Pirineos en llamas || LA
+dóntia || LA
+Halila || LA
+Herida || LA
+Juan Camilo ortiz || LA
+Juan Nicolás González Tovar || LA
+Sergio Botero || LA
+elatlaz || LA
+julito || LA
 lucile || ?
-no alcancé a nadar lo suficiente || ?
-filter fauna y palacio vidreda || ?
+no alcancé a nadar lo suficiente || LA
+filter fauna y palacio vidreda || LA

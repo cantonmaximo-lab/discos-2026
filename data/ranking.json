@@ -12100,7 +12100,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "ES",
    "pais": "ES",
    "puntos": 11,
    "listas": 3,
@@ -15582,7 +15582,7 @@
      "pts": 8
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 8,
    "listas": 1,
@@ -15692,7 +15692,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "ES",
    "pais": "ES",
    "puntos": 7,
    "listas": 2,
@@ -15830,8 +15830,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CO",
    "puntos": 7,
    "listas": 2,
    "primeros": 0,
@@ -17808,8 +17808,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "PR",
    "puntos": 6,
    "listas": 2,
    "primeros": 0,
@@ -20504,7 +20504,7 @@
      "pts": 6
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 6,
    "listas": 1,
@@ -21422,7 +21422,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -21440,8 +21440,8 @@
      "pts": 4
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -21674,7 +21674,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -21728,7 +21728,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -21908,8 +21908,8 @@
      "pts": 4
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "ES",
+   "pais": "ES",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -22052,7 +22052,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -22088,7 +22088,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -22358,8 +22358,8 @@
      "pts": 4
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "DO",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -22592,8 +22592,8 @@
      "pts": 4
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 4,
    "listas": 1,
    "primeros": 0,
@@ -22880,7 +22880,7 @@
      "pts": 4
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 4,
    "listas": 1,
@@ -23636,8 +23636,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "VE",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -23690,7 +23690,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "ES",
    "pais": "ES",
    "puntos": 3,
    "listas": 1,
@@ -23708,8 +23708,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -23870,8 +23870,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -24122,8 +24122,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -24248,8 +24248,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -24302,8 +24302,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -24374,8 +24374,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -24608,7 +24608,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "pais": "AR",
    "puntos": 3,
    "listas": 1,
@@ -25490,7 +25490,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "MX",
    "puntos": 3,
    "listas": 1,
@@ -25742,8 +25742,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -25760,8 +25760,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -25886,8 +25886,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -25904,8 +25904,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -26452,24 +26452,6 @@
    "rank": 752
   },
   {
-   "artista": "D'Leesa",
-   "disco": "Lovestruck",
-   "sello": "",
-   "fuentes": [
-    {
-     "lista": "equalmedia",
-     "pos": 20,
-     "pts": 3
-    }
-   ],
-   "origen": "?",
-   "pais": "",
-   "puntos": 3,
-   "listas": 1,
-   "primeros": 0,
-   "rank": 752
-  },
-  {
    "artista": "Doctor Nativo",
    "disco": "BarrioKandela",
    "sello": "",
@@ -26498,8 +26480,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -26840,8 +26822,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "CO",
+   "origen": "LA",
+   "pais": "DO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -26858,8 +26840,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -26876,8 +26858,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27074,8 +27056,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27308,8 +27290,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27488,8 +27470,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "AR",
+   "pais": "AR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27614,8 +27596,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27650,8 +27632,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "PE",
+   "origen": "LA",
+   "pais": "AR,MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -27884,7 +27866,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "ES",
    "pais": "ES",
    "puntos": 3,
    "listas": 1,
@@ -27956,7 +27938,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 3,
    "listas": 1,
@@ -27974,8 +27956,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -28100,7 +28082,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "PE",
    "puntos": 3,
    "listas": 1,
@@ -28226,8 +28208,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CR",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -28658,8 +28640,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -28766,7 +28748,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 3,
    "listas": 1,
@@ -28802,7 +28784,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 3,
    "listas": 1,
@@ -29198,8 +29180,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29216,8 +29198,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "EC",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29324,8 +29306,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29342,8 +29324,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29360,8 +29342,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29396,8 +29378,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -29522,7 +29504,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "ES",
    "pais": "ES",
    "puntos": 3,
    "listas": 1,
@@ -29630,8 +29612,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -30026,8 +30008,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -30404,8 +30386,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -30682,24 +30664,6 @@
    "rank": 752
   },
   {
-   "artista": "Mia",
-   "disco": "In The Moonlight",
-   "sello": "",
-   "fuentes": [
-    {
-     "lista": "cuchifrita",
-     "pos": 20,
-     "pts": 3
-    }
-   ],
-   "origen": "?",
-   "pais": "",
-   "puntos": 3,
-   "listas": 1,
-   "primeros": 0,
-   "rank": 752
-  },
-  {
    "artista": "Mia Salazar",
    "disco": "Vida/Muerte/Vida",
    "sello": "",
@@ -30872,8 +30836,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -30908,8 +30872,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -31268,8 +31232,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -31340,8 +31304,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -31358,7 +31322,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 3,
    "listas": 1,
@@ -31844,8 +31808,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CO",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -32042,8 +32006,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -32618,8 +32582,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -32978,8 +32942,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -33068,7 +33032,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "MX",
    "puntos": 3,
    "listas": 1,
@@ -33284,7 +33248,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "LA",
    "pais": "CO",
    "puntos": 3,
    "listas": 1,
@@ -33428,8 +33392,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -33446,8 +33410,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "MX",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -33932,8 +33896,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -34328,8 +34292,8 @@
      "pts": 3
     }
    ],
-   "origen": "?",
-   "pais": "",
+   "origen": "LA",
+   "pais": "CL",
    "puntos": 3,
    "listas": 1,
    "primeros": 0,
@@ -34634,7 +34598,7 @@
      "pts": 3
     }
    ],
-   "origen": "?",
+   "origen": "AR",
    "pais": "AR",
    "puntos": 3,
    "listas": 1,
@@ -35162,7 +35126,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Auka",
@@ -35181,7 +35145,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Caer sin ti",
@@ -35200,7 +35164,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Choosey",
@@ -35219,7 +35183,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Critical Defiance",
@@ -35238,7 +35202,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Cuando el Problema No Existe",
@@ -35257,7 +35221,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Cuchillazo",
@@ -35276,7 +35240,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Cundo",
@@ -35295,7 +35259,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Daniela Darcourt",
@@ -35314,7 +35278,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Daniela De Izcue",
@@ -35333,7 +35297,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Deathwards",
@@ -35352,7 +35316,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Delatores",
@@ -35371,7 +35335,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Fernanda Perochena",
@@ -35390,7 +35354,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Filippo",
@@ -35409,7 +35373,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Geassassin, Solo Cadáver & Drama Theme",
@@ -35428,7 +35392,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Gonzalo Genek",
@@ -35447,7 +35411,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Hateclash",
@@ -35466,7 +35430,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Hermanos Espinoza",
@@ -35485,7 +35449,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Iván Fajardo",
@@ -35504,7 +35468,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Juan Nolag",
@@ -35523,7 +35487,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Lorena Blume",
@@ -35542,7 +35506,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Los Peores de Chile",
@@ -35561,7 +35525,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Ludmila",
@@ -35580,7 +35544,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Maite de Abad",
@@ -35599,7 +35563,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Matamune",
@@ -35618,7 +35582,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Nacho Va",
@@ -35637,7 +35601,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "OFFaLL",
@@ -35656,7 +35620,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Racal Tresvecestres",
@@ -35675,7 +35639,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Rare Fresh",
@@ -35694,7 +35658,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Renato Salvatore",
@@ -35713,7 +35677,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Rotten Tomb",
@@ -35732,7 +35696,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Shinigami",
@@ -35751,7 +35715,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Soplón",
@@ -35770,7 +35734,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Superbronca",
@@ -35789,7 +35753,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Tania Libertad",
@@ -35808,7 +35772,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "The Faites",
@@ -35827,7 +35791,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "The Waris",
@@ -35846,7 +35810,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Theremyn_4",
@@ -35865,7 +35829,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Thiago Elniño",
@@ -35884,7 +35848,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "Voikot",
@@ -35903,7 +35867,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   },
   {
    "artista": "William Luna",
@@ -35922,7 +35886,7 @@
    "puntos": 2,
    "listas": 1,
    "primeros": 0,
-   "rank": 1392
+   "rank": 1390
   }
  ]
 }

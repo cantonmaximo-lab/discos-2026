@@ -565,7 +565,7 @@ Danie || SV
 Brolow || SV
 Onírica || SV
 Suddenly! || SV
-Distimia Agoragóbica || ?
+Distimia Agoragóbica || CO
 Trompas || BR
 When I Die || BR
 Aerial Void || BR
@@ -607,17 +607,15 @@ Neutro Shorty || VE
 Rosita Pelua || CL
 Lolabúm || MX
 Mabe Fratti & Bill Orcutt || GT
-Gloory Hole || ?
-Las ánimas del cuarto oscuro || ?
-Mia || ?
-Sir George & the concha queers || ?
-Conjunto Media Luna || ?
-Las Fuerzas Básicas || ?
-Alejandra Paniagua || ?
-Nico Carreño || ?
-Fotocopia || ?
-Dolor de Sombrero || ?
-ANDIEDAD1000 || ?
+Gloory Hole || MX
+Las ánimas del cuarto oscuro || MX
+Sir George & the concha queers || MX
+Conjunto Media Luna || CO
+Las Fuerzas Básicas || MX
+Alejandra Paniagua || MX
+Nico Carreño || CL
+Dolor de Sombrero || MX
+ANDIEDAD1000 || MX
 AR Baby || BR
 Ajítenà Marco Scarassatti || BR
 Amanda Sarmento || BR
@@ -677,34 +675,26 @@ Pablo Socolsky y Mariano Suárez || AR
 Romperayo || CO
 Sixto Selgado Paíto, Fredys Arrieta, Emilsen Pacheco, Benjamín Taubkin y Urián Sarmiento || CO
 Varios artistas (A La Altura) || MX
-8belial || ES || probable
-Bby Demon || ES || probable
-Estrellas del Rap Nacional || ES || probable
-Guxo || ES || probable
-L'haine || ES || probable
-Fanta Rosario || ?
-00neaj || ?
-Cuarteto Ajeno || ?
-El Rubio Acordeón || CO || probable
-El Sonido || ?
-Galye || ?
-Gregorio Quirós || PE || probable
-Huachiman || PE || probable
-Jonas Sanche || ?
-La Madre Tirana || ?
-Letón Pé || ?
-Los Dioses del Ritmo || ?
-Mangle Sonoro || ?
-Nnux || ?
-Paula Pera y el fin de los Tiempos || ?
-Piggy || ?
-Santos Bravos || MX || probable
-Sinaka || ?
-Vic Bang || AR || probable
-bautibit || AR || probable
-iiisa || ?
-sabú & Sam Saa || ?
-él se quemará || ?
+Fanta Rosario || PR
+00neaj || VE
+Cuarteto Ajeno || CL
+El Rubio Acordeón || DO
+El Sonido || CL
+Gregorio Quirós || AR,MX
+Huachiman || PE
+Jonas Sanche || CL
+La Madre Tirana || EC
+Letón Pé || DO
+Los Dioses del Ritmo || CO
+Mangle Sonoro || CO
+Nnux || MX
+Paula Pera y el fin de los Tiempos || CO
+Piggy || CL
+Santos Bravos || MX
+Sinaka || CL
+iiisa || CR
+sabú & Sam Saa || CL
+él se quemará || CL
 Agua Marina || PE
 Ancestro || PE
 Andoni || PE
@@ -763,34 +753,33 @@ Matogrosso e Mathias || BR
 Nervosa || BR
 Supercombo || BR
 Teto e Wiu || BR
-D'Leesa || ?
 Siete Catorce || MX
-Chuyin || MX || probable
+Chuyin || MX
 FBC & Baka || BR
 Vitor Araújo & Metropole Orkest || BR
 Rodrigo y Gabriela || MX
-A favor del loco || ?
-Antar || ?
-Anttonias || ?
-Así me dicen || ?
-Conjunto Apropiaciones || ?
-Cualmarcelo || ?
+A favor del loco || CL
+Antar || CL
+Anttonias || CL
+Así me dicen || CL
+Conjunto Apropiaciones || CL
+Cualmarcelo || CL
 Dead Kings || ?
-Fantasma || ?
-Hamadryas || ?
+Fantasma || CL
+Hamadryas || CL
 J18 || ?
-La hipocresía mató al gato || ?
-Laura sad, Ninja Nigro || ?
-Légamo || ?
-Masquemusica || ?
-Matiah Chinaski, Maldito Fen, DJ Pere || ?
-Mora Lucay || ?
-Moscas invisibles || ?
-Renatto Olivares || ?
-Tunacola || ?
-ceci || ?
-fosfenos || ?
-teselaria || ?
+La hipocresía mató al gato || CL
+Laura sad, Ninja Nigro || CL
+Légamo || CL
+Masquemusica || CL
+Matiah Chinaski, Maldito Fen, DJ Pere || CL
+Mora Lucay || CL
+Moscas invisibles || CL
+Renatto Olivares || CL
+Tunacola || CL
+ceci || CL
+fosfenos || CL
+teselaria || CL
 Chococom and the sugarcanes || BR
 Idos de março || BR
 Magnolia || BR
@@ -801,17 +790,17 @@ planoreal || BR
 sorsoro || BR
 José Madero || MX
 Cultura Profética || PR
-Casi || CO || probable
-Ill Nara || CO || probable
-Pirineos en llamas || CO || probable
-dóntia || CO || probable
-Halila || CO || probable
-Herida || CO || probable
-Juan Camilo ortiz || CO || probable
-Juan Nicolás González Tovar || CO || probable
-Sergio Botero || CO || probable
-elatlaz || CO || probable
-julito || CO || probable
+Casi || CO
+Ill Nara || CO
+Pirineos en llamas || CO
+dóntia || CO
+Halila || CO
+Herida || CO
+Juan Camilo ortiz || CO
+Juan Nicolás González Tovar || CO
+Sergio Botero || CO
+elatlaz || CO
+julito || CO
 lucile || CO || probable
-no alcancé a nadar lo suficiente || CO || probable
-filter fauna y palacio vidreda || CO || probable
+no alcancé a nadar lo suficiente || CO
+filter fauna y palacio vidreda || CO
